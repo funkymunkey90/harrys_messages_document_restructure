@@ -1,0 +1,3696 @@
+2025-12-28 16:24:34 | CRITICAL | <module>                                 | Start of script
+2025-12-28 16:24:34 | INFO     | load_pdf                                 | Loaded PDF file : 'P:\github_repos\harrys_messages_document_restructure\source\HARRY'S SHABBAT MESSAGES.pdf'
+2025-12-28 16:24:34 | DEBUG    | <module>                                 | PDF metadata | <class 'pypdf._doc_common.DocumentInformation'> : {
+"/Title" : "Microsoft Word - HARRY'S SHABBAT MESSAGES.doc"
+"/Producer" : "macOS Version 13.4 (Build 22F2063) Quartz PDFContext"
+"/Creator" : "Word"
+"/CreationDate" : "D:20230903210544Z00'00'"
+"/ModDate" : "D:20230903210544Z00'00'"
+}
+2025-12-28 16:24:34 | DEBUG    | <module>                                 | number of pages: [622]
+2025-12-28 16:24:39 | INFO     | <module>                                 | number of lines in text : [24956]
+----------------------------------------------------------------------------------------------------
+2025-12-28 16:24:39 | INFO     | <module>                                 | Looking for header patterns in text : [month] [day] [year] - [title]
+----------------------------------------------------------------------------------------------------
+2025-12-28 16:24:39 | INFO     | <module>                                 | found a total number of headers : [368]
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_368 | <class 'dict'> : {
+"id" : 1
+"month" : "January"
+"day" : 24
+"year" : 2014
+"title" : "– Modeh Ani"
+"span" : (1508618, 1508652)
+"index_in_file" : 368
+"datetime" : 2014-01-24 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_367 | <class 'dict'> : {
+"id" : 2
+"month" : "January"
+"day" : 31
+"year" : 2014
+"title" : "– USO Show, Rabbi Knopf Election"
+"span" : (1506200, 1506255)
+"index_in_file" : 367
+"datetime" : 2014-01-31 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_366 | <class 'dict'> : {
+"id" : 3
+"month" : "February"
+"day" : 7
+"year" : 2014
+"title" : "– Hirsch Winter Sports, Olympics"
+"span" : (1504802, 1504857)
+"index_in_file" : 366
+"datetime" : 2014-02-07 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_365 | <class 'dict'> : {
+"id" : 4
+"month" : "February"
+"day" : 14
+"year" : 2014
+"title" : "– Wind and Snow in the Amidah"
+"span" : (1503387, 1503440)
+"index_in_file" : 365
+"datetime" : 2014-02-14 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_364 | <class 'dict'> : {
+"id" : 5
+"month" : "February"
+"day" : 21
+"year" : 2014
+"title" : "– Virtual Jerusalem"
+"span" : (1502147, 1502192)
+"index_in_file" : 364
+"datetime" : 2014-02-21 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_363 | <class 'dict'> : {
+"id" : 6
+"month" : "February"
+"day" : 28
+"year" : 2014
+"title" : "– Creditor Celebration, Leadership"
+"span" : (1500495, 1500553)
+"index_in_file" : 363
+"datetime" : 2014-02-28 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_362 | <class 'dict'> : {
+"id" : 7
+"month" : "March"
+"day" : 7
+"year" : 2014
+"title" : "– Shefer Visit"
+"span" : (1499835, 1499869)
+"index_in_file" : 362
+"datetime" : 2014-03-07 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_361 | <class 'dict'> : {
+"id" : 8
+"month" : "March"
+"day" : 14
+"year" : 2014
+"title" : "– R. Knopf’s Daily Devotions 6 and 23"
+"span" : (1498189, 1498247)
+"index_in_file" : 361
+"datetime" : 2014-03-14 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_360 | <class 'dict'> : {
+"id" : 9
+"month" : "March"
+"day" : 21
+"year" : 2014
+"title" : "– Upcoming Visit of Dorothea and Yigal"
+"span" : (1496685, 1496744)
+"index_in_file" : 360
+"datetime" : 2014-03-21 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_359 | <class 'dict'> : {
+"id" : 10
+"month" : "March"
+"day" : 28
+"year" : 2014
+"title" : "– The Shefer Visit"
+"span" : (1495278, 1495318)
+"index_in_file" : 359
+"datetime" : 2014-03-28 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_358 | <class 'dict'> : {
+"id" : 11
+"month" : "April"
+"day" : 4
+"year" : 2014
+"title" : "– Coach Bennett’s Core Principles"
+"span" : (1493991, 1494045)
+"index_in_file" : 358
+"datetime" : 2014-04-04 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_357 | <class 'dict'> : {
+"id" : 12
+"month" : "April"
+"day" : 11
+"year" : 2014
+"title" : "– Passover Video"
+"span" : (1493685, 1493722)
+"index_in_file" : 357
+"datetime" : 2014-04-11 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_356 | <class 'dict'> : {
+"id" : 13
+"month" : "April"
+"day" : 18
+"year" : 2014
+"title" : "– Dara"
+"span" : (1492526, 1492554)
+"index_in_file" : 356
+"datetime" : 2014-04-18 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_355 | <class 'dict'> : {
+"id" : 14
+"month" : "April"
+"day" : 25
+"year" : 2014
+"title" : "– Dara, Our Upcoming Trip"
+"span" : (1491498, 1491545)
+"index_in_file" : 355
+"datetime" : 2014-04-25 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_354 | <class 'dict'> : {
+"id" : 15
+"month" : "May"
+"day" : 1
+"year" : 2014
+"title" : "– Scandinavian/Russia Cruise"
+"span" : (1490380, 1490427)
+"index_in_file" : 354
+"datetime" : 2014-05-01 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_353 | <class 'dict'> : {
+"id" : 16
+"month" : "May"
+"day" : 9
+"year" : 2014
+"title" : "– Scandinavian/Russia Cruise"
+"span" : (1488935, 1488982)
+"index_in_file" : 353
+"datetime" : 2014-05-09 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_352 | <class 'dict'> : {
+"id" : 17
+"month" : "May"
+"day" : 16
+"year" : 2014
+"title" : "– Scandinavian/Russia Cruise"
+"span" : (1487366, 1487414)
+"index_in_file" : 352
+"datetime" : 2014-05-16 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_351 | <class 'dict'> : {
+"id" : 18
+"month" : "May"
+"day" : 30
+"year" : 2014
+"title" : "– Scandinavian/Russia Cruise"
+"span" : (1486376, 1486424)
+"index_in_file" : 351
+"datetime" : 2014-05-30 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_350 | <class 'dict'> : {
+"id" : 19
+"month" : "June"
+"day" : 13
+"year" : 2014
+"title" : "– Beach, Dara, Prayer"
+"span" : (1483931, 1483973)
+"index_in_file" : 350
+"datetime" : 2014-06-13 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_349 | <class 'dict'> : {
+"id" : 20
+"month" : "June"
+"day" : 22
+"year" : 2014
+"title" : "– Father’s Day at Ari’s, Sarah’s Apt., Dara, Summer and Winter Equinox, Dorothea’s Blog post"
+"span" : (1482217, 1482276)
+"index_in_file" : 349
+"datetime" : 2014-06-22 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_348 | <class 'dict'> : {
+"id" : 21
+"month" : "June"
+"day" : 27
+"year" : 2014
+"title" : "– Dara, Jack’s Surgery, Creditor"
+"span" : (1480815, 1480868)
+"index_in_file" : 348
+"datetime" : 2014-06-27 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_347 | <class 'dict'> : {
+"id" : 22
+"month" : "July"
+"day" : 4
+"year" : 2014
+"title" : "– Jack, Dara, July 4th and Touro Synagogue"
+"span" : (1480012, 1480064)
+"index_in_file" : 347
+"datetime" : 2014-07-04 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_346 | <class 'dict'> : {
+"id" : 23
+"month" : "July"
+"day" : 11
+"year" : 2014
+"title" : "– Dara, Jack, “Pogrom Night 1938” and Israel (Dorothea’s blog)"
+"span" : (1477290, 1477348)
+"index_in_file" : 346
+"datetime" : 2014-07-11 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_345 | <class 'dict'> : {
+"id" : 24
+"month" : "July"
+"day" : 19
+"year" : 2014
+"title" : "– R. Knopf’s 1st Shabbat, Rocket Warning Sirens and Response"
+"span" : (1474584, 1474645)
+"index_in_file" : 345
+"datetime" : 2014-07-19 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_344 | <class 'dict'> : {
+"id" : 25
+"month" : "July"
+"day" : 25
+"year" : 2014
+"title" : "– Rockets, Tunnels, Menachem Creditor’s Blog Post"
+"span" : (1471992, 1472052)
+"index_in_file" : 344
+"datetime" : 2014-07-25 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_343 | <class 'dict'> : {
+"id" : 26
+"month" : "August"
+"day" : 1
+"year" : 2014
+"title" : "– Cease Fire Failure, Kidnapped Soldier, Israeli Internet TV site"
+"span" : (1470512, 1470565)
+"index_in_file" : 343
+"datetime" : 2014-08-01 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_342 | <class 'dict'> : {
+"id" : 27
+"month" : "August"
+"day" : 7
+"year" : 2014
+"title" : "– Cease Fire, Politics and Compromise"
+"span" : (1468227, 1468290)
+"index_in_file" : 342
+"datetime" : 2014-08-07 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_341 | <class 'dict'> : {
+"id" : 28
+"month" : "August"
+"day" : 15
+"year" : 2014
+"title" : "– The Deuteronomy Diet"
+"span" : (1466605, 1466654)
+"index_in_file" : 341
+"datetime" : 2014-08-15 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_340 | <class 'dict'> : {
+"id" : 29
+"month" : "August"
+"day" : 22
+"year" : 2014
+"title" : "– Golani Sheli"
+"span" : (1465896, 1465933)
+"index_in_file" : 340
+"datetime" : 2014-08-22 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_339 | <class 'dict'> : {
+"id" : 30
+"month" : "August"
+"day" : 29
+"year" : 2014
+"title" : "– Foreign Affairs, Staying Engaged"
+"span" : (1464649, 1464706)
+"index_in_file" : 339
+"datetime" : 2014-08-29 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_338 | <class 'dict'> : {
+"id" : 31
+"month" : "September"
+"day" : 5
+"year" : 2014
+"title" : "–Taking Stock for the HHD’s"
+"span" : (1463320, 1463372)
+"index_in_file" : 338
+"datetime" : 2014-09-05 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_337 | <class 'dict'> : {
+"id" : 32
+"month" : "September"
+"day" : 12
+"year" : 2014
+"title" : "– Gratitude in Ki Tavo"
+"span" : (1461572, 1461624)
+"index_in_file" : 337
+"datetime" : 2014-09-12 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_336 | <class 'dict'> : {
+"id" : 33
+"month" : "September"
+"day" : 19
+"year" : 2014
+"title" : "– Selichot to Simchat Torah and IDF Greeting"
+"span" : (1460013, 1460070)
+"index_in_file" : 336
+"datetime" : 2014-09-19 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_335 | <class 'dict'> : {
+"id" : 34
+"month" : "September"
+"day" : 26
+"year" : 2014
+"title" : "– Happy New Year"
+"span" : (1459831, 1459872)
+"index_in_file" : 335
+"datetime" : 2014-09-26 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_334 | <class 'dict'> : {
+"id" : 35
+"month" : "October"
+"day" : 3
+"year" : 2014
+"title" : "– Yom Kippur, Fasting, Prayer"
+"span" : (1457421, 1457473)
+"index_in_file" : 334
+"datetime" : 2014-10-03 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_333 | <class 'dict'> : {
+"id" : 36
+"month" : "October"
+"day" : 24
+"year" : 2014
+"title" : "– Bereshith, Installation, Anniversaries"
+"span" : (1456192, 1456256)
+"index_in_file" : 333
+"datetime" : 2014-10-24 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_332 | <class 'dict'> : {
+"id" : 37
+"month" : "October"
+"day" : 31
+"year" : 2014
+"title" : "– Kristillnacht and Fraenze’s Letter"
+"span" : (1440922, 1440983)
+"index_in_file" : 332
+"datetime" : 2014-10-31 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_331 | <class 'dict'> : {
+"id" : 38
+"month" : "November"
+"day" : 14
+"year" : 2014
+"title" : "– A New Wife for Isaac"
+"span" : (1439764, 1439811)
+"index_in_file" : 331
+"datetime" : 2014-11-14 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_330 | <class 'dict'> : {
+"id" : 39
+"month" : "November"
+"day" : 28
+"year" : 2014
+"title" : "– Thanksgiving"
+"span" : (1439051, 1439090)
+"index_in_file" : 330
+"datetime" : 2014-11-28 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_329 | <class 'dict'> : {
+"id" : 40
+"month" : "December"
+"day" : 5
+"year" : 2014
+"title" : "–South America (1)"
+"span" : (1438653, 1438695)
+"index_in_file" : 329
+"datetime" : 2014-12-05 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_328 | <class 'dict'> : {
+"id" : 41
+"month" : "December"
+"day" : 12
+"year" : 2014
+"title" : "– South America (2)"
+"span" : (1437966, 1438010)
+"index_in_file" : 328
+"datetime" : 2014-12-12 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_327 | <class 'dict'> : {
+"id" : 42
+"month" : "December"
+"day" : 19
+"year" : 2014
+"title" : "– South America (3)"
+"span" : (1436495, 1436539)
+"index_in_file" : 327
+"datetime" : 2014-12-19 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_326 | <class 'dict'> : {
+"id" : 43
+"month" : "December"
+"day" : 26
+"year" : 2014
+"title" : "– South America (4)"
+"span" : (1434398, 1434442)
+"index_in_file" : 326
+"datetime" : 2014-12-26 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_325 | <class 'dict'> : {
+"id" : 44
+"month" : "January"
+"day" : 1
+"year" : 2015
+"title" : "– South America (5)"
+"span" : (1430882, 1430925)
+"index_in_file" : 325
+"datetime" : 2015-01-01 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_324 | <class 'dict'> : {
+"id" : 45
+"month" : "January"
+"day" : 9
+"year" : 2015
+"title" : "– South America (6), R. Knopf’s and R. Menachem Creditor’s writings upon the Paris killings this week"
+"span" : (1425656, 1425717)
+"index_in_file" : 324
+"datetime" : 2015-01-09 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_323 | <class 'dict'> : {
+"id" : 46
+"month" : "January"
+"day" : 23
+"year" : 2015
+"title" : "– Parashat Bo on the final plagues and the commandment to commemorate the Exodus each year; and on the commandment that the month of the Exodus, Nisan, shall be the first month of each year"
+"span" : (1424333, 1424391)
+"index_in_file" : 323
+"datetime" : 2015-01-23 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_322 | <class 'dict'> : {
+"id" : 47
+"month" : "January"
+"day" : 30
+"year" : 2015
+"title" : "– Parashat Beshalah on crossing the crossing of the sea, destruction of the Egyptians; Tu Bishvat"
+"span" : (1422315, 1422374)
+"index_in_file" : 322
+"datetime" : 2015-01-30 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_321 | <class 'dict'> : {
+"id" : 48
+"month" : "February"
+"day" : 6
+"year" : 2015
+"title" : "– Parashat Yitro and theTen Commandments"
+"span" : (1420954, 1421005)
+"index_in_file" : 321
+"datetime" : 2015-02-06 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_320 | <class 'dict'> : {
+"id" : 49
+"month" : "February"
+"day" : 13
+"year" : 2015
+"title" : "– Judaism and Valentine’s Day"
+"span" : (1418963, 1419017)
+"index_in_file" : 320
+"datetime" : 2015-02-13 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_319 | <class 'dict'> : {
+"id" : 50
+"month" : "February"
+"day" : 20
+"year" : 2015
+"title" : "– Building the Tabernacle"
+"span" : (1416758, 1416808)
+"index_in_file" : 319
+"datetime" : 2015-02-20 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_318 | <class 'dict'> : {
+"id" : 51
+"month" : "February"
+"day" : 25
+"year" : 2015
+"title" : "– High Priest Clothing, Purim"
+"span" : (1414220, 1414276)
+"index_in_file" : 318
+"datetime" : 2015-02-25 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_317 | <class 'dict'> : {
+"id" : 52
+"month" : "March"
+"day" : 6
+"year" : 2015
+"title" : "– Frustration and the Golden Calf"
+"span" : (1412026, 1412080)
+"index_in_file" : 317
+"datetime" : 2015-03-06 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_316 | <class 'dict'> : {
+"id" : 53
+"month" : "March"
+"day" : 13
+"year" : 2015
+"title" : "– Beauty: the Tabernacle and Our Own Surroundings"
+"span" : (1410695, 1410753)
+"index_in_file" : 316
+"datetime" : 2015-03-13 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_315 | <class 'dict'> : {
+"id" : 54
+"month" : "March"
+"day" : 20
+"year" : 2015
+"title" : "– Synagogue/Home Prayer, not Sacrifices"
+"span" : (1409651, 1409700)
+"index_in_file" : 315
+"datetime" : 2015-03-20 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_314 | <class 'dict'> : {
+"id" : 55
+"month" : "March"
+"day" : 27
+"year" : 2015
+"title" : "– Sacrifices, Most Inspiring Rabbis in the U.S."
+"span" : (1407425, 1407485)
+"index_in_file" : 314
+"datetime" : 2015-03-27 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_313 | <class 'dict'> : {
+"id" : 56
+"month" : "April"
+"day" : 3
+"year" : 2015
+"title" : "- Pesach"
+"span" : (1405178, 1405209)
+"index_in_file" : 313
+"datetime" : 2015-04-03 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_312 | <class 'dict'> : {
+"id" : 57
+"month" : "April"
+"day" : 10
+"year" : 2015
+"title" : "– Pesach"
+"span" : (1403185, 1403215)
+"index_in_file" : 312
+"datetime" : 2015-04-10 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_311 | <class 'dict'> : {
+"id" : 58
+"month" : "April"
+"day" : 17
+"year" : 2015
+"title" : "– 1st Hummer Of Year, Dietary Laws"
+"span" : (1400283, 1400339)
+"index_in_file" : 311
+"datetime" : 2015-04-17 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_310 | <class 'dict'> : {
+"id" : 59
+"month" : "April"
+"day" : 24
+"year" : 2015
+"title" : "– Law of Leprosy"
+"span" : (1398502, 1398540)
+"index_in_file" : 310
+"datetime" : 2015-04-24 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_309 | <class 'dict'> : {
+"id" : 60
+"month" : "May"
+"day" : 1
+"year" : 2015
+"title" : "– Thou Shall Be Holy"
+"span" : (1397050, 1397089)
+"index_in_file" : 309
+"datetime" : 2015-05-01 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_308 | <class 'dict'> : {
+"id" : 61
+"month" : "May"
+"day" : 8
+"year" : 2015
+"title" : "– Thou Shall Not Tarnish Judaism"
+"span" : (1394712, 1394763)
+"index_in_file" : 308
+"datetime" : 2015-05-08 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_307 | <class 'dict'> : {
+"id" : 62
+"month" : "May"
+"day" : 15
+"year" : 2015
+"title" : "– Judaism is Changing, As Always"
+"span" : (1392113, 1392165)
+"index_in_file" : 307
+"datetime" : 2015-05-15 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_306 | <class 'dict'> : {
+"id" : 63
+"month" : "May"
+"day" : 22
+"year" : 2015
+"title" : "– Tribal Neighbors"
+"span" : (1389569, 1389607)
+"index_in_file" : 306
+"datetime" : 2015-05-22 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_305 | <class 'dict'> : {
+"id" : 64
+"month" : "May"
+"day" : 29
+"year" : 2015
+"title" : "– Ordeal of Jealousy, Nazirites, Priestly Blessing"
+"span" : (1387047, 1387108)
+"index_in_file" : 305
+"datetime" : 2015-05-29 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_304 | <class 'dict'> : {
+"id" : 65
+"month" : "June"
+"day" : 5
+"year" : 2015
+"title" : "– Faith: Following The Cloud of Fire"
+"span" : (1384849, 1384905)
+"index_in_file" : 304
+"datetime" : 2015-06-05 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_303 | <class 'dict'> : {
+"id" : 66
+"month" : "June"
+"day" : 12
+"year" : 2015
+"title" : "– Lack of Faith: 40 Years of Wandering"
+"span" : (1382714, 1382773)
+"index_in_file" : 303
+"datetime" : 2015-06-12 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_302 | <class 'dict'> : {
+"id" : 67
+"month" : "June"
+"day" : 18
+"year" : 2015
+"title" : "– The Greater Good"
+"span" : (1379855, 1379894)
+"index_in_file" : 302
+"datetime" : 2015-06-18 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_301 | <class 'dict'> : {
+"id" : 68
+"month" : "June"
+"day" : 26
+"year" : 2015
+"title" : "– G-d the Parent, Israelites the Children"
+"span" : (1376353, 1376417)
+"index_in_file" : 301
+"datetime" : 2015-06-26 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_300 | <class 'dict'> : {
+"id" : 69
+"month" : "July"
+"day" : 3
+"year" : 2015
+"title" : "– Balaam and the Talking Donkey/Entebbe"
+"span" : (1372205, 1372266)
+"index_in_file" : 300
+"datetime" : 2015-07-03 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_299 | <class 'dict'> : {
+"id" : 70
+"month" : "July"
+"day" : 10
+"year" : 2015
+"title" : "– Daughter’s Inheritance; Joshua’s Ordination"
+"span" : (1369432, 1369487)
+"index_in_file" : 299
+"datetime" : 2015-07-10 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_298 | <class 'dict'> : {
+"id" : 71
+"month" : "July"
+"day" : 17
+"year" : 2015
+"title" : "– Vows, Compromise"
+"span" : (1365606, 1365645)
+"index_in_file" : 298
+"datetime" : 2015-07-17 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_297 | <class 'dict'> : {
+"id" : 76
+"month" : "Aug"
+"day" : 21
+"year" : 2015
+"title" : "– Cities of Refuge"
+"span" : (1349841, 1349879)
+"index_in_file" : 297
+"datetime" : 2015-08-21 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_296 | <class 'dict'> : {
+"id" : 77
+"month" : "Aug"
+"day" : 28
+"year" : 2015
+"title" : "– Moses’ Last Speech, Am Yisrael Chai"
+"span" : (1346450, 1346507)
+"index_in_file" : 296
+"datetime" : 2015-08-28 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_295 | <class 'dict'> : {
+"id" : 78
+"month" : "Sept"
+"day" : 4
+"year" : 2015
+"title" : "– Blessings and Curses: Mt. Ebo and Mt. Gerizim"
+"span" : (1343559, 1343618)
+"index_in_file" : 295
+"datetime" : 2015-09-04 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_293 | <class 'dict'> : {
+"id" : 80
+"month" : "Sept"
+"day" : 11
+"year" : 2015
+"title" : "– Moses: The 120 Year Old Leader!"
+"span" : (1336792, 1336846)
+"index_in_file" : 293
+"datetime" : 2015-09-11 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_294 | <class 'dict'> : {
+"id" : 79
+"month" : "Sept"
+"day" : 11
+"year" : 2015
+"title" : "– Conclusion of Moses’ Third Speech: Choose Between Life and Death, i.e., Good and Evil"
+"span" : (1340336, 1340393)
+"index_in_file" : 294
+"datetime" : 2015-09-11 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_292 | <class 'dict'> : {
+"id" : 81
+"month" : "Sept"
+"day" : 18
+"year" : 2015
+"title" : "– Song of Moses, Blessings of Moses, His Death"
+"span" : (1333257, 1333314)
+"index_in_file" : 292
+"datetime" : 2015-09-18 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_291 | <class 'dict'> : {
+"id" : 82
+"month" : "Sept"
+"day" : 25
+"year" : 2015
+"title" : "– Sukkot, Avi’s Bat Mitzvah"
+"span" : (1330618, 1330665)
+"index_in_file" : 291
+"datetime" : 2015-09-25 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_290 | <class 'dict'> : {
+"id" : 83
+"month" : "Oct"
+"day" : 2
+"year" : 2015
+"title" : "– Torah Rolling, Bereishit, Good Discipline Leads to Self-Discipline"
+"span" : (1327196, 1327258)
+"index_in_file" : 290
+"datetime" : 2015-10-02 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_289 | <class 'dict'> : {
+"id" : 84
+"month" : "Oct"
+"day" : 9
+"year" : 2015
+"title" : "– Noah, the Flood, Tower of Bable"
+"span" : (1324270, 1324322)
+"index_in_file" : 289
+"datetime" : 2015-10-09 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_288 | <class 'dict'> : {
+"id" : 85
+"month" : "Oct"
+"day" : 16
+"year" : 2015
+"title" : "-The Covenant Between G-d and the Jewish People"
+"span" : (1321179, 1321232)
+"index_in_file" : 288
+"datetime" : 2015-10-16 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_287 | <class 'dict'> : {
+"id" : 86
+"month" : "Oct"
+"day" : 31
+"year" : 2015
+"title" : "(unavailable)"
+"span" : (1321145, 1321178)
+"index_in_file" : 287
+"datetime" : 2015-10-31 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_286 | <class 'dict'> : {
+"id" : 87
+"month" : "Nov"
+"day" : 6
+"year" : 2015
+"title" : "– Cave of Machpelah, Isaac Takes a Wife"
+"span" : (1318695, 1318753)
+"index_in_file" : 286
+"datetime" : 2015-11-06 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_285 | <class 'dict'> : {
+"id" : 88
+"month" : "Nov"
+"day" : 13
+"year" : 2015
+"title" : "– Jacob Takes Esau’s Birthright by Deception"
+"span" : (1313205, 1313259)
+"index_in_file" : 285
+"datetime" : 2015-11-13 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_283 | <class 'dict'> : {
+"id" : 90
+"month" : "Nov"
+"day" : 20
+"year" : 2015
+"title" : "– Jacob Wrestles With a Man All Night, or Was it His Conscience?"
+"span" : (1307913, 1307974)
+"index_in_file" : 283
+"datetime" : 2015-11-20 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_284 | <class 'dict'> : {
+"id" : 89
+"month" : "Nov"
+"day" : 20
+"year" : 2015
+"title" : "– Jacob Is Deceived by Laban"
+"span" : (1310512, 1310562)
+"index_in_file" : 284
+"datetime" : 2015-11-20 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_282 | <class 'dict'> : {
+"id" : 91
+"month" : "Nov"
+"day" : 27
+"year" : 2015
+"title" : "– Joseph’s Challenges: Coat of Many Colors, Pit, Slave in Egypt, Imprisonment"
+"span" : (1305053, 1305112)
+"index_in_file" : 282
+"datetime" : 2015-11-27 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_281 | <class 'dict'> : {
+"id" : 92
+"month" : "Dec"
+"day" : 4
+"year" : 2015
+"title" : "– Joseph’s Kindness Shown to His Brothers in Egypt"
+"span" : (1302111, 1302162)
+"index_in_file" : 281
+"datetime" : 2015-12-04 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_280 | <class 'dict'> : {
+"id" : 93
+"month" : "Dec"
+"day" : 11
+"year" : 2015
+"title" : "– Joseph Reveals Himself To His Brothers; Jacob and His Clan Move to Egypt"
+"span" : (1298377, 1298428)
+"index_in_file" : 280
+"datetime" : 2015-12-11 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_279 | <class 'dict'> : {
+"id" : 94
+"month" : "Dec"
+"day" : 18
+"year" : 2015
+"title" : "– Jacob Blessed Each of His Sons and Died, later Joseph Died"
+"span" : (1295417, 1295473)
+"index_in_file" : 279
+"datetime" : 2015-12-18 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_278 | <class 'dict'> : {
+"id" : 95
+"month" : "Jan"
+"day" : 1
+"year" : 2016
+"title" : "– Bricks Without Straw, Adoption of Moses"
+"span" : (1292659, 1292721)
+"index_in_file" : 278
+"datetime" : 2016-01-01 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_277 | <class 'dict'> : {
+"id" : 96
+"month" : "Jan"
+"day" : 8
+"year" : 2016
+"title" : "– Mose’s Charge; Seven Plagues"
+"span" : (1287289, 1287340)
+"index_in_file" : 277
+"datetime" : 2016-01-08 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_276 | <class 'dict'> : {
+"id" : 97
+"month" : "Jan"
+"day" : 15
+"year" : 2016
+"title" : "– Three Plagues, Basis for Passover, T’fillin"
+"span" : (1283753, 1283809)
+"index_in_file" : 276
+"datetime" : 2016-01-15 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_275 | <class 'dict'> : {
+"id" : 98
+"month" : "Jan"
+"day" : 22
+"year" : 2016
+"title" : "– Nabshon and the Parting of the Sea; Beginning of a Long Journey"
+"span" : (1281026, 1281089)
+"index_in_file" : 275
+"datetime" : 2016-01-22 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_274 | <class 'dict'> : {
+"id" : 99
+"month" : "Jan"
+"day" : 29
+"year" : 2016
+"title" : "– Revelation at Mt. Sinai"
+"span" : (1277184, 1277229)
+"index_in_file" : 274
+"datetime" : 2016-01-29 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_273 | <class 'dict'> : {
+"id" : 100
+"month" : "Feb"
+"day" : 5
+"year" : 2016
+"title" : "– How to Treat Strangers and Immigration"
+"span" : (1274320, 1274380)
+"index_in_file" : 273
+"datetime" : 2016-02-05 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_272 | <class 'dict'> : {
+"id" : 101
+"month" : "Feb"
+"day" : 12
+"year" : 2016
+"title" : "– How to Build the Mishkan (Tabernacle)"
+"span" : (1271885, 1271945)
+"index_in_file" : 272
+"datetime" : 2016-02-12 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_271 | <class 'dict'> : {
+"id" : 102
+"month" : "Feb"
+"day" : 19
+"year" : 2016
+"title" : "– The Clothing of Aaron and His Sons, the Priests Caring for the Mishkan"
+"span" : (1269783, 1269841)
+"index_in_file" : 271
+"datetime" : 2016-02-19 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_270 | <class 'dict'> : {
+"id" : 103
+"month" : "Feb"
+"day" : 26
+"year" : 2016
+"title" : "– Impatience, The Golden Calf and the Ten Commandments"
+"span" : (1266942, 1267000)
+"index_in_file" : 270
+"datetime" : 2016-02-26 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_269 | <class 'dict'> : {
+"id" : 104
+"month" : "Mar"
+"day" : 4
+"year" : 2016
+"title" : "– Shabbat: Time for Reflection, Introspection and Thankfulness"
+"span" : (1264886, 1264937)
+"index_in_file" : 269
+"datetime" : 2016-03-04 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_268 | <class 'dict'> : {
+"id" : 105
+"month" : "Mar"
+"day" : 11
+"year" : 2016
+"title" : "– Completion of The Tent of Meeting and All of Its Component Parts"
+"span" : (1261861, 1261921)
+"index_in_file" : 268
+"datetime" : 2016-03-11 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_267 | <class 'dict'> : {
+"id" : 106
+"month" : "Mar"
+"day" : 18
+"year" : 2016
+"title" : "– Leviticus: The Prescription for Worship of the G-d of Israel"
+"span" : (1258194, 1258256)
+"index_in_file" : 267
+"datetime" : 2016-03-18 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_266 | <class 'dict'> : {
+"id" : 107
+"month" : "Mar"
+"day" : 25
+"year" : 2016
+"title" : "– Offering of Well-Being, Now Individual Prayers of Gratitude"
+"span" : (1255388, 1255459)
+"index_in_file" : 266
+"datetime" : 2016-03-25 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_265 | <class 'dict'> : {
+"id" : 108
+"month" : "Apr"
+"day" : 1
+"year" : 2016
+"title" : "– Deaths of Nadab and Abihu, What We Can and Cannot Eat"
+"span" : (1251930, 1251992)
+"index_in_file" : 265
+"datetime" : 2016-04-01 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_264 | <class 'dict'> : {
+"id" : 109
+"month" : "Apr"
+"day" : 8
+"year" : 2016
+"title" : "– Ritual Purity, Gossip"
+"span" : (1248453, 1248498)
+"index_in_file" : 264
+"datetime" : 2016-04-08 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_263 | <class 'dict'> : {
+"id" : 110
+"month" : "Apr"
+"day" : 15
+"year" : 2016
+"title" : "– Afflicted Home, 7 Day Period To Become Pure"
+"span" : (1244951, 1245007)
+"index_in_file" : 263
+"datetime" : 2016-04-15 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_262 | <class 'dict'> : {
+"id" : 111
+"month" : "Apr"
+"day" : 22
+"year" : 2016
+"title" : "– Hummers Arrived! Pesach 2016"
+"span" : (1241324, 1241375)
+"index_in_file" : 262
+"datetime" : 2016-04-22 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_261 | <class 'dict'> : {
+"id" : 112
+"month" : "Apr"
+"day" : 29
+"year" : 2016
+"title" : "– Why the 8th Day of Pesach? Remission of Debts Every 7th Year"
+"span" : (1237563, 1237622)
+"index_in_file" : 261
+"datetime" : 2016-04-29 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_260 | <class 'dict'> : {
+"id" : 113
+"month" : "May"
+"day" : 6
+"year" : 2016
+"title" : "– Moral Impurity and Individual Responsibility"
+"span" : (1234849, 1234906)
+"index_in_file" : 260
+"datetime" : 2016-05-06 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_259 | <class 'dict'> : {
+"id" : 114
+"month" : "May"
+"day" : 13
+"year" : 2016
+"title" : "– Ways To Become Holy"
+"span" : (1231700, 1231742)
+"index_in_file" : 259
+"datetime" : 2016-05-13 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_258 | <class 'dict'> : {
+"id" : 115
+"month" : "May"
+"day" : 20
+"year" : 2016
+"title" : "– Do Not Take G-d’s Name in Vain; Instead Develop a Relationship with Him and Find Peace"
+"span" : (1228708, 1228764)
+"index_in_file" : 258
+"datetime" : 2016-05-20 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_257 | <class 'dict'> : {
+"id" : 116
+"month" : "May"
+"day" : 27
+"year" : 2016
+"title" : "– Shemitah and Yovel"
+"span" : (1226445, 1226486)
+"index_in_file" : 257
+"datetime" : 2016-05-27 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_256 | <class 'dict'> : {
+"id" : 117
+"month" : "June"
+"day" : 3
+"year" : 2016
+"title" : "– Tithing, Jewish Identification and Affiliation"
+"span" : (1222273, 1222330)
+"index_in_file" : 256
+"datetime" : 2016-06-03 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_255 | <class 'dict'> : {
+"id" : 118
+"month" : "June"
+"day" : 10
+"year" : 2016
+"title" : "– The Israelites Get Ready to Leave Sinai for the Promised Land: Census, Organization, Pillars of Clouds and Fire, Important Mundane Activities"
+"span" : (1218757, 1218814)
+"index_in_file" : 255
+"datetime" : 2016-06-10 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_254 | <class 'dict'> : {
+"id" : 119
+"month" : "June"
+"day" : 18
+"year" : 2016
+"title" : "– Respect Others for Their Unique Traits and Capabilities"
+"span" : (1216399, 1216460)
+"index_in_file" : 254
+"datetime" : 2016-06-18 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_253 | <class 'dict'> : {
+"id" : 120
+"month" : "June"
+"day" : 24
+"year" : 2016
+"title" : "– Moses as G-d’s Most Trusted Prophet and Leader"
+"span" : (1213098, 1213157)
+"index_in_file" : 253
+"datetime" : 2016-06-24 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_252 | <class 'dict'> : {
+"id" : 121
+"month" : "July"
+"day" : 1
+"year" : 2016
+"title" : "– Moses Sends Out 12 Spies 10 Of 12 Give a Negative Report; the 40-day Journey Thus Begins"
+"span" : (1208529, 1208585)
+"index_in_file" : 252
+"datetime" : 2016-07-01 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_251 | <class 'dict'> : {
+"id" : 122
+"month" : "July"
+"day" : 8
+"year" : 2016
+"title" : "– Korah’s Rebellion and G-d’s Affirmation of His Faith in Moses and Aaron"
+"span" : (1204883, 1204945)
+"index_in_file" : 251
+"datetime" : 2016-07-08 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_250 | <class 'dict'> : {
+"id" : 123
+"month" : "July"
+"day" : 15
+"year" : 2016
+"title" : "– Purification: Red Heifer; Water From Rock"
+"span" : (1200218, 1200278)
+"index_in_file" : 250
+"datetime" : 2016-07-15 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_249 | <class 'dict'> : {
+"id" : 124
+"month" : "July"
+"day" : 22
+"year" : 2016
+"title" : "– Balaam; Choosing Between Good and Evil"
+"span" : (1197152, 1197208)
+"index_in_file" : 249
+"datetime" : 2016-07-22 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_248 | <class 'dict'> : {
+"id" : 125
+"month" : "July"
+"day" : 29
+"year" : 2016
+"title" : "– Preparations to Enter the Promised Land"
+"span" : (1190284, 1190348)
+"index_in_file" : 248
+"datetime" : 2016-07-29 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_247 | <class 'dict'> : {
+"id" : 126
+"month" : "August"
+"day" : 5
+"year" : 2016
+"title" : "– Time to Reflect Upon the Accomplishments of Moses as Leader"
+"span" : (1186880, 1186929)
+"index_in_file" : 247
+"datetime" : 2016-08-05 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_246 | <class 'dict'> : {
+"id" : 127
+"month" : "August"
+"day" : 12
+"year" : 2016
+"title" : "– Deuteronomy and Moses’ First Discourse"
+"span" : (1182590, 1182644)
+"index_in_file" : 246
+"datetime" : 2016-08-12 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_245 | <class 'dict'> : {
+"id" : 128
+"month" : "August"
+"day" : 19
+"year" : 2016
+"title" : "– Moses’ First Discourse Cont’d, The Shema"
+"span" : (1178906, 1178972)
+"index_in_file" : 245
+"datetime" : 2016-08-19 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_244 | <class 'dict'> : {
+"id" : 129
+"month" : "August"
+"day" : 26
+"year" : 2016
+"title" : "- “You Too Must Befriend the Stranger, For You Were Strangers in the Land of Egypt.""
+"span" : (1175444, 1175496)
+"index_in_file" : 244
+"datetime" : 2016-08-26 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_243 | <class 'dict'> : {
+"id" : 130
+"month" : "September"
+"day" : 2
+"year" : 2016
+"title" : "– The Ability to Choose: Be Blessed or Cursed; Choose Peace or War"
+"span" : (1172290, 1172347)
+"index_in_file" : 243
+"datetime" : 2016-09-02 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_242 | <class 'dict'> : {
+"id" : 131
+"month" : "September"
+"day" : 16
+"year" : 2016
+"title" : "– Reward of Long Life for Adherence to Three Mitzvot"
+"span" : (1168828, 1168880)
+"index_in_file" : 242
+"datetime" : 2016-09-16 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_241 | <class 'dict'> : {
+"id" : 132
+"month" : "September"
+"day" : 23
+"year" : 2016
+"title" : "– Few Instances of Required Prayer Language in Torah: Two Out of Three Here"
+"span" : (1165022, 1165076)
+"index_in_file" : 241
+"datetime" : 2016-09-23 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_240 | <class 'dict'> : {
+"id" : 133
+"month" : "September"
+"day" : 30
+"year" : 2016
+"title" : "– Reaffirmation of the Covenant With G-d"
+"span" : (1162322, 1162382)
+"index_in_file" : 240
+"datetime" : 2016-09-30 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_239 | <class 'dict'> : {
+"id" : 134
+"month" : "October"
+"day" : 7
+"year" : 2016
+"title" : "– Moses is 120 Years Old, Joshua is"
+"span" : (1158581, 1158640)
+"index_in_file" : 239
+"datetime" : 2016-10-07 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_238 | <class 'dict'> : {
+"id" : 135
+"month" : "October"
+"day" : 14
+"year" : 2016
+"title" : "-  Haazinu, the Last Shabbat Parsha in the Cycle, Be Open to Hearing G-d’s Still Small Voice"
+"span" : (1155433, 1155493)
+"index_in_file" : 238
+"datetime" : 2016-10-14 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_237 | <class 'dict'> : {
+"id" : 136
+"month" : "October"
+"day" : 21
+"year" : 2016
+"title" : "– Prior to Simchat Torah, Read of Affirmation of the Covenant"
+"span" : (1152675, 1152733)
+"index_in_file" : 237
+"datetime" : 2016-10-21 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_236 | <class 'dict'> : {
+"id" : 137
+"month" : "October"
+"day" : 23
+"year" : 2016
+"title" : "–Extra for Simchat Torah, End of the Torah, Moses Died"
+"span" : (1149776, 1149845)
+"index_in_file" : 236
+"datetime" : 2016-10-23 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_235 | <class 'dict'> : {
+"id" : 138
+"month" : "October"
+"day" : 28
+"year" : 2016
+"title" : "-  Beginning Again, the Existence of G-d"
+"span" : (1146213, 1146281)
+"index_in_file" : 235
+"datetime" : 2016-10-28 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_234 | <class 'dict'> : {
+"id" : 139
+"month" : "November"
+"day" : 4
+"year" : 2016
+"title" : "– The Covenant and Rainbows"
+"span" : (1142777, 1142829)
+"index_in_file" : 234
+"datetime" : 2016-11-04 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_233 | <class 'dict'> : {
+"id" : 140
+"month" : "November"
+"day" : 13
+"year" : 2016
+"title" : "– The Covenant With Abraham and His Offspring, We Need to Support Trump"
+"span" : (1136883, 1136936)
+"index_in_file" : 233
+"datetime" : 2016-11-13 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_232 | <class 'dict'> : {
+"id" : 141
+"month" : "November"
+"day" : 18
+"year" : 2016
+"title" : "– Hospitality, Little White Lies and Angels"
+"span" : (1133490, 1133552)
+"index_in_file" : 232
+"datetime" : 2016-11-18 00:00:00
+}
+2025-12-28 16:24:39 | DEBUG    | <module>                                 | chunk_231 | <class 'dict'> : {
+"id" : 143
+"month" : "December"
+"day" : 2
+"year" : 2016
+"title" : "– Esau and Jacob"
+"span" : (1125597, 1125640)
+"index_in_file" : 231
+"datetime" : 2016-12-02 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_230 | <class 'dict'> : {
+"id" : 144
+"month" : "December"
+"day" : 11
+"year" : 2016
+"title" : "– Jacob Learns Why He Should Not Have Deceived His Father"
+"span" : (1121189, 1121243)
+"index_in_file" : 230
+"datetime" : 2016-12-11 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_229 | <class 'dict'> : {
+"id" : 145
+"month" : "December"
+"day" : 16
+"year" : 2016
+"title" : "– We Can Overcome Struggle"
+"span" : (1116770, 1116825)
+"index_in_file" : 229
+"datetime" : 2016-12-16 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_228 | <class 'dict'> : {
+"id" : 146
+"month" : "December"
+"day" : 24
+"year" : 2016
+"title" : "- Joseph Overcomes Travail and Still Ends Up In Jail"
+"span" : (1111780, 1111836)
+"index_in_file" : 228
+"datetime" : 2016-12-24 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_227 | <class 'dict'> : {
+"id" : 147
+"month" : "December"
+"day" : 30
+"year" : 2016
+"title" : "– Joseph’s Brothers and Their Moral Dilemma"
+"span" : (1104590, 1104645)
+"index_in_file" : 227
+"datetime" : 2016-12-30 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_226 | <class 'dict'> : {
+"id" : 148
+"month" : "January"
+"day" : 6
+"year" : 2017
+"title" : "– Strong Family Ties"
+"span" : (1100446, 1100490)
+"index_in_file" : 226
+"datetime" : 2017-01-06 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_225 | <class 'dict'> : {
+"id" : 149
+"month" : "January"
+"day" : 13
+"year" : 2017
+"title" : "– The Story of the Patriarchs Ends With the Death of Jacob"
+"span" : (1096529, 1096590)
+"index_in_file" : 225
+"datetime" : 2017-01-13 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_224 | <class 'dict'> : {
+"id" : 150
+"month" : "January"
+"day" : 20
+"year" : 2017
+"title" : "– Moses, a New Pharoah, Bricks"
+"span" : (1091875, 1091930)
+"index_in_file" : 224
+"datetime" : 2017-01-20 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_223 | <class 'dict'> : {
+"id" : 151
+"month" : "January"
+"day" : 27
+"year" : 2017
+"title" : "– Divine Affirmation and First Seven Plagues"
+"span" : (1086632, 1086695)
+"index_in_file" : 223
+"datetime" : 2017-01-27 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_222 | <class 'dict'> : {
+"id" : 152
+"month" : "February"
+"day" : 4
+"year" : 2017
+"title" : "– Pharoah’s Intolerance, Last Three Plagues, Exodus Soon Begins"
+"span" : (1083449, 1083509)
+"index_in_file" : 222
+"datetime" : 2017-02-04 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_221 | <class 'dict'> : {
+"id" : 153
+"month" : "February"
+"day" : 9
+"year" : 2017
+"title" : "– Splitting of the Sea; The Jouney Begins"
+"span" : (1078423, 1078484)
+"index_in_file" : 221
+"datetime" : 2017-02-09 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_220 | <class 'dict'> : {
+"id" : 154
+"month" : "February"
+"day" : 17
+"year" : 2017
+"title" : "- Revelation"
+"span" : (1073408, 1073448)
+"index_in_file" : 220
+"datetime" : 2017-02-17 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_219 | <class 'dict'> : {
+"id" : 155
+"month" : "February"
+"day" : 24
+"year" : 2017
+"title" : "– Book of the Covenant, Moses on Mt. Sinai To Receive the Decalogue"
+"span" : (1069582, 1069640)
+"index_in_file" : 219
+"datetime" : 2017-02-24 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_218 | <class 'dict'> : {
+"id" : 156
+"month" : "March"
+"day" : 3
+"year" : 2017
+"title" : "– How To Keep That Mt. Sinai Feeling"
+"span" : (1066926, 1066986)
+"index_in_file" : 218
+"datetime" : 2017-03-03 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_217 | <class 'dict'> : {
+"id" : 157
+"month" : "March"
+"day" : 11
+"year" : 2017
+"title" : "– Creation of Priesthood"
+"span" : (1063973, 1064024)
+"index_in_file" : 217
+"datetime" : 2017-03-11 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_216 | <class 'dict'> : {
+"id" : 158
+"month" : "March"
+"day" : 17
+"year" : 2017
+"title" : "– Golden Calf, Belief in G-d"
+"span" : (1059756, 1059809)
+"index_in_file" : 216
+"datetime" : 2017-03-17 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_215 | <class 'dict'> : {
+"id" : 159
+"month" : "March"
+"day" : 24
+"year" : 2017
+"title" : "– Tabernacle of Tent of Meeting Completed, Last Parsha of Exodus, Faith"
+"span" : (1055585, 1055641)
+"index_in_file" : 215
+"datetime" : 2017-03-24 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_214 | <class 'dict'> : {
+"id" : 160
+"month" : "March"
+"day" : 31
+"year" : 2017
+"title" : "– Sacrifices, Learning About Faith"
+"span" : (1052281, 1052338)
+"index_in_file" : 214
+"datetime" : 2017-03-31 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_213 | <class 'dict'> : {
+"id" : 161
+"month" : "April"
+"day" : 7
+"year" : 2017
+"title" : "- Gratitude"
+"span" : (1049653, 1049686)
+"index_in_file" : 213
+"datetime" : 2017-04-07 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_212 | <class 'dict'> : {
+"id" : 162
+"month" : "April"
+"day" : 14
+"year" : 2017
+"title" : "- Passover Shabbat Shalom from the Tasman Sea! We are cruising from Sydney, Australia to Wellington, New Zealand, a three-day journey. We will arrive on Sunday. FYI, Harry is sitting at one of the ship's public computers located on deck 5 right next to a large starboard window with the waves breaking from our forward motion right under the window. This has always been a favorite spot to get on line."
+"span" : (1047113, 1047146)
+"index_in_file" : 212
+"datetime" : 2017-04-14 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_211 | <class 'dict'> : {
+"id" : 164
+"month" : "April"
+"day" : 28
+"year" : 2017
+"title" : "– Ritual Impurity"
+"span" : (1041366, 1041404)
+"index_in_file" : 211
+"datetime" : 2017-04-28 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_210 | <class 'dict'> : {
+"id" : 168
+"month" : "June"
+"day" : 2
+"year" : 2017
+"title" : "– We All Make Mistakes"
+"span" : (1025552, 1025595)
+"index_in_file" : 210
+"datetime" : 2017-06-02 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_209 | <class 'dict'> : {
+"id" : 169
+"month" : "June"
+"day" : 9
+"year" : 2017
+"title" : "- The Journey To Israel Begins"
+"span" : (1021317, 1021365)
+"index_in_file" : 209
+"datetime" : 2017-06-09 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_208 | <class 'dict'> : {
+"id" : 170
+"month" : "June"
+"day" : 16
+"year" : 2017
+"title" : "– Have Perspective in Life"
+"span" : (1016832, 1016882)
+"index_in_file" : 208
+"datetime" : 2017-06-16 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_207 | <class 'dict'> : {
+"id" : 171
+"month" : "June"
+"day" : 23
+"year" : 2017
+"title" : "– Conflict Resolution, Holiness, Jealously"
+"span" : (1011234, 1011288)
+"index_in_file" : 207
+"datetime" : 2017-06-23 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_206 | <class 'dict'> : {
+"id" : 172
+"month" : "June"
+"day" : 30
+"year" : 2017
+"title" : "– Red Heifer, Jewish Law: Rational or Emotional"
+"span" : (1006522, 1006583)
+"index_in_file" : 206
+"datetime" : 2017-06-30 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_205 | <class 'dict'> : {
+"id" : 173
+"month" : "July"
+"day" : 6
+"year" : 2017
+"title" : "– The Talking Mule; If You Ask, Heed the Answer"
+"span" : (1001133, 1001198)
+"index_in_file" : 205
+"datetime" : 2017-07-06 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_204 | <class 'dict'> : {
+"id" : 174
+"month" : "July"
+"day" : 14
+"year" : 2017
+"title" : "– Moses to Joshua: Power v. Influence"
+"span" : (994839, 994902)
+"index_in_file" : 204
+"datetime" : 2017-07-14 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_203 | <class 'dict'> : {
+"id" : 175
+"month" : "July"
+"day" : 21
+"year" : 2017
+"title" : "– Zelophehad’s Daughters Again!"
+"span" : (990016, 990067)
+"index_in_file" : 203
+"datetime" : 2017-07-21 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_202 | <class 'dict'> : {
+"id" : 176
+"month" : "July"
+"day" : 28
+"year" : 2017
+"title" : "– The Covenant of Deuteronomy"
+"span" : (986000, 986049)
+"index_in_file" : 202
+"datetime" : 2017-07-28 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_201 | <class 'dict'> : {
+"id" : 177
+"month" : "August"
+"day" : 4
+"year" : 2017
+"title" : "– Jewish Identity and the Sh’ma"
+"span" : (981744, 981796)
+"index_in_file" : 201
+"datetime" : 2017-08-04 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_200 | <class 'dict'> : {
+"id" : 178
+"month" : "August"
+"day" : 11
+"year" : 2017
+"title" : "– The Mutual Love Relationship Between G-d and the Jews"
+"span" : (977944, 977998)
+"index_in_file" : 200
+"datetime" : 2017-08-11 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_199 | <class 'dict'> : {
+"id" : 179
+"month" : "August"
+"day" : 18
+"year" : 2017
+"title" : "– Charlottesville: The Need for Faith, Love and Kindness in the Midst of Upheaval"
+"span" : (973991, 974055)
+"index_in_file" : 199
+"datetime" : 2017-08-18 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_198 | <class 'dict'> : {
+"id" : 180
+"month" : "August"
+"day" : 25
+"year" : 2017
+"title" : "– Justice, Justice Thou Shalt Pursue"
+"span" : (970579, 970645)
+"index_in_file" : 198
+"datetime" : 2017-08-25 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_196 | <class 'dict'> : {
+"id" : 182
+"month" : "September"
+"day" : 8
+"year" : 2017
+"title" : "– Those Who Give, Receive"
+"span" : (963698, 963747)
+"index_in_file" : 196
+"datetime" : 2017-09-08 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_195 | <class 'dict'> : {
+"id" : 183
+"month" : "September"
+"day" : 15
+"year" : 2017
+"title" : "– Why Be Jewish?"
+"span" : (959520, 959561)
+"index_in_file" : 195
+"datetime" : 2017-09-15 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_194 | <class 'dict'> : {
+"id" : 185
+"month" : "September"
+"day" : 29
+"year" : 2017
+"title" : "– Yom Kippur and Prayer"
+"span" : (953220, 953270)
+"index_in_file" : 194
+"datetime" : 2017-09-29 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_193 | <class 'dict'> : {
+"id" : 186
+"month" : "October"
+"day" : 6
+"year" : 2017
+"title" : "– Sukkot: Insecurity and Joy"
+"span" : (949327, 949377)
+"index_in_file" : 193
+"datetime" : 2017-10-06 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_192 | <class 'dict'> : {
+"id" : 187
+"month" : "October"
+"day" : 9
+"year" : 2017
+"title" : "– Extra For Simchat Torah"
+"span" : (946358, 946407)
+"index_in_file" : 192
+"datetime" : 2017-10-09 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_191 | <class 'dict'> : {
+"id" : 188
+"month" : "October"
+"day" : 10
+"year" : 2017
+"title" : "– B’reishit: The Basis for Religious Belief"
+"span" : (942259, 942322)
+"index_in_file" : 191
+"datetime" : 2017-10-10 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_190 | <class 'dict'> : {
+"id" : 189
+"month" : "October"
+"day" : 20
+"year" : 2017
+"title" : "– Noah the Righteous and the Flood"
+"span" : (939054, 939113)
+"index_in_file" : 190
+"datetime" : 2017-10-20 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_189 | <class 'dict'> : {
+"id" : 190
+"month" : "October"
+"day" : 27
+"year" : 2017
+"title" : "-"
+"span" : (935226, 935253)
+"index_in_file" : 189
+"datetime" : 2017-10-27 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_188 | <class 'dict'> : {
+"id" : 191
+"month" : "November"
+"day" : 3
+"year" : 2017
+"title" : "– Kristallnacht and Fraenze’s Letter"
+"span" : (920278, 920341)
+"index_in_file" : 188
+"datetime" : 2017-11-03 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_187 | <class 'dict'> : {
+"id" : 192
+"month" : "November"
+"day" : 10
+"year" : 2017
+"title" : "– Rebecca Is Chosen To Be Isaac’s Wife"
+"span" : (917241, 917296)
+"index_in_file" : 187
+"datetime" : 2017-11-10 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_186 | <class 'dict'> : {
+"id" : 193
+"month" : "November"
+"day" : 17
+"year" : 2017
+"title" : "– Deceit By Whom: Rebecca, Esau and/or Jacob?"
+"span" : (912209, 912259)
+"index_in_file" : 186
+"datetime" : 2017-11-17 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_185 | <class 'dict'> : {
+"id" : 194
+"month" : "November"
+"day" : 24
+"year" : 2017
+"title" : "– Isaac’s Deception and the Internet"
+"span" : (908622, 908677)
+"index_in_file" : 185
+"datetime" : 2017-11-24 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_184 | <class 'dict'> : {
+"id" : 195
+"month" : "November"
+"day" : 30
+"year" : 2017
+"title" : "– Jacob’s Struggle with Identity and Faith"
+"span" : (904446, 904506)
+"index_in_file" : 184
+"datetime" : 2017-11-30 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_183 | <class 'dict'> : {
+"id" : 196
+"month" : "December"
+"day" : 8
+"year" : 2017
+"title" : "– Joseph: Narcissism, Slavery, Jail"
+"span" : (897825, 897887)
+"index_in_file" : 183
+"datetime" : 2017-12-08 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_182 | <class 'dict'> : {
+"id" : 197
+"month" : "December"
+"day" : 15
+"year" : 2017
+"title" : "- Miracles"
+"span" : (894136, 894174)
+"index_in_file" : 182
+"datetime" : 2017-12-15 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_181 | <class 'dict'> : {
+"id" : 198
+"month" : "December"
+"day" : 22
+"year" : 2017
+"title" : "– Lying Only Causes Trouble"
+"span" : (889987, 890046)
+"index_in_file" : 181
+"datetime" : 2017-12-22 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_180 | <class 'dict'> : {
+"id" : 200
+"month" : "January"
+"day" : 5
+"year" : 2018
+"title" : "– Shemot, Moses the Exemplar"
+"span" : (878839, 878891)
+"index_in_file" : 180
+"datetime" : 2018-01-05 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_179 | <class 'dict'> : {
+"id" : 201
+"month" : "January"
+"day" : 12
+"year" : 2018
+"title" : "– Freedom, Choice, Responsibility"
+"span" : (874534, 874592)
+"index_in_file" : 179
+"datetime" : 2018-01-12 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_178 | <class 'dict'> : {
+"id" : 202
+"month" : "January"
+"day" : 19
+"year" : 2018
+"title" : "– Bo, and Identity"
+"span" : (871041, 871086)
+"index_in_file" : 178
+"datetime" : 2018-01-19 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_177 | <class 'dict'> : {
+"id" : 203
+"month" : "January"
+"day" : 26
+"year" : 2018
+"title" : "– THE Exodus, Tell G-d To Have a Nice Day!"
+"span" : (866150, 866207)
+"index_in_file" : 177
+"datetime" : 2018-01-26 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_176 | <class 'dict'> : {
+"id" : 204
+"month" : "February"
+"day" : 2
+"year" : 2018
+"title" : "– Revelation, Taking G-d’s Name in Vain"
+"span" : (860898, 860959)
+"index_in_file" : 176
+"datetime" : 2018-02-02 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_175 | <class 'dict'> : {
+"id" : 205
+"month" : "February"
+"day" : 9
+"year" : 2018
+"title" : "– We Are All Strangers in America; DACA: What Is Congress Waiting For?"
+"span" : (856005, 856066)
+"index_in_file" : 175
+"datetime" : 2018-02-09 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_174 | <class 'dict'> : {
+"id" : 206
+"month" : "February"
+"day" : 16
+"year" : 2018
+"title" : "– G-d Appoints the Isrealites Creators of the Tabernacle"
+"span" : (853162, 853219)
+"index_in_file" : 174
+"datetime" : 2018-02-16 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_173 | <class 'dict'> : {
+"id" : 207
+"month" : "February"
+"day" : 23
+"year" : 2018
+"title" : "– The Jewels of the “Decision Breastplate”: Make Dignity and Adornment Work For You"
+"span" : (849703, 849760)
+"index_in_file" : 173
+"datetime" : 2018-02-23 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_119 | <class 'dict'> : {
+"id" : 261
+"month" : "March"
+"day" : 1
+"year" : 2018
+"title" : "– Mishkan Buildout: Supreme Artist This week's parsha is known as "Vayakhel," and is found in Exodus 35:1-36:19. For the last three weeks each parsha described many details about the Mishkan and the holy objects that would be used in it. Vayakhel is the first of two parshas that tell us how the MIshkan and its contents were actually built, as told to Moses by G-d and told by Moses to the Israelites who actually did the work. Betzalel was named the "general contractor" of this project. We are told that he was endowed by G-d with divine spirit, skill, ability and knowledge in every kind of craft and design. And he apparently was a great communicator because he also was endowed with the ability to give directions to others. Interestingly, Betzalel was the son of Miriam and Uri, from the tribe of Judah. His right hand person was Oholiab who was from the tribe of Dan. As we learned in earlier weeks and once again today, the Israelites were asked to donate all manner of materials to be used in the construction effort. They did so in such quantities that a decree had to be issued to get them to stop their donations. The remainder of the parsha describes in detail how all of the parts were to be put together. The nature of the project required a high degree of creativity and artistry. Lest we forget, the Israelites' last employment had been making bricks out of clay and straw for Pharaoh. So as far as they themselves knew, they had no idea whether they had the talent or ability to do the work required for the Mishkan. Bricks were not on the materials list for the Mishkan. They, including Betzalel and Oholiab, had no relevant experience. In his D'var Torah for the Conservative Yeshivah in Jerusalem about Vayakhel, Rabbi Jim Michaels examined the lack of credentials. He states that the Torah describes all of those who participated in the project as being "wise of heart." He cites Midrash Tanchuma for the idea that "G-d grants wisdom to those who already have it. G-d knew Betzalel had artistic potential and allowed him to put it into practice." Put in today's parlance, Betzalel and all those who participated in the building of the Mishkan and its contents had innate talents and skills given to them by G-d, unknown to them until given the opportunity of self-discovery. In his Covenant and Conversation piece for this week, Rabbi Jonathan Sacks looks at Vayakhel in a different way. Do the efforts of Betzalel involve the beauty of holiness or the holiness of beauty? R. Sacks states that Betzalel was a rare figure in the Hebrew Bible since he was "the shaper of beauty in the service of G- d. Judaism did not cherish the visual arts. The reason…[was] the biblical"
+"span" : (612118, 612172)
+"index_in_file" : 119
+"datetime" : 2018-03-01 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_172 | <class 'dict'> : {
+"id" : 208
+"month" : "March"
+"day" : 2
+"year" : 2018
+"title" : "– All of Us Have Broken Pieces of Value"
+"span" : (845390, 845447)
+"index_in_file" : 172
+"datetime" : 2018-03-02 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_171 | <class 'dict'> : {
+"id" : 209
+"month" : "March"
+"day" : 9
+"year" : 2018
+"title" : "– End of Exodus, Completion of the Tabernacle"
+"span" : (843006, 843064)
+"index_in_file" : 171
+"datetime" : 2018-03-09 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_170 | <class 'dict'> : {
+"id" : 210
+"month" : "March"
+"day" : 16
+"year" : 2018
+"title" : "– Leviticus and Ritual For All"
+"span" : (839141, 839196)
+"index_in_file" : 170
+"datetime" : 2018-03-16 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_169 | <class 'dict'> : {
+"id" : 211
+"month" : "March"
+"day" : 23
+"year" : 2018
+"title" : "– Thankfulness and the Nun Study"
+"span" : (835887, 835946)
+"index_in_file" : 169
+"datetime" : 2018-03-23 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_168 | <class 'dict'> : {
+"id" : 212
+"month" : "March"
+"day" : 30
+"year" : 2018
+"title" : "- Pesach"
+"span" : (833616, 833647)
+"index_in_file" : 168
+"datetime" : 2018-03-30 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_167 | <class 'dict'> : {
+"id" : 213
+"month" : "April"
+"day" : 6
+"year" : 2018
+"title" : "– Remission of Debts Every 7th Year, Why the 8th Day of Pesach?"
+"span" : (829581, 829643)
+"index_in_file" : 167
+"datetime" : 2018-04-06 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_166 | <class 'dict'> : {
+"id" : 214
+"month" : "April"
+"day" : 13
+"year" : 2018
+"title" : "– Priesthood Requires Discipline; Israel’s 70th Birthday"
+"span" : (826212, 826268)
+"index_in_file" : 166
+"datetime" : 2018-04-13 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_165 | <class 'dict'> : {
+"id" : 215
+"month" : "April"
+"day" : 20
+"year" : 2018
+"title" : "– Indulge in Praise, Not Lashon Hara"
+"span" : (823201, 823258)
+"index_in_file" : 165
+"datetime" : 2018-04-20 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_164 | <class 'dict'> : {
+"id" : 216
+"month" : "April"
+"day" : 27
+"year" : 2018
+"title" : "– Holiness Code: You Shall Love Strangers As Yourself"
+"span" : (819696, 819750)
+"index_in_file" : 164
+"datetime" : 2018-04-27 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_163 | <class 'dict'> : {
+"id" : 217
+"month" : "May"
+"day" : 4
+"year" : 2018
+"title" : "– List of What and When: The Jewish Calendar"
+"span" : (816295, 816350)
+"index_in_file" : 163
+"datetime" : 2018-05-04 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_162 | <class 'dict'> : {
+"id" : 218
+"month" : "May"
+"day" : 11
+"year" : 2018
+"title" : "– G-d Owns the Earth and Its Inhabitants"
+"span" : (811965, 812028)
+"index_in_file" : 162
+"datetime" : 2018-05-11 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_161 | <class 'dict'> : {
+"id" : 219
+"month" : "May"
+"day" : 18
+"year" : 2018
+"title" : "– You Are Important In the Eyes of G-d"
+"span" : (809120, 809181)
+"index_in_file" : 161
+"datetime" : 2018-05-18 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_160 | <class 'dict'> : {
+"id" : 220
+"month" : "May"
+"day" : 25
+"year" : 2018
+"title" : "– Nazirites, Priestly Blessings"
+"span" : (805795, 805845)
+"index_in_file" : 160
+"datetime" : 2018-05-25 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_159 | <class 'dict'> : {
+"id" : 221
+"month" : "June"
+"day" : 1
+"year" : 2018
+"title" : "– The Journey From Sinai Begins"
+"span" : (800983, 801035)
+"index_in_file" : 159
+"datetime" : 2018-06-01 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_158 | <class 'dict'> : {
+"id" : 222
+"month" : "June"
+"day" : 8
+"year" : 2018
+"title" : "– G-d’s Commitment to Us"
+"span" : (797365, 797414)
+"index_in_file" : 158
+"datetime" : 2018-06-08 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_157 | <class 'dict'> : {
+"id" : 223
+"month" : "June"
+"day" : 15
+"year" : 2018
+"title" : "– Korah the Demagogue"
+"span" : (793652, 793693)
+"index_in_file" : 157
+"datetime" : 2018-06-15 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_156 | <class 'dict'> : {
+"id" : 224
+"month" : "June"
+"day" : 22
+"year" : 2018
+"title" : "– Moses, a Stone and Humility"
+"span" : (790430, 790483)
+"index_in_file" : 156
+"datetime" : 2018-06-22 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_155 | <class 'dict'> : {
+"id" : 225
+"month" : "June"
+"day" : 29
+"year" : 2018
+"title" : "– Making Good Choices"
+"span" : (786840, 786881)
+"index_in_file" : 155
+"datetime" : 2018-06-29 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_154 | <class 'dict'> : {
+"id" : 226
+"month" : "July"
+"day" : 7
+"year" : 2018
+"title" : "– Judaism: You Inherit What You Love"
+"span" : (781587, 781646)
+"index_in_file" : 154
+"datetime" : 2018-07-07 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_153 | <class 'dict'> : {
+"id" : 227
+"month" : "July"
+"day" : 13
+"year" : 2018
+"title" : "– The Truth of Your Words In last week's parsha we learned of many of the preparations that were made in anticipation of the future takeover of Canaan and the establishment of biblical Israel. The parsha for this Shabbat comes from the last two parshas in the Book of Numbers. Collectively, they are known as "Matot-Masei." The triennial reading is at 32:1-33:49. The Israelites are now in Moab on the eastern side of the Jordan river in the vicinity of Jericho which is located on the western side of the river. The first theme that appears concerns the vows or oaths taken by daughters and wives. The question presented is whether the father of an unmarried daughter, or a husband, can annul the vow or oath taken by his daughter or wife. The answer is yes so long as the father or husband annuls the oath or vow on the day he first finds out about it. If he does not act that day, he loses his ability to annul the vow or oath and the daughter or wife must fulfill the obligation. We read last week of the Zelophehad sisters who successfully received the right to their deceased father's future portion of land in the Promised Land. Now the tribes of the Reubenites and Gadites, who were cattlemen, raise an issue regarding their portions. They sought permission to take the land on which they are now sitting on the eastern side of the Jordan in lieu of any entitlement to a land portion in the Promised Land across the river. They had determined that"
+"span" : (777247, 777294)
+"index_in_file" : 153
+"datetime" : 2018-07-13 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_152 | <class 'dict'> : {
+"id" : 228
+"month" : "July"
+"day" : 20
+"year" : 2018
+"title" : "-"
+"span" : (774003, 774027)
+"index_in_file" : 152
+"datetime" : 2018-07-20 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_151 | <class 'dict'> : {
+"id" : 229
+"month" : "July"
+"day" : 27
+"year" : 2018
+"title" : "– The Shema"
+"span" : (770613, 770646)
+"index_in_file" : 151
+"datetime" : 2018-07-27 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_150 | <class 'dict'> : {
+"id" : 230
+"month" : "August"
+"day" : 3
+"year" : 2018
+"title" : "- Gratitude"
+"span" : (767249, 767283)
+"index_in_file" : 150
+"datetime" : 2018-08-03 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_149 | <class 'dict'> : {
+"id" : 231
+"month" : "August"
+"day" : 10
+"year" : 2018
+"title" : "– Rules for Daily Living: Ways to Identify as a Jew"
+"span" : (764414, 764469)
+"index_in_file" : 149
+"datetime" : 2018-08-10 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_148 | <class 'dict'> : {
+"id" : 232
+"month" : "August"
+"day" : 17
+"year" : 2018
+"title" : "– Humility and Justice We find ourselves this week again reading about Moses' second discourse to the Israelites, part three. But this time the subject matter of the rules being discussed changes to, in a word, justice. Indeed, we find that the pursuit of justice is a condition precedent for Israelite success in their new land. The parsha is known as "Shofetim" and is found in Deuteronomy 18:6-19:13. The Israelites are told that they shall appoint judges in each tribe and in all settlements of the new land and those judges "…shall govern the people with due justice." Each appointed judge must not judge unfairly, must be impartial, and shall not take bribes."
+"span" : (759844, 759888)
+"index_in_file" : 148
+"datetime" : 2018-08-17 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_147 | <class 'dict'> : {
+"id" : 233
+"month" : "August"
+"day" : 24
+"year" : 2018
+"title" : "– Honesty and Human Dignity Last week we read about concepts dealing with justice as recited by Moses to the Israelites. This week Moses continues part three of his second discourse. The parsha is known as "Ki Tetzei" and is found in Deuteronomy 23:8-24:13. Included in Ki Tetzei is a large variety of additional laws. Chumash Etz Hayim divides them into thirty-five headings! But fear not. We shall only mention the following: You cannot carry or have in your house "alternate weights and measures, larger and smaller. You must have completely honest weights [and measures…]."Verses 13-15. Rashi said, "It is not different sizes that are forbidden, but their use for deception. He must not use the larger weight to buy and the smaller one to sell." Rashban (1085-1174 C.E.) opined, "completely honest" means "a single and therefore honest weight for each unit, not two smaller weights." FYI, Rashban was the grandson of Rashi. Given the times in which we find ourselves today, perhaps the most significant commentator on the above language is Ibn Ezra (1089-1164 C.E.) who wrote "it is well known that a country where justice rules will endure. Justice is a solid foundation, while crookedness is destruction - the wall may collapse at any instant.""
+"span" : (756556, 756605)
+"index_in_file" : 147
+"datetime" : 2018-08-24 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_146 | <class 'dict'> : {
+"id" : 234
+"month" : "August"
+"day" : 31
+"year" : 2018
+"title" : "– The Covenant (Torah) Written in Stone"
+"span" : (752590, 752645)
+"index_in_file" : 146
+"datetime" : 2018-08-31 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_197 | <class 'dict'> : {
+"id" : 181
+"month" : "September"
+"day" : 1
+"year" : 2018
+"title" : "– Human Beings and Animals Must Be Treated With Respect"
+"span" : (965872, 965935)
+"index_in_file" : 197
+"datetime" : 2018-09-01 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_145 | <class 'dict'> : {
+"id" : 235
+"month" : "September"
+"day" : 7
+"year" : 2018
+"title" : "– The Renewed Covenant We read last week about the many blessings that would come to the Israelites once they accepted the covenant. And we read about the multitude of curses that would befall them if they failed to live by it. We also read about an elaborate set of ceremonies that would take place soon after the Israelites would cross the Jordan River, involving leaders of the twelve tribes standing atop Mt. Gerizim and Mt. Ebo in an area that today is near Nablus in the West Bank, with the people presumably located in the area below and in between the two mountains as the leaders recited those blessings and curses! This week's parsha is known as "Nitzavim" and is found in Deuteronomy 29:9- 30:20. One of the consistent themes mentioned by commentators about the Torah is that it is not necessarily written in chronological order. One could argue that Nitzavim is an example of that observation. We find Moses giving the last part of his third speech in what has been described as a "summons to ratify the covenant in Moab." All of the Israelites (and others who live/work among them) are before G-d. Ibn Ezra (1089-1164, Spain)"
+"span" : (748721, 748767)
+"index_in_file" : 145
+"datetime" : 2018-09-07 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_144 | <class 'dict'> : {
+"id" : 236
+"month" : "September"
+"day" : 14
+"year" : 2018
+"title" : "– Truly Meaningful Prayer In our reading last week we learned about a renewal of the covenant by the Israelites as they were in the midst of preparations for crossing the Jordan into Israel. This week's parsha is known as "Vayelekh," and is found in Deuteronomy 31:1-31:30. For many weeks we have been reading about the ongoing relationship between G-d and Moses, it’s high and low points. Therein lies what we really want to talk about. But first let us learn of the high drama in our parsha. We find Moses informing the Israelites that he has reached 120 years of age and can no longer be active; and that G-d told him he cannot cross into Israel. But for the last few weeks we have been reading the speeches ably delivered by Moses to the Israelites in which he taught them Torah. He’s been a very active person. So is Moses really no longer able to be an active person? According to Rashi, Moses was really saying that he was no longer allowed to be active. His authority had been taken from him and given to Joshua. In other words, it was time for new leadership."
+"span" : (743136, 743186)
+"index_in_file" : 144
+"datetime" : 2018-09-14 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_143 | <class 'dict'> : {
+"id" : 237
+"month" : "September"
+"day" : 21
+"year" : 2018
+"title" : "– Why Do Bad Things Happen To Good People?"
+"span" : (739385, 739440)
+"index_in_file" : 143
+"datetime" : 2018-09-21 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_142 | <class 'dict'> : {
+"id" : 238
+"month" : "September"
+"day" : 28
+"year" : 2018
+"title" : "– Choose the Right Path Now we are in the midst of Sukkot, the third holiday during the High Holiday period that began with Rosh Hashanah and Yom Kippur. Sukkot will end this Sunday evening. In the Torah it is also referred to as the Feast of Ingathering that refers to the final harvest of the year in Israel and the storing of that harvest in anticipation of, hopefully, the coming rainy season. So what is a Sukkah (or booth)? A Sukkah is a four-sided "structure" with a "roof" usually of tree boughs or other natural material. The idea is that one who is standing or sitting in a Sukkah is able to see the sky through the roof covering. Assorted fruits and vegetables are often hung from the roof as well. Typically it is not a very sturdy structure due to its temporary nature. In our climate the fact that the roof is open to the sky means that one quickly learns to be ready for weather surprises. It's importance and meaning is realized by experiencing the totality of"
+"span" : (735607, 735655)
+"index_in_file" : 142
+"datetime" : 2018-09-28 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_141 | <class 'dict'> : {
+"id" : 239
+"month" : "October"
+"day" : 5
+"year" : 2018
+"title" : "– Creation Is Around Us During Simchat Torah last week the congregation read from the last parsha ("V'zot Ha-B'rakhah") in Deuteronomy, followed by a reading from the very first parsha in Genesis. In the last parsha of Deuteronomy, Moses handed off leadership to Joshua and went to Mt. Nebo and climbed to the summit of Pisgah, the highest point across from Jericho. This provided Moses the opportunity to see most of Israel. Then Moses died there. He was buried in an unknown place in Moab. This week begin year three of the triennial annual Torah reading cycle. Our parsha this week is found in Genesis 5:1-6:8. It is known as "B'reishit," Up to this point, creation has occurred. Adam and Eve have already eaten the forbidden fruit and Cain has already killed Able in the world's first murder. There is a genealogical presentation of the 10 generations covering the period from Adam to Noah."
+"span" : (732722, 732771)
+"index_in_file" : 141
+"datetime" : 2018-10-05 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_140 | <class 'dict'> : {
+"id" : 240
+"month" : "October"
+"day" : 12
+"year" : 2018
+"title" : "– Goodness: Adam and Eve, Cain and Abel, Noah and the Tower of Babel Our reading last week ended in the tenth generation of the family tree of Adam, with the appearance of Noah.Up  to that point, the parsha had taken us through the story of Adam and Eve as well as the murder of Abel by his brother Cain. Noah, on the other hand, was deemed to be a righteous person, i.e., blameless for the human depravity of all those who came before him. At the end of the reading, G-d had decided to destroy humanity and start over again with Noah. This week's reading is appropriately named "Noah" and is found in Genesis 11:1- 11:32. G-d gave Noah specific instructions about building an ark for the purpose of saving those who would survive the coming flood. When built the ark was to be about 1 1/2 football fields long, about 75 feet in width, about 45 feet in height, with a draft of 16 1/2 feet and a displacement of about 43,000 tons. According to Rashi, it was to have three decks: the top deck for people, the middle deck for animals and a bottom deck for dung!"
+"span" : (727654, 727707)
+"index_in_file" : 140
+"datetime" : 2018-10-12 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_139 | <class 'dict'> : {
+"id" : 241
+"month" : "October"
+"day" : 19
+"year" : 2018
+"title" : "– Abram to Abraham, Sarai to Sarah: The Covenant is Established This week we are reading our third parsha of the year, known as "Lekh L'kha." It is found in Genesis 16:1-17:27. G-d continues in His quest to establish righteous human beings. You may recall that He started with Adam and Eve. After that did not work out, He decided to start over with Noah and his family, whom He thought were righteous; and upon the restoration of life after the flood, the Tower of Babel incident occurred. Thus far, G-d had attempted to reach His goal with an individual (Adam), followed by a second one (Eve); followed by the family of Noah, all for naught. That brings us to our reading in which G-d is attempting a new strategy:  the creation of a righteous people."
+"span" : (722393, 722451)
+"index_in_file" : 139
+"datetime" : 2018-10-19 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_138 | <class 'dict'> : {
+"id" : 242
+"month" : "October"
+"day" : 25
+"year" : 2018
+"title" : "– Angels, Commitment: Abraham and Isaac Our reading ended last week after G-d had entered into the covenant with Abraham. This week we are reading the parsha known as "Vayera," meaning "G- d appeared" or "was seen." There are at least six stories in Vayera. Here are a few of them: First, we find Abraham sitting outside of his tent and Sarah is inside. G-d appears to Abraham. But then three men appear, to whom Abraham immediately gives his attention by urging them to visit, have a meal, etc. The men agree and soon a meal is prepared. As they eat, one of them asks the whereabouts of Sarah. Up to this point there had been no discussion of her. Abraham tells them she is in the tent. Then one of the men tells Abraham (while Sarah is listening) that in a year"
+"span" : (716950, 717002)
+"index_in_file" : 138
+"datetime" : 2018-10-25 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_137 | <class 'dict'> : {
+"id" : 243
+"month" : "November"
+"day" : 2
+"year" : 2018
+"title" : "-  Isaac and Ishmael Together: Yes We Can Dear All,"
+"span" : (712198, 712257)
+"index_in_file" : 137
+"datetime" : 2018-11-02 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_136 | <class 'dict'> : {
+"id" : 244
+"month" : "November"
+"day" : 8
+"year" : 2018
+"title" : "– In Recognition of the 80th Anniversary of Kristallnacht"
+"span" : (696746, 696801)
+"index_in_file" : 136
+"datetime" : 2018-11-08 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_135 | <class 'dict'> : {
+"id" : 245
+"month" : "November"
+"day" : 9
+"year" : 2018
+"title" : "- Deceit Last week we read about the effort to find a suitable wife for Isaac. It resulted in Rebekah becoming Isaac's wife. The parsha ended with the death of Abraham and his burial. Isaac and Ishmael accomplished the burial together. Our parsha this week is known as "Toledot." It can be found in Genesis 27:28- 28:9. Rebekah and Isaac had twin boys. The first to be born was Esau. He had a ruddy complexion and lots of hair. Jacob was born second, as he held the heel of his brother. Jacob had smooth skin. As the two boys grew, each one developed his own favorite things to do. Esau loved being an outdoorsman. He loved to hunt. Jacob loved to stay in camp. He was a mild-mannered person. Unfortunately, each of their parents favored a different boy. Jacob favored Esau and Rebekah favored Jacob. As the first-born, Esau should have received his father's blessing of birthright that usually was given to a first-born son. However, that did not happen. Upon returning from a hunt hungry and tired, Esau saw Jacob eating lentil stew. Esau asked Jacob to share some of the stew with him. Jacob responded by agreeing to give Esau some stew if Esau agreed to give Jacob his birthright. Apparently, Esau had not yet realized the importance of his birthright. According to Ibn Ezra the birthright was the right to inherit a double share of his father's property. Esau agreed to give Jacob his birthright and had his meal. Thus, Ezra enjoyed a meal as Jacob had effectively become the first-born son by agreement! But apparently no one told Isaac about this. There is yet another, more complicated, situation that occurred in Toledot involving the two brothers, Rebekah and Isaac, who by this time had become quite old and virtually blind. Isaac asked Esau to hunt for a favorite animal he enjoyed eating; once he had eaten the meal, Isaac told Esau he would give him his blessing (of birthright) before he died. But Rebekah overheard the conversation and told Jacob about it. She told Jacob to get two animals and she would prepare the meal that Isaac wanted, so that Jacob could bring it to Isaac in order to receive the blessing instead of Esau! Rebekah prepared the meal and before Jacob took the meal to Isaac, she covered Jacob's hands and neck with goat skins and had him put on Esau's clothing. When Jacob brought the meal to Isaac, he asked Jacob who he was. Jacob identified himself as Esau. Isaac felt Jacob's skin and observed that the voice he heard was that of Jacob but the skin he touched was that of Esau. Isaac asked Jacob again whether he was Esau and Jacob said he was. After he had eaten the meal, Isaac asked Jacob to come close so he could smell Jacob's clothing to make sure he was talking with Esau. It seems obvious that Isaac was suspicious about the identity of Jacob. Nevertheless, he then gave Jacob the blessing he had intended to give Esau."
+"span" : (692319, 692352)
+"index_in_file" : 135
+"datetime" : 2018-11-09 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_134 | <class 'dict'> : {
+"id" : 246
+"month" : "November"
+"day" : 16
+"year" : 2018
+"title" : "– Jacob’s Ladder and Prayer As mentioned last week, Jacob would soon come to learn what it was like for his father, whom Jacob had deceived in order to receive the first-born's birthright. And so this week brings us to that lesson. The parsha this week is known as "Veyetze" and is found in Genesis 31:17-32:3. In order to find a wife, Jacob was encouraged by his father (at the behest of Jacob's mother) to travel to the home of Laban, Jacob's uncle and the brother of Jacob's mother. He was also urged to leave because Esau wanted to kill him because of the first-born birthright incident. One the first night of his long journey to Haran in Mesopotamia, Jacob slept in the open, using a rock as a pillow. During the night he had a dream in which he saw a stairway that extended from the ground up into the sky. On the stairway were angels that were going up and down the stairs. Jacob also saw G-d who spoke to him saying that He would protect him and He entered into the covenant with Jacob, just as He had done with Isaac and Abraham. When Jacob awoke in the morning he suddenly realized that he had been in the presence of G-d without knowing it. Jacob named the location "Bethel." Soon upon arriving in Haran, Jacob met Rachel, one of Laban’s daughters, who was tending to Laban's sheep. Jacob quickly determined that he was going to marry Rachel. Jacob and Laban enter into an agreement that required Jacob to work for Laban for seven years, after which Laban would give Rachel to Jacob in marriage. Seven years passed in which Jacob fulfilled his end of the bargain. Then the time came when the marriage was to be consummated. Once night fell, Jacob went to sleep with the person whom he thought was Rachel. However, Laban had substituted Leah, his oldest daughter, for Rachel without the knowledge of Jacob. Not until Jacob woke up the next morning did he realize that he had been tricked into a marriage with Leah instead of Rachel. Jacob protested to Laban about this. In response, Laban explained that it was their custom to marry off the oldest daughter first. Laban offered to enter into another agreement with Jacob: for another seven years of work, Laban would then give Jacob his remaining daughter, Rachel. Jacob agreed to this and worked another seven years for Laban before he then married Rachel as his second wife. It was not until Jacob was tricked by Laban that he fully understood the wrong that he had perpetrated upon his own father, Isaac, when he tricked Isaac into giving him the blessing of the first-born which Isaac had intended to give to Esau."
+"span" : (686748, 686810)
+"index_in_file" : 134
+"datetime" : 2018-11-16 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_133 | <class 'dict'> : {
+"id" : 247
+"month" : "November"
+"day" : 23
+"year" : 2018
+"title" : "– Fear Versus Anxiety"
+"span" : (681203, 681252)
+"index_in_file" : 133
+"datetime" : 2018-11-23 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_132 | <class 'dict'> : {
+"id" : 248
+"month" : "November"
+"day" : 30
+"year" : 2018
+"title" : "– Challenges The parsha this week is known as "Vayeshev" and is found at Genesis 39:1- 40:23. It begins with Jacob having resettled in Canaan. He is no longer referred to as "Jacob." His name now is "Israel." Joseph is Israel's favorite son. Joseph possesses a coat of many colors that Israel gave to him as a token of his affection and as a symbol that Joseph was to head the family upon Jacob's death. But his brothers greatly disliked Joseph. One day when his brothers were away tending the family's sheep, Jacob asked Joseph to find the herd and his brothers to check on them. Joseph did eventually find them. But before he saw the herd and his brothers, they saw him coming toward them. By the time Joseph had caught up with them, they had prepared a pit into which they threw him, without his coat. Knowing that Israel would ask them about Joseph when they returned home, they soaked the coat in the blood of a small sheep. When they got home, they presented the bloodied coat as evidence that Joseph must have been killed by an animal and left to die. Without any further information, Jacob went into mourning. Actually, the brothers had sold Joseph to an Ishmaelite caravan. According to Rashi, Joseph had been sold two more times. The Ishmaelites sold him to Midianites and they sold him to an Egyptian, Potiphar, who was the chief steward of Pharaoh."
+"span" : (677325, 677365)
+"index_in_file" : 132
+"datetime" : 2018-11-30 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_131 | <class 'dict'> : {
+"id" : 249
+"month" : "December"
+"day" : 7
+"year" : 2018
+"title" : "– Joseph, Second in Command of Egypt Hopefully, you are not in latke overload yet and have gotten a lot out of the observance of Hanukah so far. In last week’s parsha, Joseph dealt with a number of challenges, ending as he resided in an Egyptian jail cell. This week, Joseph’s fortune turns around completely. This week's Torah portion is known as "Mikketz" and is found in Genesis 4344:17. Note that we are nearing the end of Genesis, which has fifty chapters. Our story this week begins with one of Pharaoh’s dreams that no one in his court could decipher. So he asked Joseph to interpret it for him. Thus, Pharaoh learned that Egypt would experience 7 years of plenty followed by 7 years of famine. He made Joseph the person in charge of managing the effort to bring Egypt through the next 14 years successfully. Joseph was given a new name: Zaphenath-paneah meaning, “chief steward in the realm in the face of famine." Thus, Joseph had become a powerful person in Pharaoh’s court. Next we learn that Canaan was having a famine too. As a result, Israel (formerly known as Jacob) sent his sons to Egypt to buy grain, but without Benjamin. The sons went to Egypt and in the process of buying grain, came before Joseph to make the purchase. Joseph immediately knew with whom he was dealing. But his brothers had no idea they were dealing appearing before Joseph. Joseph accused his brothers of being spies and he arrested Simeon, demanding that in order to absolve them the brothers had to go home and return with Benjamin; only then would Joseph know they were innocent. The brothers minus Simeon returned to Canaan, reported to Israel what had happened, and returned to Egypt with Benjamin and more money to buy more grain. Again the brothers met with Joseph. Simeon was released, more grain was purchased and they were sent back to Canaan. But, before his brothers went on their way back to Canaan with their grain, Joseph had his servant plant Joseph's own silver goblet in Benjamin's sack. After his brothers were on their way home, he sent his servant after them to accuse them of having stolen the goblet. A search was made on the spot and the goblet was found. The brothers returned to appear before Joseph again. Benjamin became Joseph's bondman and the rest of the brothers were sent back to Canaan."
+"span" : (674195, 674254)
+"index_in_file" : 131
+"datetime" : 2018-12-07 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_130 | <class 'dict'> : {
+"id" : 250
+"month" : "December"
+"day" : 14
+"year" : 2018
+"title" : "– Joseph the Leader, Revealed Divinity As last week's parsha closed, Joseph, second in command in Egypt, made Benjamin his bondman and ordered the rest of his brothers to return to their home in Canaan. Benjamin was about to be sent to jail. This week, the parsha is known as "Vayiggash" and is found in Genesis 46:28-47:27. As it begins, we find all of the brothers are still in the presence of Joseph. Judah, the fourth son of Jacob, speaks to Joseph informing him of how distraught Jacob had been when he had been told that Joseph had been killed by an animal, and how devastating it would be for Jacob if the brothers now returned to Jacob without Benjamin. Instead, Judah asked Joseph to make himself Joseph's bondman in place of Benjamin. Then a stunning moment occurred. Upon hearing Judah, Joseph was overcome with emotion and ordered all but his brothers to leave the room. Then Joseph proceeded to reveal to his brothers his true identity. The brothers were dumbfounded and probably scared since they had sold Joseph into slavery. But Joseph hugged all of his brothers and they all wept. Joseph told them not to be afraid, since they had not left him in the desert. Instead, it was G-d who had done so and kept him alive, and brought him to Egypt to become almost as powerful as the Pharaoh. Joseph said it was G-d who had saved him so that he could preserve the lives of his father and brothers, and the Egyptians, during the coming famine. The famine was well under way in Canaan and was coming to Egypt. With Pharaoh's agreement, Joseph gave his brothers wagons and provisions to go back to Canaan to explain to Jacob that Joseph was alive and second in command of Egypt and he wanted Jacob, his family and their possessions to be brought to Egypt where they would live in peace in Goshen. After recovering from the shock, Jacob immediately said he had to go to Egypt to see Joseph. Jacob and his clan totaling some 70 people along with all their possessions and herds moved to Egypt. At the amazing age of 130, Jacob was introduced to Pharaoh and gave him a blessing! The clan lived in Goshen, in the land of Ramses and was sustained by their efforts and Joseph. The famine then hit Egypt. In the years leading up to the famine, Joseph had stockpiled seed and grain. In the first years of famine, Egyptians bought food rations from Joseph on behalf of Pharaoh. As time passed, the Egyptians ran out of money and paid for rations by turning in their livestock. When the livestock were depleted, they bartered for seed with their land and became serfs to Pharaoh on the condition that Pharaoh would receive 1/5th of their grain"
+"span" : (668884, 668941)
+"index_in_file" : 130
+"datetime" : 2018-12-14 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_129 | <class 'dict'> : {
+"id" : 251
+"month" : "December"
+"day" : 21
+"year" : 2018
+"title" : "– Was Jacob a Prophet? Our story ended last week after Jacob and his sons had reunited with Joseph, and all of Jacob's clan was living in Egypt. This week brings us to the last parsha in Genesis, known as "Vayehi." It is found in Genesis 49:27-50:26. Jacob is sensing that he is nearing the end of his life. He is 147 years old now and has lived in Egypt for seventeen years. He asks Joseph to visit him. Joseph promises his father that he will bury him in the place of his fathers, not in Egypt. The place of his fathers is the Cave of Machpelah in Canaan. Jacob also gives Joseph another portion of his inheritance, thus raising Joseph's status from the fourth- born son to that equal to the first-born son. Subsequently, Jacob has all of his son's visit him. It is Jacob's intention to tell each son "what is to befall him," meaning what is his future. But as he attempts to do so, he is unable to find the words. Instead, Jacob blesses his sons and also reproaches some of them about their less than perfect characteristics. Soon thereafter, Jacob dies. According to Rashi, the inability of Jacob to give prophecy to his sons occurred because the Shechinah, the presence of G-d, was not with him. With the permission of Pharaoh, Joseph proceeded to take his father to Canaan for burial. The entourage that accompanied them was amazing, including: the households of Joseph and his brothers, officials of Pharaoh, senior members of the court, Egyptians dignitaries, complete with chariots, etc. Presumably after all had returned from Canaan, Joseph's brothers worried that he would harbor a grudge against them for the horrible things they had done to him years earlier. They asked for his forgiveness as they offered themselves to be his slaves. In response, Joseph once again said to his brothers that he knew they had intended to harm him, but"…G-d intended it for good…the survival of many people." Because of his position, Joseph was able to save, not only the people of Egypt, but also his own family by his management of the Egyptian crops. Joseph forgave his brothers."
+"span" : (663972, 664025)
+"index_in_file" : 129
+"datetime" : 2018-12-21 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_128 | <class 'dict'> : {
+"id" : 252
+"month" : "December"
+"day" : 28
+"year" : 2018
+"title" : "– Pharaoh’s Daughter, Heroine We completed the Book of Genesis last week with the death of Joseph; and thus the age of the Patriarchs closed for us. As we now begin the Book of Exodus the overriding subject matter changes from the development of a family to the evolution of a nation. The parsha is known as "Sh'mot," which is also the Hebrew for "Exodus." It is found in Exodus 4:18-6:1. As it opens, we find that Joseph, his brothers and all of that generation have died. The Israelites in Egypt have been prolific and successful. But the current Pharaoh is someone who never knew Joseph. In fact, the good fortune of the Israelites and their increasing numbers in Egypt had come to be viewed by the Pharaoh as a potential threat. He worried that in any future conflict with an adversary, the Israelites might not support the Egyptian cause. Pharaoh's answer was to decree harsh labor for the Israelites who thus became slaves. But they still multiplied. According to Rashi, the Pharaoh's astrologers told him that a boy would be born who would save the Israelites. So Pharaoh"
+"span" : (656678, 656730)
+"index_in_file" : 128
+"datetime" : 2018-12-28 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_76 | <class 'dict'> : {
+"id" : 305
+"month" : "January"
+"day" : 3
+"year" : 2019
+"title" : "– Forgiveness and Family"
+"span" : (403404, 403458)
+"index_in_file" : 76
+"datetime" : 2019-01-03 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_127 | <class 'dict'> : {
+"id" : 253
+"month" : "January"
+"day" : 4
+"year" : 2019
+"title" : "– THE Name of G-d Last week the parsha ended as Moses asked G-d why He had sent him to Pharaoh to ask for the release of the Israelites, since the result was their life had become much harder. Our parsha this week is known as "Va'era" and is found in"
+"span" : (652011, 652054)
+"index_in_file" : 127
+"datetime" : 2019-01-04 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_126 | <class 'dict'> : {
+"id" : 254
+"month" : "January"
+"day" : 11
+"year" : 2019
+"title" : "– Passover: Foundation of Jewish Identity Our reading last week ended with the initiation of the seventh plague against the Egyptians, part of a series of attempts to change the mind of Pharaoh so he"
+"span" : (646847, 646902)
+"index_in_file" : 126
+"datetime" : 2019-01-11 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_125 | <class 'dict'> : {
+"id" : 255
+"month" : "January"
+"day" : 18
+"year" : 2019
+"title" : "– Splitting the Sea: Supernatural or Natural? Last week we read of the birth of the Israelite people, the basic requirements of Passover and its importance to Jewish identity. This week the parsha is known as "B'Shallah," and is found in Exodus 14:26-17:16. The narrative about the Israelites picks back up. From a broad perspective, we learn that G-d would lead the Israelites on a much longer route toward Canaan by going through the Sea of Reeds, as opposed to proceeding through the land"
+"span" : (640960, 641026)
+"index_in_file" : 125
+"datetime" : 2019-01-18 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_124 | <class 'dict'> : {
+"id" : 256
+"month" : "January"
+"day" : 25
+"year" : 2019
+"title" : "– Revelation and Decalogue The parsha last week was the story of the exodus out of Egypt through the split Sea of Reeds. This week we are reading parsha "Yitro" that is found in Exodus 18:1-20:22. We know the name Yitro as Jethro. He was the priest of Midian and the father of Zipporah, who was the wife of Moses. You may recall that earlier in our readings we saw that Moses sent Zipporah and their two sons back to Midian for safety."
+"span" : (635605, 635658)
+"index_in_file" : 124
+"datetime" : 2019-01-25 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_123 | <class 'dict'> : {
+"id" : 257
+"month" : "February"
+"day" : 1
+"year" : 2019
+"title" : "– Torah and Immigration During the last two weeks we read about the two seminal events in Jewish history, the exodus from Egypt and the revelation of the Ten Commandments and thus the Torah at Mt. Sinai. This week our reading is in parsha "Mishpatim," or in English, "laws." It is found at Exodus 23:20-24:18."
+"span" : (630750, 630796)
+"index_in_file" : 123
+"datetime" : 2019-02-01 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_122 | <class 'dict'> : {
+"id" : 258
+"month" : "February"
+"day" : 8
+"year" : 2019
+"title" : "-  Today’s Synagogue and Home Like Mishkan Last week we saw how the Book of Exodus turned from its narrative to setting forth laws concerning various topics. We keyed on two verses dealing with how we should treat "strangers," i.e., immigrants. We learned that as Jews each of us is a "stranger," given our history and values. We should welcome immigrants (within reasonable parameters) to our shores, since we were once "strangers." This week we read parsha "Terumah," which means "gift offering" in English. It contains instructions for the building of the mishkan or tabernacle in preparation for the coming start of a long journey to Canaan. We read previously how Moses was able to communicate with G-d on Mt. Sinai, where He resided. Indeed, at one point G-d came down to the lower reaches of the mountain, in the form of a cloud, within sight of the assembled Israelites in order to demonstrate to them His awesome presence and commitment to them if only they would commit to adhering to His laws. That mutual commitment was made there. But where will the Devine presence reside during the journey of His People to Canaan so He can lead them on their way? The answer is the mishkan. It will be the dwelling place of G-d's presence within the camp of the Israelites. There is no visual presentation of the mishkan in the Torah, although our ChumashEtz Haimcontains a rendition of what one person thought it might have looked like based upon parsha Terumah."
+"span" : (626940, 626992)
+"index_in_file" : 122
+"datetime" : 2019-02-08 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_121 | <class 'dict'> : {
+"id" : 259
+"month" : "February"
+"day" : 15
+"year" : 2019
+"title" : "– The High Priest’s “Uniform,” Engraved Stones: Ritual v. Values, Stories and Concepts Last week we read about the building of a mishkan or tabernacle that will serve as the home of G-d's presence among the Israelites during their upcoming journey toward Canaan. This week's parsha continues with different aspects of the mishkan: the ordination of the priesthood that will be responsible for operating the mishkan and the elaborate garments that the High Priest, the Kohel Gadol, will wear. The parsha is known as "Tetzaveh" and is found at Exodus 29:19-30:10. It also contains two other interesting points. First, as you know the Book of Exodus is the second of the Five Books of Moses. It is interesting that Tetzaveh is the only parsha in the last four of the Books of Moses in which Moses is neither named nor speaking. Moses also has responsibilities involving the making of the garments to be worn by the High Priest. The ornate garments  were meant to elevate the holiness of Aaron as the High Priest. Second, the parsha begins with the concept of light as a symbol of G-d. Aaron and his sons are given the duty to keep the lamps in the mishkan burning from evening to morning every day. A note in our Chumash Etz Hayim beautifully answers the question, "Why is light such a favorite symbol of G-d?"  "Perhaps because light itself cannot be seen. We become aware of its presence when it enables us to see other things. Similarly, we cannot see G-d, but we become aware of G-d's presence when we see the beauty of the world, when we experience love and the goodness of our fellow human beings. Similarly, fire has been used to symbolize G-d's presence. Like light, fire is not an object. It is the process of liberating the energy hidden in a log of wood or a lump of coal, even as G-d becomes real in our lives in the process of liberating the potential energy in each of us to be good, generous, and self-controlled. If light is the symbol of G-d, then fire -the product of human technology- represents human efforts to bring the reality of G-d into our world." That is why one will find a Nir Tamid, or Eternal Light, continuously burning above the bimah in each of our synagogues. It is a practice that relates back to the commandment given to Aaron and his sons to keep the mishkan's lamps burning all night."
+"span" : (620344, 620398)
+"index_in_file" : 121
+"datetime" : 2019-02-15 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_120 | <class 'dict'> : {
+"id" : 260
+"month" : "February"
+"day" : 20
+"year" : 2019
+"title" : "– Ten Commandments: What We Do and What We Think This week's parsha is known as "Ki Tissa" and is at Exodus 33:12-34:35. It contains several dramatic moments that occur in addition to a census and another injunction to keep Shabbat as evidence of the covenantal relationship between G-d and the Israelites. The Israelites are encamped near the foot of Mt. Sinai. Moses meets with G-d on the mountain for 40 days and nights. He receives from G-d what is the original set of stone tablets created and inscribed by G-d with the Ten Commandments. Meanwhile, the Israelites have no idea what happened to Moses because they have not seen him for weeks. A group of them approach Aaron about making a god. He instructs them to bring to him their gold jewelry. He proceeds to make the Golden Calf. It becomes the focal point of dancing and drinking by the Israelites."
+"span" : (616397, 616448)
+"index_in_file" : 120
+"datetime" : 2019-02-20 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_118 | <class 'dict'> : {
+"id" : 262
+"month" : "March"
+"day" : 8
+"year" : 2019
+"title" : "– Israelite Giving and Tzedakah This week we read the last parsha in the Book of Exodus. It is known as "Pekudei," and it is found in Exodus 39:22-40:38. Some view this parsha as the one to associate with the accounting profession. Why? Because in it Moses asked for a detailed accounting of how the donations of the Israelites were used in the building of the Tabernacle and Mishkan. For instance, 29 talents plus 730 shekels of gold were used in the project. What was a talent? According to Rashi, one talent equaled three thousand shekels. Thus, 87,730 shekels of gold were put to use in the effort. As for silver, 301,775 shekels of it were applied. Once all of the parts were created as commanded by G-d, He instructed Moses how and in what order the pieces were to be put together in order to complete the work. Furnishings of all kinds are described in the parsha in detail regarding what was made and the kinds of materials that were used to make each significant item. Once all the parts were ready to be used in the building effort, G-d gave Moses instructions how and in what order the various parts were to be put together. When Moses saw that the project was completed in a manner that followed the commands of G-d, he blessed the Israelites because all of them had participated in various ways toward the success."
+"span" : (608029, 608080)
+"index_in_file" : 118
+"datetime" : 2019-03-08 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_117 | <class 'dict'> : {
+"id" : 264
+"month" : "March"
+"day" : 22
+"year" : 2019
+"title" : "– Sacrifices and Connecting with G-d Last week we started the Book of Leviticus by reading about sacrifices. That led to the idea that each of us has a calling, i.e., a purpose in life. Finding what that purpose is can be challenging."
+"span" : (598148, 598205)
+"index_in_file" : 117
+"datetime" : 2019-03-22 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_116 | <class 'dict'> : {
+"id" : 265
+"month" : "March"
+"day" : 29
+"year" : 2019
+"title" : "– Moses and Aaron: Do Not Give Up, Lose Faith, Despair, Lose Your Humanity – Keep Going Last week we read about sacrifices to G-d as an early form of prayer. We also read about the interplay of prayer and intention. This week the parsha, known as "Shemini," is found in Leviticus 11:1-11:47. It begins where we left off last week. Now we are on the eighth and final day of the ordination ceremony. It is the first day of Nissan. Having completed the ordination, Moses tells Aaron and his sons to begin performing duties respectively as High Priest and priests. This is done before all of the elders of Israel (Israel is a reference to all of the Israelites). As they conduct sacrifices, G- d's presence appears and fire consumes what was on the altar. We are told that "all Israel fell on their faces" in sight of G-d's presence. Two of Aaron's sons, Nadab and Abihu, then offered a burnt offering that G-d had not asked them to do. They were consumed by fire and died. This left Aaron with his two remaining sons, Eleazar and Ithamar as priests. After consoling his brother, Moses then checked to confirm that all of the required sacrifices had been done properly. The priests were supposed to eat a sin offering in the Tabernacle. Instead, they made it a burnt offering. These two incidents reinforced the necessity for the priests to perform their duties as instructed. The remainder of Shemini sets forth the rules defining what animals may and may not be eaten. They are separated into different categories: land animals, water animals, birds, and winged swarming things. Some of these categories are further divided by certain specific characteristics. You no doubt will be happy to learn that locusts and crickets are ok! What is the meaning of what happened to Nadab and Abihu? Footnotes in our Chumash Etz Hayim inform us that the Torah does not tell us exactly what they had done to be struck down. Commentators over the generations have suggested a variety of possible answers varying from being drunk to being too pious."
+"span" : (593622, 593679)
+"index_in_file" : 116
+"datetime" : 2019-03-29 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_115 | <class 'dict'> : {
+"id" : 266
+"month" : "April"
+"day" : 5
+"year" : 2019
+"title" : "– Ritual Cleanliness and Childbirth Last week we read how Moses and Aaron dealt with the deaths of Nadab and Abihu, two of Aaron's sons, who died as they were acting as priests during certain ceremonies in the Tabernacle. Both Moses and Aaron dealt with their grief as they continued to perform their respective duties. They did not give up on their lives and their responsibilities. The last part of the parsha defined what foods one can and cannot eat while maintaining one's ritual cleanliness. Put another way, it defined what one can and cannot put into one's body. This week the parsha is known as "Tazria." It is found in Leviticus 12:1-13:28. It is about what comes out of one's body and what one has to do in order to regain one's ritual cleanliness. Chapter 12 is about childbirth. Chapter 13 is about "scaly affection of the skin." A woman who gave birth had to wait a specified period of time before she could appear at the Tabernacle and later the Temple. She also had to bring two sacrificial offerings as well in order to become ritually clean again. R. Jonathan Sacks writes about Tazria and childbirth in his Covenant and Conversation piece this week. First he gives us the fundamental concept involved. The terms that apply in Hebrew are "tamai" and "tahor." Sacks says that "tamai" does not mean impure or defiled but, "it is a technical term meaning that one is in a condition that prevents him [or her] from entering the Tabernacle or Temple. 'Tahor' means the opposite, that he [or she] may enter." Sacks continues, "The Tabernacle and later the Temple, were symbols of the presence of G-d within the human domain…But they were only symbols, because in monotheism G-d is everywhere equally. The very concepts of place and time in relation to G-d are metaphorical. It is not that G-d is here rather than elsewhere but that we, as humans, feel His presence here rather than elsewhere. It was essential therefore that, from a human perspective, the experience of being in the domain of the holy was an experience of pure transcendence.""
+"span" : (588175, 588230)
+"index_in_file" : 115
+"datetime" : 2019-04-05 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_114 | <class 'dict'> : {
+"id" : 267
+"month" : "April"
+"day" : 12
+"year" : 2019
+"title" : "– Lashon Hara: The Worst Sin Have you ever wondered what are the really basic differences between Judaism and all other religions? Whether you have or not, we think you will find this week's message enlightening, thanks to the beautiful writing of R. Jonathan Sacks in his Covenant and Conversation piece for this week’s parsha. The parsha this week is known as "Metsora" and it is found in Leviticus at 14:33- 15:33. It continues descriptions of how additional types of ritual impurity could be cleansed such that the individuals involved would once again be declared to be ritually clean. One impurity was the skin condition of being leprous. Another was something like mold or mildew that could grow in one's clothes and/or on the walls of one's home. According to R. Sacks, our Sages said, "such conditions were a punishment for one specific sin, 'lashon hara,' -evil speech. According to Maimonides, a person commits lashon hara when he 'speaks disparagingly of his fellow, even though he speaks the truth." Put another way, speaking evil words was considered to be extremely serious. Sacks tells us the Sages viewed it "as bad as all three cardinal sins together - idol worship, bloodshed, and illicit sexual relations." We dare say that all of us have spoken disparagingly about someone else at some time in our lives. Why is lashon hara considered to be such a serious sin? R. Sacks informs us that "Judaism, like other religions, has holy places, holy people, sacred times, and consecrated rituals. What made Judaism different, however, is that it is supremely a religion of holy words. With words G-d created the Universe: 'And G-d said, Let there be…and there was.' That is why lashon hara, the use of language to harm, is not merely a minor offense. It involves taking something that is holy and using it for purposes that are unholy. It is a kind of desecration." Sacks continues to explain the importance of words in Judaism. "The first principle of language in Judaism is that it is creative. We create worlds with words. The second principle: Abrahamic monotheism introduced into the world the idea of a G-d who transcends the universe, and who therefore cannot be"
+"span" : (582499, 582548)
+"index_in_file" : 114
+"datetime" : 2019-04-12 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_113 | <class 'dict'> : {
+"id" : 268
+"month" : "April"
+"day" : 19
+"year" : 2019
+"title" : "– Chag Pesach Sameach At sundown today both Shabbat and the holiday of Pesach or Passover begin. Due to the start of Pesach, the reading this week is a special one. It is found in Exodus at 12:21-51, in the parsha known as "Bo". Pharaoh has refused to let the Israelites leave Egypt despite the many plagues that already have occurred. But the next plague brings success. It's the plague in which all the first born of Egypt die, but not the first born of the Israelites. They have taken lamb's blood with which they have marked their doorways so the angel of death will pass over their homes and their sons will be spared. Pharaoh demands that they leave immediately. That's why the Israelites had no time to allow dough for bread to rise as they prepared for their trip; instead they ate unleavened bread …and for thousands of years Jews have and continue to eat matzah instead of leavened bread during Pesach. Every religion has its most important story that is the foundation of its beliefs. The story of Passover is Judaism’s foundational story. It is the story about G-d’s miracles that were used to accomplish the beginning of the Exodus. The observance of Pesach is a commandment in the Torah including the requirement that each generation shall teach the succeeding one about the story of Passover. Seder is therefore meant to be a wonderfully interactive, educational and lively family experience because of that parental duty. In his 2019 Torah Sparks,Rabbi Kulp describes the importance of Pesach and seder, “Pesach is the richest of holidays because human beings are storytellers. The Haggadah coalesced around the story of the Exodus and it is the fundamental mitzvah of Pesach. But it is also a rich opportunity to trace our observances and customs in order to remind ourselves where Jews have moved over the centuries: from the land of Israel, where reclining was normal banquet behavior, to Europe where it was not. From Babylonia, where lettuce was eaten as maror, to Europe, where it was not available this early in the season. From the crowded shtetls of Poland and Eastern Europe, to the riches of New York where Jews began to observe communal seders. The seder is where the family gathers together and talks about seders past, who is new to the table and who is no longer around. It is where we form our identities as families and as communities of Jews, remembering the past, and talking about our hopes for the future.”"
+"span" : (579675, 579717)
+"index_in_file" : 113
+"datetime" : 2019-04-19 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_112 | <class 'dict'> : {
+"id" : 269
+"month" : "April"
+"day" : 26
+"year" : 2019
+"title" : "– The Parsha Gap, Generational Poverty"
+"span" : (576759, 576816)
+"index_in_file" : 112
+"datetime" : 2019-04-26 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_111 | <class 'dict'> : {
+"id" : 270
+"month" : "May"
+"day" : 3
+"year" : 2019
+"title" : "– Humility, Assimilation"
+"span" : (570994, 571036)
+"index_in_file" : 111
+"datetime" : 2019-05-03 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_110 | <class 'dict'> : {
+"id" : 271
+"month" : "May"
+"day" : 10
+"year" : 2019
+"title" : "– Dignity and Democratization Last week we learned, inter alia, about the importance of humility in our lives. This week our parsha is known as "Kedoshim." It is found at Leviticus 19:15- 20:27. It is part of a section of Leviticus (Chapters 17-26) that is often referred to as the "Holiness Code." The parsha begins with G-d instructing Moses to speak to the Israelite community saying, "You shall be holy, for I, the Lord your G-d, am holy." What does it mean to be holy? Our Chumash Etz Hayim provides explanation in the following note for chapter 19, "The term can be applied to G-d, to good people, to a book, to a period of time. To be holy is to be different, to be set apart from the ordinary. 'Ordinary' is often used as the opposite of 'holy' in rabbinic discourse. To be holy is to rise to partake in some measure of the special qualities of G-d, the source of holiness. Holiness is the highest level of human behavior, human beings at their most G-dlike…As human beings, we can be G- dlike by exercising our power to sanctify moments and objects in our lives. Time can be sanctified when it is used to draw closer to G-d. Objects can become holy when they help people rise toward G-d. The Torah is holy not only because it comes from G-d but because it leads to G-d.""
+"span" : (566950, 567000)
+"index_in_file" : 110
+"datetime" : 2019-05-10 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_109 | <class 'dict'> : {
+"id" : 272
+"month" : "May"
+"day" : 17
+"year" : 2019
+"title" : "– Festivals Stand to Shabbat as the Sanctuary Stands to the Universe"
+"span" : (562763, 562817)
+"index_in_file" : 109
+"datetime" : 2019-05-17 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_108 | <class 'dict'> : {
+"id" : 273
+"month" : "May"
+"day" : 24
+"year" : 2019
+"title" : "– Shmita, Yovel, and Slavery Our parsha this week is known as "Behar" and is found at Leviticus 25:1-28. It is also the next to the last parsha in Leviticus. Behar is very interesting particularly if you have ever had the opportunity to purchase or sell real estate. First, we know from prior readings that when the Israelites were to enter the Promised Land, there was to be an equitable apportionment of the land to them. But once everyone was in their respective locations, life experiences would begin affecting people in various ways, i.e., some may have to sell their land to get money to sustain themselves if their crops were unsuccessful. Others may have made enough money to buy more land. In other words, the "ownership" of a particular piece of property may have changed, perhaps more than once, over the course of time. As these circumstances occurred, some people would have become wealthy while others would have become poor. The main point of Behar involves a system designed to negate the development of such economic disparity. It involves two concepts, one known as the sabbatical year (Shmita) and the other known as the jubilee year (Yovel). Let's assume Shmuel has a field in which he grows certain crops each year and gathers the yield, giving himself food to eat and, if he has a really good crop, a product to sell for money. Under the sabbatical year concept, Shmuel can continue sowing his field and gathering the crop for six years. But in the seventh year, the sabbatical year, his field must have complete rest. Shmuel cannot sow a new crop during that year. But Shmuel, his laborers, slaves and cattle or other animals may eat whatever food the field produces on its own. Shmuel can work his field for seven sabbatical years, meaning a total of forty- nine years. The fiftieth year is the jubilee year. During the fiftieth year, ownership of the land reverts back to its original owner (from the equitable distribution of land upon the arrival of the Israelites in Israel) and Shmuel returns to the land that he was originally given upon arrival in Israel (assuming that the land he has been on was not his original parcel)."
+"span" : (558115, 558162)
+"index_in_file" : 108
+"datetime" : 2019-05-24 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_107 | <class 'dict'> : {
+"id" : 274
+"month" : "May"
+"day" : 31
+"year" : 2019
+"title" : "– Choices: Faith"
+"span" : (554099, 554134)
+"index_in_file" : 107
+"datetime" : 2019-05-31 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_106 | <class 'dict'> : {
+"id" : 275
+"month" : "June"
+"day" : 7
+"year" : 2019
+"title" : "– Individuality vs. Individualism Last week we ended the Book of Leviticus reading about the concepts of reward, punishment, and choice as they relate to developing one's own personal sense of faith. This week we begin the fourth Book of Moses, the Book of Numbers. The parsha this week is known as "Bamidbar," which is also the Hebrew name of the Book of Numbers. It means "in the wilderness." The reading is at Numbers 3:14- 4:20. Some perspective about Numbers is written in our Chumash Etz Hayim, "Exodus described how at Mt. Sinai G-d revealed to Israel its basic laws. Whereas Leviticus further instructed Israel on the laws of sacrifice, purity, and ethics that would enable it to remain on its Land, Numbers now chronicles Israel's journey from Sinai to the Jordan River… Numbers records the movement of G-d's presence, which is visible as a cloud by day and as fire by night, from the stationary center of Sinai to the mobile Tabernacle, exemplifying the developing relationship between G-d and G-d's people.”"
+"span" : (547984, 548036)
+"index_in_file" : 106
+"datetime" : 2019-06-07 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_105 | <class 'dict'> : {
+"id" : 276
+"month" : "June"
+"day" : 14
+"year" : 2019
+"title" : "– Priestly Blessings Last week we read about a wonderful feature of Judaism, its insistence in the dignity and integrity of the individual. All of us are created in the image and likeness of G-d. Each of us has as much value as any other human being. Yet each of us is distinctly unique. These thoughts provide a nice link to this week's parsha, known as "Naso." It is found in Numbers 7:1-7:89. Naso is the longest parsha in the Torah. But it contains three verses that are among the most familiar and the most meaningful, The Priestly Blessing: "G-d directed Moses to speak to Aaron and his sons,' Thus shall you bless the people of Israel. Say to them, [verse 24] The Lord bless you and protect you; [verse 25] The Lord make his face to shine upon you and be gracious to you;  [verse 26] The Lord turn His face toward you and give you peace." Let's look closely at the priestly blessing. R. Jonathan Sacks informs us that it appears in the oldest of all biblical texts that have physically survived to today. In fact, in 1979 in an archeological dig in Jerusalem, near the wall of the old city, a young boy who was helping with the dig found a hidden chamber in which were discovered thousands of artifacts including two small silver scrolls no more than an inch in length. After years of work, it was determined that the scrolls were amulets containing texts, including the priestly blessings. The scrolls were determined to date in the sixth century BCE, in the days of the First Temple, about four centuries before the Dead Sea Scrolls. Sacks tells us they are on display in the Israel Museum in Jerusalem."
+"span" : (541667, 541707)
+"index_in_file" : 105
+"datetime" : 2019-06-14 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_104 | <class 'dict'> : {
+"id" : 277
+"month" : "June"
+"day" : 21
+"year" : 2019
+"title" : "– No Meat, ThenToo Much Quail Our parsha this week is known as "Beha'alotekha," and is found in Numbers 10:35-12:16. The Israelites are still camped at Mt. Sinai, but not for long. During our reading they will begin their 40-year journey toward the Promised Land. The parsha begins as G-d directs Moses to instruct Aaron how to make and light the seven-branch menorah in the Tent of Meeting."
+"span" : (537222, 537271)
+"index_in_file" : 104
+"datetime" : 2019-06-21 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_103 | <class 'dict'> : {
+"id" : 278
+"month" : "June"
+"day" : 28
+"year" : 2019
+"title" : "– Fearful, Faithless Spies Last week we read how, only a year after leaving Egypt, the Israelites developed a longing for the "good life" they had experienced as slaves in Egypt, as"
+"span" : (531487, 531533)
+"index_in_file" : 103
+"datetime" : 2019-06-28 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_102 | <class 'dict'> : {
+"id" : 279
+"month" : "July"
+"day" : 5
+"year" : 2019
+"title" : "– Korach and Rebellion"
+"span" : (525868, 525909)
+"index_in_file" : 102
+"datetime" : 2019-07-05 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_101 | <class 'dict'> : {
+"id" : 280
+"month" : "July"
+"day" : 12
+"year" : 2019
+"title" : "– Even Prophets Grieve This week's parsha is known as "Hukkat" and is found in Numbers 21:11-22:1. It begins with a description of a cleansing ritual. If one came in contact with the dead body of a human being, or any major part of a dead body, one became immediately ritually impure. The ritual provided a process to become ritually cleansed. Essentially, ashes from the sacrifice of a red heifer (perhaps a brown cow) were mixed with water and the resulting solution was sprinkled on the individual being cleansed. It obviously was important since we are told that such a solution was stored so that it was available when needed. As the parsha continues, there are victories over those who got in the way of the Israelites as they made their way toward Israel, and two great leaders, Miriam and Aaron, died. You may recall that Miriam was the older sister of Moses. In fact, it was Miriam who, as a young girl, saved Moses from being washed away when, as an infant, he had been put into a basket floating in a river. It was also Miriam who persuaded the Egyptian princess who took possession of Moses to get a Hebrew wet nurse for Moses. That wet nurse was Moses' mother. Miriam was buried where she died, in Kadesh on the border of Edom. The death of Aaron grew out of circumstances that also involved Moses: the following incident of the waters of Meribah. By the time the Israelites had gotten to Kadesh, according to Rashi, the Israelite community was complete. All of those from the Exodus generation who were to die in the wilderness had already passed away. Those who remained were designated for life. They soon ran out of water and once again complained to Moses and Aaron why they had been made to leave Egypt to come to "this wretched place?" G-d told Moses and Aaron to take the rod (that was in the Tent of Meeting), assemble the Israelites, and "before their eyes order the rock to yield its water." Moses took the rod. He and Aaron assembled the entire congregation in front of the rock and Moses said, "Listen you rebels, shall we get water for you out of this rock?" Then he struck the rock with the rod and out came lots of water. G-d then said to both Moses and Aaron, "Because you did not trust Me enough to affirm My sanctity in the sight of the Israelite People, you shall not lead them into the"
+"span" : (521034, 521075)
+"index_in_file" : 101
+"datetime" : 2019-07-12 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_100 | <class 'dict'> : {
+"id" : 281
+"month" : "July"
+"day" : 19
+"year" : 2019
+"title" : "– Judaism: The Faith of a People Bound by a Bond of Collective Responsibility to One Another and To G-d Last week we learned that prophets such as Moses were susceptible to human emotion. This week we read about a Mesopotamian prophet known as Balaam. The parsha is known as "Balak" and is at Numbers 23:27-25:9. The Israelites have already defeated the Amorites who lived near Moab. The current king of Moab is Balak who is a Median prince whom the Moabites have put on the throne after the death of Sihon. Balak has received reports of the size of the Israelite formation that is now on his doorstep and he is afraid that he will not be able to successfully defend Moab. He wants Balaam to come to Moab and put curses on the Israelites in an effort to defeat them. Balak sends messengers to Balaam to ask him to come to Moab. G-d tells Balaam not to go to Moab. Balak sends more messengers to him with greater enticements. G-d tells Balaam he can go so long as he agrees to do whatever G-d commands him to do. So Balaam sets out for Moab on his donkey. G-d sends an angel with a flaming sword to stand in the path. The donkey is able to see the angel but Balaam cannot. Upon seeing the angel blocking the path the donkey turns to the side of the path instead of continuing forward. Balaam becomes angry and beats the donkey. However, the donkey has to turn again to stay out of the way of the angel. Balaam beats him severely and the donkey lies down in the path. G-d then gives the donkey the ability to speak and he asks Balaam has he ever done something like this before? At that point G-d enables Balaam to see the angel. It tells him that the donkey just saved his life. Balaam offers to return home if G-d disapproves of his trip. The angel tells him he can proceed but Balaam may only speak when he is told to do so."
+"span" : (515620, 515678)
+"index_in_file" : 100
+"datetime" : 2019-07-19 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_99 | <class 'dict'> : {
+"id" : 282
+"month" : "July"
+"day" : 25
+"year" : 2019
+"title" : "– Leadership Succession Last week we learned that Judaism is the faith of a people, a nation, bound by a bond of collective responsibility to one another and to G-d and Torah. Parsha Balak closed with the end of a plague that had occurred as a result of Medianite women giving themselves to willing Israelite men, even in close proximity to the entrance of the Tent of Meeting. Pinchas, grandson of Aaron and son of Eleazar, saw the immoral behavior and killed an Israelite man and Medianite women who were frolicking right in front of Moses, the leaders and people of the congregation at the Tent of Meeting. That action ended the bad behavior and caused G-d to cease the plague."
+"span" : (511500, 511547)
+"index_in_file" : 99
+"datetime" : 2019-07-25 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_98 | <class 'dict'> : {
+"id" : 283
+"month" : "August"
+"day" : 2
+"year" : 2019
+"title" : "– Leadership and Truth"
+"span" : (506734, 506781)
+"index_in_file" : 98
+"datetime" : 2019-08-02 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_97 | <class 'dict'> : {
+"id" : 284
+"month" : "August"
+"day" : 9
+"year" : 2019
+"title" : "-  Moshe Rabbeinu is Teaching YOU"
+"span" : (501372, 501426)
+"index_in_file" : 97
+"datetime" : 2019-08-09 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_96 | <class 'dict'> : {
+"id" : 285
+"month" : "August"
+"day" : 16
+"year" : 2019
+"title" : "– Identity Then and Now In our reading last week, Moses started his first speech to the Israelites who were assembled in Moab to hear him in preparation for entering Israel. This week's parsha, known as "Va'etchanan," is found at Deuteronomy 5:1-7:11. The assembled were those who were born during the 38-year journey of the Israelites in and around the Sinai Peninsula. They were not present at the revelation at Mt. Sinai and knew little if anything about the experiences of their parents who were part of the Exodus generation. In his speech Moses described, inter alia, the revelation in which G-d stated the Ten Commandments to the Israelites at the foot of Mt. Sinai. That was the only time that G-d actually spoke to the Israelites. Among the other aspects of his"
+"span" : (497843, 497888)
+"index_in_file" : 96
+"datetime" : 2019-08-16 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_95 | <class 'dict'> : {
+"id" : 286
+"month" : "August"
+"day" : 23
+"year" : 2019
+"title" : "– Carry on Values by Passing on Memories"
+"span" : (493030, 493087)
+"index_in_file" : 95
+"datetime" : 2019-08-23 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_94 | <class 'dict'> : {
+"id" : 287
+"month" : "August"
+"day" : 30
+"year" : 2019
+"title" : "– Compassion: Remission of Debts, In The U.S. Not So Much This Week In our reading last week we learned that G-d wants to have a relationship with the Jewish People that is based upon our love for Him. He does not want us to heed his words out of fear or in order to gain a reward. Our reading this week is known as "Re'eh" and is found at Deuteronomy 15:1-16:17. It begins with the idea that we have a choice: obey G-d's commandments and be blessed, or fail to do so and be cursed. Then what follows is the continuation of Moses' second speech, now in part 3, in which he is stating laws given in Moab. Moses tells us of laws the Israelites would be required to live by once they entered Canaan. Upon entering, they had to destroy all vestiges of the religious life of the people whom they conquered since their religion(s) were based upon the worship of idols. Rules concerning the eating of food are stated indicating the basic concepts of what is known to us as keeping kosher. The Israelites would worship G-d in a location to be designated by G-d. The idea of a centralized place to practice Judaism would, many years later, result in the building of the first Temple in Jerusalem. But that jumps us too far ahead of where we are chronologically. The most interesting part of Re'eh for us this week is in chapter 15. It includes several rules to prevent the development of a permanent underclass, i.e., persons unable to lift themselves out of poverty. As stated in our Chumash Etz Chaim, "Such a condition would be unfair to human beings, fashioned in G-d's image, and dangerous to society as a breeding ground for lawlessness and irresponsibility." The remission of debt rule is one we have seen in other parts of the Torah. This idea concerns the debt incurred by someone who is poor and insolvent, and thus"
+"span" : (488736, 488791)
+"index_in_file" : 94
+"datetime" : 2019-08-30 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_93 | <class 'dict'> : {
+"id" : 288
+"month" : "September"
+"day" : 6
+"year" : 2019
+"title" : "– Refugee Injustice In last week's parsha, we read of rules that were put in place in order to prevent the creation of a permanent underclass, i.e., individuals without the means to care for themselves and their families. Such provisions were an example of one of our basic Jewish traits: compassion. This week's parsha is known as "Shofetim" and is found in Deuteronomy 19:14- 21:9. It is a continuation of Moses second speech, part 3 about the laws given in Moab. Shofetim provides the basic elements of a judicial system. It tells us that each tribe or settlement was to have magistrates who would serve as the judges to hear cases, and officials who would enforce the results of those cases. Minimum requirements for judges are stated. They were not to judge unfairly, meaning they were to show no partiality and they were prohibited from taking bribes. Why? "Bribes blind the eyes of the discerning and upset the plea of the just." If the judge was unable to decide a case, he had to send the matter to the levitical priest who had been appointed to handle such matters. Once the case was in the hands of the priest, his decision apparently was final."
+"span" : (483987, 484030)
+"index_in_file" : 93
+"datetime" : 2019-09-06 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_92 | <class 'dict'> : {
+"id" : 289
+"month" : "September"
+"day" : 13
+"year" : 2019
+"title" : "– (74) Mitzvot and Long Life Last week's parsha provided us with the foundational elements and values of a judicial system. We applied those values to how refugees are treated today. This week's parsha is known as "Ki Tetzei" and is found in Deuteronomy 24:14- 25:19. Up to this point, the laws Moses has been describing to the Israelites have dealt with public officials and the nation as a whole. Now the emphasis changes to laws regarding individuals, families and their neighbors. According to Rabbi Daniel Goldfarb, a faculty member at the USCJ Conservative Yeshivah in Jerusalem, Ki Tetzei contains 74 mitzvot or commandments, the largest number in any one parsha in the Torah. Two of those mitzvot generally include words that indicate that fulfillment of the mitzvah will be rewarded by long life. There is a third mitzvah which contains similar language; that one is found at Deuteronomy 5:16. So what are these three commandments? Here they are, in the order of the verses: Deut. 5-16:"Honor your father and mother ...that you may long endure, and that you may fare well in the land that the Lord your G-d is assigning to you." Deut. 22:6-7: "If, along the road, you chance upon a bird's nest, in any tree or on the ground, with fledglings or eggs and the mother sitting over [them], do not take the mother together with her young...let the mother go...that you may fare well and have a long life." Deut. 25-15:"You must have completely honest weights and... measures, if you are to endure long on the soil that the Lord your G-d is giving you." So why do only these three mitzvot contain a reward of long life for compliance? Here are some thoughts: First, if you honor your parents they will benefit from your good care and attention; and because of your example, hopefully your children will similarly honor you in your elderly years. Honoring one's parents is one element of being part of a nurturing family full of love, respect and gratitude."
+"span" : (480563, 480618)
+"index_in_file" : 92
+"datetime" : 2019-09-13 00:00:00
+}
+2025-12-28 16:24:40 | DEBUG    | <module>                                 | chunk_91 | <class 'dict'> : {
+"id" : 290
+"month" : "September"
+"day" : 20
+"year" : 2019
+"title" : "– Blessings, Curses, Identity Last week we looked at three mitzvot that suggest that if one fulfills one or all of them, one will be rewarded with a longer life. Fulfillment of these mitzvot result in strong family units, a healthy environment, and a society of honest, respectful, law-abiding people. This week our parsha is known as "Ki Tavo." It is in Deuteronomy 27:11-29:8. Moses continues his speeches while in Moab, i.e., the area on the eastern side of the Jordan River, across from Jericho, where the Israelites are encamped in anticipation of their entry into Israel on the opposite river bank. At this point Moses has completed his teaching of G-d's laws, i.e., the Torah. "Beyond being mere items of a legal code, they are the very basis of the relationship that G-d and the people Israel have established. It not only is an emotional or spiritual association, but also entails mutual obligations and consequences." Chumash Etz Hayim note. Now Moses' teaching emphasizes that the Israelites must obey G-d's laws in order to receive from Him the wonderful life in the Promised Land that has been described to them. If the Israelites do obey the laws of G-d once they enter the Promised Land, many great blessings will come their way. However, if they fail to obey G-d's laws, a much longer list of nasty curses would happen to them. The blessings and curses are set out in detail."
+"span" : (475719, 475775)
+"index_in_file" : 91
+"datetime" : 2019-09-20 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_90 | <class 'dict'> : {
+"id" : 291
+"month" : "September"
+"day" : 27
+"year" : 2019
+"title" : "– Torah Is Close To You Last week we read that Moses had completed teaching the Torah to the Israelites. He emphasized to them that in order to be successful they had to adhere to the covenant. This week the parsha is known as "Nitzavim." It is found in Deuteronomy 29:9- 30:20. It begins with everyone assembled before Moses in order to enter into the covenant. Those present include all the Israelites (men, wives and children) and the strangers within the camp. Perhaps most importantly for us, Moses also states that the covenant is not being made only with those before him, but also with those who are not before him. Rashi says this language is a reference to the generations yet to be -us!  Although we do not know when this ceremony occurred or what actually transpired, we do know that the covenant was to be concluded that day, with the Israelites established as G-d's people and with G-d established as the Israelites' G-d. This was indeed a momentous moment."
+"span" : (471553, 471601)
+"index_in_file" : 90
+"datetime" : 2019-09-27 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_89 | <class 'dict'> : {
+"id" : 292
+"month" : "October"
+"day" : 4
+"year" : 2019
+"title" : "– Handoff of Leadership Last week we read Nitzavim, the parsha that is read on the Shabbat before Rosh Hashanah. It is a call for us to choose life, i.e., live by Torah, and to evaluate the year just ended. It is also a call to seek redemption, repentance, "T'shuvah," for our actions or inactions that were not consistent with the values of the Torah. On Rosh Hashanah, the Book of Life is opened as we engage in self-reflection and begin seeking forgiveness for our sins during the Ten Days of Repentance between Rosh Hashanah and Yom Kippur. Why? Because we want to be written into the Book of Life for another year! It is said the book is closed at the end of Yom Kippur. The parsha for this Shabbat is "Vayelech." It is found at Deuteronomy 31:1-30. Because this Shabbat occurs after Rosh Hashanah and just before Yom Kippur, it is known as "Shabbat T'shuvah." Thus, there is a name for the Torah portion that will be read tomorrow, and another name for the Shabbat based upon the theme of the time period in which it occurs. In Vayelech, Moses speaks to the Israelites once again. He tells them he is now 120 years old and can no longer be active. Rashi says Moses is not physically weak. His problem is that he cannot cross over the Jordan into Israel and it is almost time for the crossing to occur. Moses' authority has already been given to Joshua, who will take Moses' place of leadership upon his' passing. Moses tells the assembled that G-d would go before them as they crossed over. Moses also tells them that Joshua would lead them across just behind G-d. Joshua also would apportion the land among the people. Moses tells the Israelites that the Torah will be read to them every seven years so that they will not forget what they have been taught. Then G-d tells Moses that it is time for him to die. He calls Moses and Joshua into the Tent of Meeting and appears to them in a pillar of cloud, i.e. G-d meets"
+"span" : (468311, 468360)
+"index_in_file" : 89
+"datetime" : 2019-10-04 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_88 | <class 'dict'> : {
+"id" : 293
+"month" : "October"
+"day" : 11
+"year" : 2019
+"title" : "– Moses Nears the End We trust that you had a meaningful experience on Yom Kippur and hope that all of us have been inscribed in the Book of Life for another year! The parsha for this Shabbat is the last Torah portion of this triennial cycle that will be read in synagogue Shabbat morning. It is known as "Ha'azinu" and is in Deuteronomy 32:1-52. For your information, there is one more parsha in Deuteronomy. It will be read on Simchat Torah followed by verses from Genesis, thus completing the Torah reading cycle for one year and immediately beginning the cycle for the new year. In Ha'azinu, Moses reads to the Israelites the poem that G-d dictated to him. Our chumash describes the nature of the reading as, "[consisting] entirely of a poem reprising and summarizing the themes of the first section of Deuteronomy: the greatness and generosity of G-d and the stubbornness and unreliability of the Israelites." It is a warning to the Israelites that is witnessed by heaven and earth. It reminds the Israelites of how harshly they will be treated if they do not adhere to the covenant and Torah. As the poem ends, Moses again emphasizes the importance of what he has said. "Take to heart all the words with which I have warned you this day. Enjoin them on your children, that they may observe faithfully all the terms of this Teaching. For this is not a trifling thing for you: it is your very life; through it you shall long endure on the land that you are to possess upon crossing the Jordan." Then the subject changes to the fate of Moses. G-d tells Moses to climb up Mt. Nebo from which he will be able to see the Promised Land, and where he will die, just as Aaron had died on Mt. Hor. Why?"
+"span" : (463569, 463613)
+"index_in_file" : 88
+"datetime" : 2019-10-11 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_87 | <class 'dict'> : {
+"id" : 294
+"month" : "October"
+"day" : 18
+"year" : 2019
+"title" : "– Sukkot Derives From Mt. Sinai We are in the intermediate days of Sukkot. Today is the fifth day of this festival that marks the completion of the harvests in Israel. It will continue through Sunday, the 20th, followed by Shemini Atzeret on the 21st and Simchat Torah on Tuesday the 22nd. Simchat Torah is when verses from the last parsha of Deuteronomy and verses from the beginning of Genesis will be read, thus ending the current reading cycle and beginning the next one immediately. This week's Shabbat has its own specific Torah portion. It is actually in parsha Ki Tissa. It is found in Exodus 33:12-34:26. The incident of the Golden Calf has already occurred and the first set of stone tablets with the Ten Commandments have been destroyed. Moses has already gone back up Mt. Sinai and met with G-d. He has successfully persuaded G-d"
+"span" : (458854, 458912)
+"index_in_file" : 87
+"datetime" : 2019-10-18 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_86 | <class 'dict'> : {
+"id" : 295
+"month" : "October"
+"day" : 25
+"year" : 2019
+"title" : "– Two Creations"
+"span" : (454347, 454389)
+"index_in_file" : 86
+"datetime" : 2019-10-25 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_85 | <class 'dict'> : {
+"id" : 296
+"month" : "November"
+"day" : 1
+"year" : 2019
+"title" : "– Bows of Confirmation"
+"span" : (451376, 451425)
+"index_in_file" : 85
+"datetime" : 2019-11-01 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_84 | <class 'dict'> : {
+"id" : 297
+"month" : "November"
+"day" : 8
+"year" : 2019
+"title" : "– G-d Needed Abraham’s Help"
+"span" : (446496, 446550)
+"index_in_file" : 84
+"datetime" : 2019-11-08 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_83 | <class 'dict'> : {
+"id" : 298
+"month" : "November"
+"day" : 15
+"year" : 2019
+"title" : "– Abraham’s Spiritual Insensitivity"
+"span" : (440030, 440091)
+"index_in_file" : 83
+"datetime" : 2019-11-15 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_82 | <class 'dict'> : {
+"id" : 299
+"month" : "November"
+"day" : 22
+"year" : 2019
+"title" : "– Complementary Life and Death"
+"span" : (435440, 435496)
+"index_in_file" : 82
+"datetime" : 2019-11-22 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_81 | <class 'dict'> : {
+"id" : 300
+"month" : "November"
+"day" : 29
+"year" : 2019
+"title" : "– Rebekah and Jacob’s Conspiracy"
+"span" : (430247, 430294)
+"index_in_file" : 81
+"datetime" : 2019-11-29 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_80 | <class 'dict'> : {
+"id" : 301
+"month" : "December"
+"day" : 6
+"year" : 2019
+"title" : "– The Trickster Gets Tricked"
+"span" : (425447, 425500)
+"index_in_file" : 80
+"datetime" : 2019-12-06 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_79 | <class 'dict'> : {
+"id" : 302
+"month" : "December"
+"day" : 13
+"year" : 2019
+"title" : "– Are You Jacob or Israel?"
+"span" : (418954, 419006)
+"index_in_file" : 79
+"datetime" : 2019-12-13 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_78 | <class 'dict'> : {
+"id" : 303
+"month" : "December"
+"day" : 20
+"year" : 2019
+"title" : "– Joseph’s Coat of Many Colors"
+"span" : (414034, 414090)
+"index_in_file" : 78
+"datetime" : 2019-12-20 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_77 | <class 'dict'> : {
+"id" : 304
+"month" : "December"
+"day" : 27
+"year" : 2019
+"title" : "– Acting As Brothers?"
+"span" : (407292, 407339)
+"index_in_file" : 77
+"datetime" : 2019-12-27 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_75 | <class 'dict'> : {
+"id" : 306
+"month" : "January"
+"day" : 10
+"year" : 2020
+"title" : "– Forgiveness, Freedom, Covenantal Time"
+"span" : (398129, 398190)
+"index_in_file" : 75
+"datetime" : 2020-01-10 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_74 | <class 'dict'> : {
+"id" : 307
+"month" : "January"
+"day" : 17
+"year" : 2020
+"title" : "– Moses Rises Amid Slavery"
+"span" : (391735, 391786)
+"index_in_file" : 74
+"datetime" : 2020-01-17 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_73 | <class 'dict'> : {
+"id" : 308
+"month" : "January"
+"day" : 24
+"year" : 2020
+"title" : "– The Essence of Being and Becoming; The Unity of All People"
+"span" : (384425, 384474)
+"index_in_file" : 73
+"datetime" : 2020-01-24 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_72 | <class 'dict'> : {
+"id" : 309
+"month" : "January"
+"day" : 31
+"year" : 2020
+"title" : "– Exodus: The Greatest Identity Story"
+"span" : (377363, 377419)
+"index_in_file" : 72
+"datetime" : 2020-01-31 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_71 | <class 'dict'> : {
+"id" : 311
+"month" : "February"
+"day" : 14
+"year" : 2020
+"title" : "– Covenant, Revelation, Humanity"
+"span" : (368545, 368603)
+"index_in_file" : 71
+"datetime" : 2020-02-14 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_70 | <class 'dict'> : {
+"id" : 312
+"month" : "February"
+"day" : 21
+"year" : 2020
+"title" : "– Book of the Covenant"
+"span" : (363592, 363640)
+"index_in_file" : 70
+"datetime" : 2020-02-21 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_69 | <class 'dict'> : {
+"id" : 313
+"month" : "February"
+"day" : 28
+"year" : 2020
+"title" : "– When You Give You Get So Much More Back"
+"span" : (359611, 359668)
+"index_in_file" : 69
+"datetime" : 2020-02-28 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_68 | <class 'dict'> : {
+"id" : 314
+"month" : "March"
+"day" : 6
+"year" : 2020
+"title" : "– Listening v. Seeing: Aestheticism"
+"span" : (354771, 354828)
+"index_in_file" : 68
+"datetime" : 2020-03-06 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_67 | <class 'dict'> : {
+"id" : 315
+"month" : "March"
+"day" : 13
+"year" : 2020
+"title" : "– Patience and Coronavirus"
+"span" : (349551, 349600)
+"index_in_file" : 67
+"datetime" : 2020-03-13 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_66 | <class 'dict'> : {
+"id" : 316
+"month" : "March"
+"day" : 20
+"year" : 2020
+"title" : "– Moses and Leadership"
+"span" : (344615, 344660)
+"index_in_file" : 66
+"datetime" : 2020-03-20 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_65 | <class 'dict'> : {
+"id" : 317
+"month" : "March"
+"day" : 27
+"year" : 2020
+"title" : "– Caronavirus and Love Your Neighbor As Yourself"
+"span" : (339016, 339066)
+"index_in_file" : 65
+"datetime" : 2020-03-27 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_64 | <class 'dict'> : {
+"id" : 318
+"month" : "April"
+"day" : 3
+"year" : 2020
+"title" : "– Passover and Caronavirus"
+"span" : (335858, 335906)
+"index_in_file" : 64
+"datetime" : 2020-04-03 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_63 | <class 'dict'> : {
+"id" : 319
+"month" : "April"
+"day" : 10
+"year" : 2020
+"title" : "– Identity Reaffirmation: Passover"
+"span" : (332532, 332591)
+"index_in_file" : 63
+"datetime" : 2020-04-10 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_62 | <class 'dict'> : {
+"id" : 320
+"month" : "April"
+"day" : 17
+"year" : 2020
+"title" : "– Nadab and Abihu: Limitations and the Environment"
+"span" : (325763, 325826)
+"index_in_file" : 62
+"datetime" : 2020-04-17 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_61 | <class 'dict'> : {
+"id" : 321
+"month" : "April"
+"day" : 24
+"year" : 2020
+"title" : "– Illness and Recuperation"
+"span" : (321211, 321260)
+"index_in_file" : 61
+"datetime" : 2020-04-24 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_60 | <class 'dict'> : {
+"id" : 322
+"month" : "May"
+"day" : 1
+"year" : 2020
+"title" : "– Israelite Sinai Isolation v. Social Spacing"
+"span" : (317056, 317115)
+"index_in_file" : 60
+"datetime" : 2020-05-01 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_59 | <class 'dict'> : {
+"id" : 323
+"month" : "May"
+"day" : 8
+"year" : 2020
+"title" : "– Jewish Calendar, Sukkot and Virus"
+"span" : (311082, 311139)
+"index_in_file" : 59
+"datetime" : 2020-05-08 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_58 | <class 'dict'> : {
+"id" : 324
+"month" : "May"
+"day" : 15
+"year" : 2020
+"title" : "– Reward and Punishment, Face Masks"
+"span" : (306356, 306412)
+"index_in_file" : 58
+"datetime" : 2020-05-15 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_57 | <class 'dict'> : {
+"id" : 325
+"month" : "May"
+"day" : 22
+"year" : 2020
+"title" : "– The Covide-19 Crucible"
+"span" : (301997, 302042)
+"index_in_file" : 57
+"datetime" : 2020-05-22 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_56 | <class 'dict'> : {
+"id" : 326
+"month" : "May"
+"day" : 29
+"year" : 2020
+"title" : "– Torah Written Law and Oral Law"
+"span" : (296283, 296336)
+"index_in_file" : 56
+"datetime" : 2020-05-29 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_55 | <class 'dict'> : {
+"id" : 327
+"month" : "June"
+"day" : 4
+"year" : 2020
+"title" : "– Needed: Good Police/Citizen Relationships"
+"span" : (292169, 292219)
+"index_in_file" : 55
+"datetime" : 2020-06-04 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_54 | <class 'dict'> : {
+"id" : 328
+"month" : "June"
+"day" : 11
+"year" : 2020
+"title" : "– Beware: You Might Get What You Asked For"
+"span" : (287077, 287133)
+"index_in_file" : 54
+"datetime" : 2020-06-11 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_53 | <class 'dict'> : {
+"id" : 329
+"month" : "June"
+"day" : 19
+"year" : 2020
+"title" : "– Good Decisions Are Based Upon Accurate Facts"
+"span" : (280607, 280660)
+"index_in_file" : 53
+"datetime" : 2020-06-19 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_52 | <class 'dict'> : {
+"id" : 330
+"month" : "June"
+"day" : 26
+"year" : 2020
+"title" : "– Argument for the Sake of Heaven"
+"span" : (274447, 274504)
+"index_in_file" : 52
+"datetime" : 2020-06-26 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_51 | <class 'dict'> : {
+"id" : 331
+"month" : "July"
+"day" : 3
+"year" : 2020
+"title" : "– Miriam Dies, Waters of Meribah, Aaron Dies"
+"span" : (269473, 269535)
+"index_in_file" : 51
+"datetime" : 2020-07-03 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_50 | <class 'dict'> : {
+"id" : 332
+"month" : "July"
+"day" : 10
+"year" : 2020
+"title" : "– The Jewish Calendar"
+"span" : (265654, 265701)
+"index_in_file" : 50
+"datetime" : 2020-07-10 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_49 | <class 'dict'> : {
+"id" : 333
+"month" : "July"
+"day" : 17
+"year" : 2020
+"title" : "– Leaders: Your Word Is Important!"
+"span" : (259050, 259108)
+"index_in_file" : 49
+"datetime" : 2020-07-17 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_48 | <class 'dict'> : {
+"id" : 334
+"month" : "July"
+"day" : 24
+"year" : 2020
+"title" : "– Elements of Deuteronomy"
+"span" : (254355, 254402)
+"index_in_file" : 48
+"datetime" : 2020-07-24 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_47 | <class 'dict'> : {
+"id" : 335
+"month" : "July"
+"day" : 31
+"year" : 2020
+"title" : "– The Foundation: Shema"
+"span" : (250728, 250773)
+"index_in_file" : 47
+"datetime" : 2020-07-31 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_46 | <class 'dict'> : {
+"id" : 336
+"month" : "August"
+"day" : 6
+"year" : 2020
+"title" : "– Falling in Love Again"
+"span" : (248009, 248055)
+"index_in_file" : 46
+"datetime" : 2020-08-06 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_45 | <class 'dict'> : {
+"id" : 337
+"month" : "August"
+"day" : 14
+"year" : 2020
+"title" : "- Donations"
+"span" : (243100, 243135)
+"index_in_file" : 45
+"datetime" : 2020-08-14 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_44 | <class 'dict'> : {
+"id" : 338
+"month" : "August"
+"day" : 21
+"year" : 2020
+"title" : "– Vote for A Nation of Laws"
+"span" : (238345, 238398)
+"index_in_file" : 44
+"datetime" : 2020-08-21 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_43 | <class 'dict'> : {
+"id" : 339
+"month" : "August"
+"day" : 27
+"year" : 2020
+"title" : "– Birthright and Family Dignity"
+"span" : (233373, 233431)
+"index_in_file" : 43
+"datetime" : 2020-08-27 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_42 | <class 'dict'> : {
+"id" : 340
+"month" : "September"
+"day" : 4
+"year" : 2020
+"title" : "– Blessings v. Curses"
+"span" : (230041, 230090)
+"index_in_file" : 42
+"datetime" : 2020-09-04 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_41 | <class 'dict'> : {
+"id" : 341
+"month" : "September"
+"day" : 10
+"year" : 2020
+"title" : "– Why Be Jewish?"
+"span" : (224376, 224421)
+"index_in_file" : 41
+"datetime" : 2020-09-10 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_40 | <class 'dict'> : {
+"id" : 342
+"month" : "September"
+"day" : 18
+"year" : 2020
+"title" : "– Children Are Not the Property of Parents"
+"span" : (217125, 217186)
+"index_in_file" : 40
+"datetime" : 2020-09-18 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_39 | <class 'dict'> : {
+"id" : 343
+"month" : "September"
+"day" : 25
+"year" : 2020
+"title" : "– Good v. Evil (G-d v. Humanity)"
+"span" : (213674, 213733)
+"index_in_file" : 39
+"datetime" : 2020-09-25 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_38 | <class 'dict'> : {
+"id" : 344
+"month" : "October"
+"day" : 2
+"year" : 2020
+"title" : "– Faith: Living with Uncertainty"
+"span" : (208086, 208142)
+"index_in_file" : 38
+"datetime" : 2020-10-02 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_37 | <class 'dict'> : {
+"id" : 345
+"month" : "October"
+"day" : 8
+"year" : 2020
+"title" : "– The Jewish People Live!"
+"span" : (202491, 202542)
+"index_in_file" : 37
+"datetime" : 2020-10-08 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_36 | <class 'dict'> : {
+"id" : 346
+"month" : "October"
+"day" : 16
+"year" : 2020
+"title" : "– Faith Helps One to Understand Torah"
+"span" : (196683, 196749)
+"index_in_file" : 36
+"datetime" : 2020-10-16 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_35 | <class 'dict'> : {
+"id" : 347
+"month" : "October"
+"day" : 23
+"year" : 2020
+"title" : "– Medical Workers: Part of Patient’s Ark"
+"span" : (193078, 193141)
+"index_in_file" : 35
+"datetime" : 2020-10-23 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_34 | <class 'dict'> : {
+"id" : 348
+"month" : "October"
+"day" : 30
+"year" : 2020
+"title" : "– Abraham -Most Influential Person Who Ever Lived"
+"span" : (188113, 188176)
+"index_in_file" : 34
+"datetime" : 2020-10-30 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_33 | <class 'dict'> : {
+"id" : 349
+"month" : "November"
+"day" : 6
+"year" : 2020
+"title" : "– Vayera and Kristallnacht 82nd Anniversary"
+"span" : (168527, 168585)
+"index_in_file" : 33
+"datetime" : 2020-11-06 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_32 | <class 'dict'> : {
+"id" : 350
+"month" : "November"
+"day" : 13
+"year" : 2020
+"title" : "– Parental Leadership At Home"
+"span" : (163166, 163222)
+"index_in_file" : 32
+"datetime" : 2020-11-13 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_31 | <class 'dict'> : {
+"id" : 351
+"month" : "November"
+"day" : 20
+"year" : 2020
+"title" : "– Communication and Thanksgiving"
+"span" : (156002, 156047)
+"index_in_file" : 31
+"datetime" : 2020-11-20 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_30 | <class 'dict'> : {
+"id" : 351
+"month" : "November"
+"day" : 27
+"year" : 2020
+"title" : "– Stay the Course"
+"span" : (150245, 150288)
+"index_in_file" : 30
+"datetime" : 2020-11-27 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_29 | <class 'dict'> : {
+"id" : 352
+"month" : "December"
+"day" : 4
+"year" : 2020
+"title" : "– Know Who and What You Are"
+"span" : (145449, 145503)
+"index_in_file" : 29
+"datetime" : 2020-12-04 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_28 | <class 'dict'> : {
+"id" : 353
+"month" : "December"
+"day" : 11
+"year" : 2020
+"title" : "– Today We Look Forward"
+"span" : (140574, 140621)
+"index_in_file" : 28
+"datetime" : 2020-12-11 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_27 | <class 'dict'> : {
+"id" : 354
+"month" : "December"
+"day" : 18
+"year" : 2020
+"title" : "– Dreams and Individual Control Last week we read the second installment in the story of Joseph. So far, we have learned that he was a deeply loved favorite son of Jacob. But he was also hated by some of his twelve brothers. They were jealous of his favorite son status. They also did not like the two dreams that Joseph had described to them. In one dream, while binding sheaves in the field with his brothers, his sheaf stood up and remained upright and the other sheaves gathered around and bowed low to his. In the second dream, the sun, moon and eleven stars bowed down to him. Later he became a slave who was sold three times and ultimately ended up in an Egyptian jail. There he was put in charge of all of the prisoners and became an interpreter of dreams. Obviously, Joseph was a very capable person who seemed to be able to turn negative circumstances into positive ones. He was always looking forward. This week we are reading the parsha known as "Miketz." It is found in Genesis at 41:53-43:15. MIketz begins with Joseph still in Pharaoh's jail having now served years on a false allegation of attempted rape. While in prison his ability to interpret dreams became known. This fact was told to Pharaoh when he asked whether there was an interpreter of dreams known to the palace. Why? Because Pharaoh had had two dreams. In the first, he saw seven very healthy cows devoured by seven cows that were emaciated. In the second dream, he saw seven healthy ears of grain on a single stalk that were gobbled up by seven very unhealthy ears of grain growing nearby. Hearing of the request, Pharaoh's cup bearer informed him about Joseph. Joseph was summoned from prison and appeared before Pharaoh and told about his two dreams. Joseph was asked to interpret them for him. Joseph did so, telling Pharaoh that Egypt would experience seven years of tremendous abundance followed by seven years of severe famine. Joseph informed Pharaoh that the two similar instances were an indication that G-d had determined to do this, and that it would begin soon. Joseph then told Pharaoh what he should do about this: during the years of abundance, one-fifth of all grain production should be stored around the country  in order to be available for distribution during the famine. Pharaoh liked"
+"span" : (136526, 136585)
+"index_in_file" : 27
+"datetime" : 2020-12-18 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_26 | <class 'dict'> : {
+"id" : 355
+"month" : "December"
+"day" : 25
+"year" : 2020
+"title" : "– Joseph and His Brothers Reconcile"
+"span" : (130251, 130302)
+"index_in_file" : 26
+"datetime" : 2020-12-25 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_25 | <class 'dict'> : {
+"id" : 356
+"month" : "January"
+"day" : 1
+"year" : 2021
+"title" : "– The Birth of Forgiveness"
+"span" : (124813, 124863)
+"index_in_file" : 25
+"datetime" : 2021-01-01 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_24 | <class 'dict'> : {
+"id" : 357
+"month" : "January"
+"day" : 8
+"year" : 2021
+"title" : "– Moses is Born and then “adopted” by Pharaoh’s daughter"
+"span" : (113718, 113778)
+"index_in_file" : 24
+"datetime" : 2021-01-08 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_23 | <class 'dict'> : {
+"id" : 358
+"month" : "January"
+"day" : 15
+"year" : 2021
+"title" : "– Responsibility and Leadership"
+"span" : (108942, 108998)
+"index_in_file" : 23
+"datetime" : 2021-01-15 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_22 | <class 'dict'> : {
+"id" : 359
+"month" : "January"
+"day" : 22
+"year" : 2021
+"title" : "– The Birth of the Israelites"
+"span" : (104717, 104803)
+"index_in_file" : 22
+"datetime" : 2021-01-22 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_21 | <class 'dict'> : {
+"id" : 360
+"month" : "January"
+"day" : 29
+"year" : 2021
+"title" : "– Evolution From Slave to Freedom"
+"span" : (100167, 100256)
+"index_in_file" : 21
+"datetime" : 2021-01-29 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_20 | <class 'dict'> : {
+"id" : 361
+"month" : "February"
+"day" : 5
+"year" : 2021
+"title" : "– Revelation"
+"span" : (94104, 94141)
+"index_in_file" : 20
+"datetime" : 2021-02-05 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_19 | <class 'dict'> : {
+"id" : 362
+"month" : "February"
+"day" : 12
+"year" : 2021
+"title" : "– People’s Affirmation of the Covenant"
+"span" : (89243, 89302)
+"index_in_file" : 19
+"datetime" : 2021-02-12 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_18 | <class 'dict'> : {
+"id" : 363
+"month" : "February"
+"day" : 19
+"year" : 2021
+"title" : "– “Judaism: G-d’s Call To Responsibility”"
+"span" : (83667, 83718)
+"index_in_file" : 18
+"datetime" : 2021-02-19 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_17 | <class 'dict'> : {
+"id" : 364
+"month" : "February"
+"day" : 25
+"year" : 2021
+"title" : "– Clothing and Transformation"
+"span" : (77976, 78029)
+"index_in_file" : 17
+"datetime" : 2021-02-25 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_16 | <class 'dict'> : {
+"id" : 365
+"month" : "March"
+"day" : 5
+"year" : 2021
+"title" : "– Be Proud of Your Humanity!"
+"span" : (73024, 73074)
+"index_in_file" : 16
+"datetime" : 2021-03-05 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_15 | <class 'dict'> : {
+"id" : 366
+"month" : "March"
+"day" : 12
+"year" : 2021
+"title" : "– Tabernacle Building (#3, 4)"
+"span" : (68934, 68987)
+"index_in_file" : 15
+"datetime" : 2021-03-12 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_14 | <class 'dict'> : {
+"id" : 367
+"month" : "March"
+"day" : 19
+"year" : 2021
+"title" : "– Ritual: Yesterday and Today"
+"span" : (62466, 62523)
+"index_in_file" : 14
+"datetime" : 2021-03-19 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_13 | <class 'dict'> : {
+"id" : 368
+"month" : "March"
+"day" : 26
+"year" : 2021
+"title" : "– Israelites (and We) Gather Together"
+"span" : (58621, 58681)
+"index_in_file" : 13
+"datetime" : 2021-03-26 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_12 | <class 'dict'> : {
+"id" : 369
+"month" : "April"
+"day" : 2
+"year" : 2021
+"title" : "– Miracle at the Sea of Reeds and Miracle of Covid-19 Vaccines"
+"span" : (54179, 54232)
+"index_in_file" : 12
+"datetime" : 2021-04-02 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_11 | <class 'dict'> : {
+"id" : 370
+"month" : "April"
+"day" : 9
+"year" : 2021
+"title" : "– Nadav and Abihu"
+"span" : (50292, 50352)
+"index_in_file" : 11
+"datetime" : 2021-04-09 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_10 | <class 'dict'> : {
+"id" : 371
+"month" : "April"
+"day" : 16
+"year" : 2021
+"title" : "– Praise Your Family Members!"
+"span" : (46382, 46432)
+"index_in_file" : 10
+"datetime" : 2021-04-16 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_9 | <class 'dict'> : {
+"id" : 372
+"month" : "April"
+"day" : 23
+"year" : 2021
+"title" : "– Holiness and Refugees"
+"span" : (42329, 42375)
+"index_in_file" : 9
+"datetime" : 2021-04-23 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_8 | <class 'dict'> : {
+"id" : 373
+"month" : "April"
+"day" : 30
+"year" : 2021
+"title" : "– Kiddush Hashem"
+"span" : (37881, 37920)
+"index_in_file" : 8
+"datetime" : 2021-04-30 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_7 | <class 'dict'> : {
+"id" : 373
+"month" : "May"
+"day" : 7
+"year" : 2021
+"title" : "– Sabbath and Jubilee Years"
+"span" : (32632, 32677)
+"index_in_file" : 7
+"datetime" : 2021-05-07 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_6 | <class 'dict'> : {
+"id" : 374
+"month" : "May"
+"day" : 14
+"year" : 2021
+"title" : "– Preparations for the March"
+"span" : (29546, 29611)
+"index_in_file" : 6
+"datetime" : 2021-05-14 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_5 | <class 'dict'> : {
+"id" : 375
+"month" : "May"
+"day" : 20
+"year" : 2021
+"title" : "– Nazirites (Don’t Overdo), Priestly Blessing"
+"span" : (24467, 24526)
+"index_in_file" : 5
+"datetime" : 2021-05-20 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_4 | <class 'dict'> : {
+"id" : 376
+"month" : "May"
+"day" : 28
+"year" : 2021
+"title" : "– Missed Challenges and Opportunities"
+"span" : (18649, 18707)
+"index_in_file" : 4
+"datetime" : 2021-05-28 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_3 | <class 'dict'> : {
+"id" : 376
+"month" : "June"
+"day" : 4
+"year" : 2021
+"title" : "– Fear of Success and Faith"
+"span" : (11206, 11252)
+"index_in_file" : 3
+"datetime" : 2021-06-04 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_2 | <class 'dict'> : {
+"id" : 377
+"month" : "June"
+"day" : 11
+"year" : 2021
+"title" : "- The Arch Demagogue of Jewish Lore"
+"span" : (4621, 4695)
+"index_in_file" : 2
+"datetime" : 2021-06-11 00:00:00
+}
+2025-12-28 16:24:41 | DEBUG    | <module>                                 | chunk_1 | <class 'dict'> : {
+"id" : 379
+"month" : "June"
+"day" : 18
+"year" : 2021
+"title" : "– The Power of Mourning"
+"span" : (53, 98)
+"index_in_file" : 1
+"datetime" : 2021-06-18 00:00:00
+}
+2025-12-28 16:24:41 | CRITICAL | <module>                                 | Script completed, total run time : 7.025735 seconds.

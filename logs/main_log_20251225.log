@@ -1,0 +1,1489 @@
+2025-12-25 16:32:31 | CRITICAL | <module>                                 | Start of script
+2025-12-25 16:32:31 | INFO     | load_pdf                                 | Loaded PDF file : 'P:\github_repos\harrys_messages_document_restructure\source\HARRY'S SHABBAT MESSAGES.pdf'
+2025-12-25 16:32:31 | DEBUG    | <module>                                 | PDF metadata | <class 'pypdf._doc_common.DocumentInformation'> : {
+"/Title" : "Microsoft Word - HARRY'S SHABBAT MESSAGES.doc"
+"/Producer" : "macOS Version 13.4 (Build 22F2063) Quartz PDFContext"
+"/Creator" : "Word"
+"/CreationDate" : "D:20230903210544Z00'00'"
+"/ModDate" : "D:20230903210544Z00'00'"
+}
+2025-12-25 16:32:32 | DEBUG    | <module>                                 | number of pages: [622]
+2025-12-25 16:32:36 | INFO     | <module>                                 | number of lines in text : [24956]
+2025-12-25 16:32:36 | INFO     | <module>                                 | number of lines of text with underlines : [0]
+----------------------------------------------------------------------------------------------------
+2025-12-25 16:32:36 | INFO     | <module>                                 | Looking for header patterns in text : [month] [day] [year] - [title]
+----------------------------------------------------------------------------------------------------
+2025-12-25 16:32:36 | INFO     | <module>                                 | found a total number of headers : [368]
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_368 | <class 'dict'> : {
+"title" : "– Modeh Ani"
+"datetime" : 2014-01-24 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_367 | <class 'dict'> : {
+"title" : "– USO Show, Rabbi Knopf Election"
+"datetime" : 2014-01-31 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_366 | <class 'dict'> : {
+"title" : "– Hirsch Winter Sports, Olympics"
+"datetime" : 2014-02-07 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_365 | <class 'dict'> : {
+"title" : "– Wind and Snow in the Amidah"
+"datetime" : 2014-02-14 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_364 | <class 'dict'> : {
+"title" : "– Virtual Jerusalem"
+"datetime" : 2014-02-21 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_363 | <class 'dict'> : {
+"title" : "– Creditor Celebration, Leadership"
+"datetime" : 2014-02-28 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_362 | <class 'dict'> : {
+"title" : "– Shefer Visit"
+"datetime" : 2014-03-07 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_361 | <class 'dict'> : {
+"title" : "– R. Knopf’s Daily Devotions 6 and 23"
+"datetime" : 2014-03-14 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_360 | <class 'dict'> : {
+"title" : "– Upcoming Visit of Dorothea and Yigal"
+"datetime" : 2014-03-21 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_359 | <class 'dict'> : {
+"title" : "– The Shefer Visit"
+"datetime" : 2014-03-28 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_358 | <class 'dict'> : {
+"title" : "– Coach Bennett’s Core Principles"
+"datetime" : 2014-04-04 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_357 | <class 'dict'> : {
+"title" : "– Passover Video"
+"datetime" : 2014-04-11 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_356 | <class 'dict'> : {
+"title" : "– Dara"
+"datetime" : 2014-04-18 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_355 | <class 'dict'> : {
+"title" : "– Dara, Our Upcoming Trip"
+"datetime" : 2014-04-25 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_354 | <class 'dict'> : {
+"title" : "– Scandinavian/Russia Cruise"
+"datetime" : 2014-05-01 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_353 | <class 'dict'> : {
+"title" : "– Scandinavian/Russia Cruise"
+"datetime" : 2014-05-09 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_352 | <class 'dict'> : {
+"title" : "– Scandinavian/Russia Cruise"
+"datetime" : 2014-05-16 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_351 | <class 'dict'> : {
+"title" : "– Scandinavian/Russia Cruise"
+"datetime" : 2014-05-30 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_350 | <class 'dict'> : {
+"title" : "– Beach, Dara, Prayer"
+"datetime" : 2014-06-13 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_349 | <class 'dict'> : {
+"title" : "– Father’s Day at Ari’s, Sarah’s Apt.,"
+"datetime" : 2014-06-22 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_348 | <class 'dict'> : {
+"title" : "– Dara, Jack’s Surgery, Creditor"
+"datetime" : 2014-06-27 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_347 | <class 'dict'> : {
+"title" : "– Jack, Dara, July 4th and Touro"
+"datetime" : 2014-07-04 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_346 | <class 'dict'> : {
+"title" : "– Dara, Jack, “Pogrom Night 1938” and"
+"datetime" : 2014-07-11 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_345 | <class 'dict'> : {
+"title" : "– R. Knopf’s 1st Shabbat, Rocket Warning"
+"datetime" : 2014-07-19 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_344 | <class 'dict'> : {
+"title" : "– Rockets, Tunnels, Menachem Creditor’s"
+"datetime" : 2014-07-25 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_343 | <class 'dict'> : {
+"title" : "– Cease Fire Failure, Kidnapped"
+"datetime" : 2014-08-01 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_342 | <class 'dict'> : {
+"title" : "– Cease Fire, Politics and Compromise"
+"datetime" : 2014-08-07 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_341 | <class 'dict'> : {
+"title" : "– The Deuteronomy Diet"
+"datetime" : 2014-08-15 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_340 | <class 'dict'> : {
+"title" : "– Golani Sheli"
+"datetime" : 2014-08-22 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_339 | <class 'dict'> : {
+"title" : "– Foreign Affairs, Staying Engaged"
+"datetime" : 2014-08-29 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_338 | <class 'dict'> : {
+"title" : "–Taking Stock for the HHD’s"
+"datetime" : 2014-09-05 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_337 | <class 'dict'> : {
+"title" : "– Gratitude in Ki Tavo"
+"datetime" : 2014-09-12 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_336 | <class 'dict'> : {
+"title" : "– Selichot to Simchat Torah and"
+"datetime" : 2014-09-19 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_335 | <class 'dict'> : {
+"title" : "– Happy New Year"
+"datetime" : 2014-09-26 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_334 | <class 'dict'> : {
+"title" : "– Yom Kippur, Fasting, Prayer"
+"datetime" : 2014-10-03 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_333 | <class 'dict'> : {
+"title" : "– Bereshith, Installation, Anniversaries"
+"datetime" : 2014-10-24 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_332 | <class 'dict'> : {
+"title" : "– Kristillnacht and Fraenze’s Letter"
+"datetime" : 2014-10-31 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_331 | <class 'dict'> : {
+"title" : "– A New Wife for Isaac"
+"datetime" : 2014-11-14 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_330 | <class 'dict'> : {
+"title" : "– Thanksgiving"
+"datetime" : 2014-11-28 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_329 | <class 'dict'> : {
+"title" : "–South America (1)"
+"datetime" : 2014-12-05 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_328 | <class 'dict'> : {
+"title" : "– South America (2)"
+"datetime" : 2014-12-12 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_327 | <class 'dict'> : {
+"title" : "– South America (3)"
+"datetime" : 2014-12-19 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_326 | <class 'dict'> : {
+"title" : "– South America (4)"
+"datetime" : 2014-12-26 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_325 | <class 'dict'> : {
+"title" : "– South America (5)"
+"datetime" : 2015-01-01 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_324 | <class 'dict'> : {
+"title" : "– South America (6), R. Knopf’s and R."
+"datetime" : 2015-01-09 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_323 | <class 'dict'> : {
+"title" : "– Parashat Bo on the final plagues"
+"datetime" : 2015-01-23 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_322 | <class 'dict'> : {
+"title" : "– Parashat Beshalah on crossing the"
+"datetime" : 2015-01-30 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_321 | <class 'dict'> : {
+"title" : "– Parashat Yitro and theTen"
+"datetime" : 2015-02-06 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_320 | <class 'dict'> : {
+"title" : "– Judaism and Valentine’s Day"
+"datetime" : 2015-02-13 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_319 | <class 'dict'> : {
+"title" : "– Building the Tabernacle"
+"datetime" : 2015-02-20 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_318 | <class 'dict'> : {
+"title" : "– High Priest Clothing, Purim"
+"datetime" : 2015-02-25 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_317 | <class 'dict'> : {
+"title" : "– Frustration and the Golden Calf"
+"datetime" : 2015-03-06 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_316 | <class 'dict'> : {
+"title" : "– Beauty: the Tabernacle and Our Own"
+"datetime" : 2015-03-13 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_315 | <class 'dict'> : {
+"title" : "– Synagogue/Home Prayer, not"
+"datetime" : 2015-03-20 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_314 | <class 'dict'> : {
+"title" : "– Sacrifices, Most Inspiring Rabbis in"
+"datetime" : 2015-03-27 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_313 | <class 'dict'> : {
+"title" : "- Pesach"
+"datetime" : 2015-04-03 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_312 | <class 'dict'> : {
+"title" : "– Pesach"
+"datetime" : 2015-04-10 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_311 | <class 'dict'> : {
+"title" : "– 1st Hummer Of Year, Dietary Laws"
+"datetime" : 2015-04-17 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_310 | <class 'dict'> : {
+"title" : "– Law of Leprosy"
+"datetime" : 2015-04-24 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_309 | <class 'dict'> : {
+"title" : "– Thou Shall Be Holy"
+"datetime" : 2015-05-01 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_308 | <class 'dict'> : {
+"title" : "– Thou Shall Not Tarnish Judaism"
+"datetime" : 2015-05-08 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_307 | <class 'dict'> : {
+"title" : "– Judaism is Changing, As Always"
+"datetime" : 2015-05-15 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_306 | <class 'dict'> : {
+"title" : "– Tribal Neighbors"
+"datetime" : 2015-05-22 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_305 | <class 'dict'> : {
+"title" : "– Ordeal of Jealousy, Nazirites, Priestly"
+"datetime" : 2015-05-29 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_304 | <class 'dict'> : {
+"title" : "– Faith: Following The Cloud of Fire"
+"datetime" : 2015-06-05 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_303 | <class 'dict'> : {
+"title" : "– Lack of Faith: 40 Years of Wandering"
+"datetime" : 2015-06-12 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_302 | <class 'dict'> : {
+"title" : "– The Greater Good"
+"datetime" : 2015-06-18 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_301 | <class 'dict'> : {
+"title" : "– G-d the Parent, Israelites the Children"
+"datetime" : 2015-06-26 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_300 | <class 'dict'> : {
+"title" : "– Balaam and the Talking Donkey/Entebbe"
+"datetime" : 2015-07-03 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_299 | <class 'dict'> : {
+"title" : "– Daughter’s Inheritance; Joshua’s"
+"datetime" : 2015-07-10 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_298 | <class 'dict'> : {
+"title" : "– Vows, Compromise"
+"datetime" : 2015-07-17 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_297 | <class 'dict'> : {
+"title" : "– Cities of Refuge"
+"datetime" : 2015-08-21 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_296 | <class 'dict'> : {
+"title" : "– Moses’ Last Speech, Am Yisrael Chai"
+"datetime" : 2015-08-28 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_295 | <class 'dict'> : {
+"title" : "– Blessings and Curses: Mt. Ebo and Mt."
+"datetime" : 2015-09-04 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_293 | <class 'dict'> : {
+"title" : "– Moses: The 120 Year Old Leader!"
+"datetime" : 2015-09-11 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_294 | <class 'dict'> : {
+"title" : "– Conclusion of Moses’ Third Speech:"
+"datetime" : 2015-09-11 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_292 | <class 'dict'> : {
+"title" : "– Song of Moses, Blessings of Moses,"
+"datetime" : 2015-09-18 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_291 | <class 'dict'> : {
+"title" : "– Sukkot, Avi’s Bat Mitzvah"
+"datetime" : 2015-09-25 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_290 | <class 'dict'> : {
+"title" : "– Torah Rolling, Bereishit, Good Discipline"
+"datetime" : 2015-10-02 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_289 | <class 'dict'> : {
+"title" : "– Noah, the Flood, Tower of Bable"
+"datetime" : 2015-10-09 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_288 | <class 'dict'> : {
+"title" : "-The Covenant Between G-d and the"
+"datetime" : 2015-10-16 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_287 | <class 'dict'> : {
+"title" : "(unavailable)"
+"datetime" : 2015-10-31 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_286 | <class 'dict'> : {
+"title" : "– Cave of Machpelah, Isaac Takes a Wife"
+"datetime" : 2015-11-06 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_285 | <class 'dict'> : {
+"title" : "– Jacob Takes Esau’s Birthright by"
+"datetime" : 2015-11-13 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_283 | <class 'dict'> : {
+"title" : "– Jacob Wrestles With a Man All Night, or"
+"datetime" : 2015-11-20 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_284 | <class 'dict'> : {
+"title" : "– Jacob Is Deceived by Laban"
+"datetime" : 2015-11-20 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_282 | <class 'dict'> : {
+"title" : "– Joseph’s Challenges: Coat of Many"
+"datetime" : 2015-11-27 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_281 | <class 'dict'> : {
+"title" : "– Joseph’s Kindness Shown to His"
+"datetime" : 2015-12-04 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_280 | <class 'dict'> : {
+"title" : "– Joseph Reveals Himself To His"
+"datetime" : 2015-12-11 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_279 | <class 'dict'> : {
+"title" : "– Jacob Blessed Each of His Sons and"
+"datetime" : 2015-12-18 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_278 | <class 'dict'> : {
+"title" : "– Bricks Without Straw, Adoption of Moses"
+"datetime" : 2016-01-01 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_277 | <class 'dict'> : {
+"title" : "– Mose’s Charge; Seven Plagues"
+"datetime" : 2016-01-08 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_276 | <class 'dict'> : {
+"title" : "– Three Plagues, Basis for Passover,"
+"datetime" : 2016-01-15 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_275 | <class 'dict'> : {
+"title" : "– Nabshon and the Parting of the Sea;"
+"datetime" : 2016-01-22 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_274 | <class 'dict'> : {
+"title" : "– Revelation at Mt. Sinai"
+"datetime" : 2016-01-29 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_273 | <class 'dict'> : {
+"title" : "– How to Treat Strangers and Immigration"
+"datetime" : 2016-02-05 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_272 | <class 'dict'> : {
+"title" : "– How to Build the Mishkan (Tabernacle)"
+"datetime" : 2016-02-12 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_271 | <class 'dict'> : {
+"title" : "– The Clothing of Aaron and His Sons,"
+"datetime" : 2016-02-19 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_270 | <class 'dict'> : {
+"title" : "– Impatience, The Golden Calf and the"
+"datetime" : 2016-02-26 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_269 | <class 'dict'> : {
+"title" : "– Shabbat: Time for Reflection,"
+"datetime" : 2016-03-04 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_268 | <class 'dict'> : {
+"title" : "– Completion of The Tent of Meeting and"
+"datetime" : 2016-03-11 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_267 | <class 'dict'> : {
+"title" : "– Leviticus: The Prescription for Worship"
+"datetime" : 2016-03-18 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_266 | <class 'dict'> : {
+"title" : "– Offering of Well-Being, Now Individual"
+"datetime" : 2016-03-25 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_265 | <class 'dict'> : {
+"title" : "– Deaths of Nadab and Abihu, What We"
+"datetime" : 2016-04-01 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_264 | <class 'dict'> : {
+"title" : "– Ritual Purity, Gossip"
+"datetime" : 2016-04-08 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_263 | <class 'dict'> : {
+"title" : "– Afflicted Home, 7 Day Period To"
+"datetime" : 2016-04-15 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_262 | <class 'dict'> : {
+"title" : "– Hummers Arrived! Pesach 2016"
+"datetime" : 2016-04-22 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_261 | <class 'dict'> : {
+"title" : "– Why the 8th Day of Pesach? Remission"
+"datetime" : 2016-04-29 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_260 | <class 'dict'> : {
+"title" : "– Moral Impurity and Individual"
+"datetime" : 2016-05-06 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_259 | <class 'dict'> : {
+"title" : "– Ways To Become Holy"
+"datetime" : 2016-05-13 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_258 | <class 'dict'> : {
+"title" : "– Do Not Take G-d’s Name in Vain;"
+"datetime" : 2016-05-20 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_257 | <class 'dict'> : {
+"title" : "– Shemitah and Yovel"
+"datetime" : 2016-05-27 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_256 | <class 'dict'> : {
+"title" : "– Tithing, Jewish Identification and"
+"datetime" : 2016-06-03 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_255 | <class 'dict'> : {
+"title" : "– The Israelites Get Ready to Leave"
+"datetime" : 2016-06-10 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_254 | <class 'dict'> : {
+"title" : "– Respect Others for Their Unique"
+"datetime" : 2016-06-18 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_253 | <class 'dict'> : {
+"title" : "– Moses as G-d’s Most Trusted Prophet"
+"datetime" : 2016-06-24 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_252 | <class 'dict'> : {
+"title" : "– Moses Sends Out 12 Spies 10 Of 12"
+"datetime" : 2016-07-01 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_251 | <class 'dict'> : {
+"title" : "– Korah’s Rebellion and G-d’s Affirmation"
+"datetime" : 2016-07-08 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_250 | <class 'dict'> : {
+"title" : "– Purification: Red Heifer; Water From"
+"datetime" : 2016-07-15 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_249 | <class 'dict'> : {
+"title" : "– Balaam; Choosing Between Good and"
+"datetime" : 2016-07-22 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_248 | <class 'dict'> : {
+"title" : "– Preparations to Enter the Promised"
+"datetime" : 2016-07-29 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_247 | <class 'dict'> : {
+"title" : "– Time to Reflect Upon the"
+"datetime" : 2016-08-05 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_246 | <class 'dict'> : {
+"title" : "– Deuteronomy and Moses’ First"
+"datetime" : 2016-08-12 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_245 | <class 'dict'> : {
+"title" : "– Moses’ First Discourse Cont’d, The"
+"datetime" : 2016-08-19 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_244 | <class 'dict'> : {
+"title" : "- “You Too Must Befriend the"
+"datetime" : 2016-08-26 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_243 | <class 'dict'> : {
+"title" : "– The Ability to Choose: Be"
+"datetime" : 2016-09-02 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_242 | <class 'dict'> : {
+"title" : "– Reward of Long Life for"
+"datetime" : 2016-09-16 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_241 | <class 'dict'> : {
+"title" : "– Few Instances of Required"
+"datetime" : 2016-09-23 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_240 | <class 'dict'> : {
+"title" : "– Reaffirmation of the Covenant"
+"datetime" : 2016-09-30 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_239 | <class 'dict'> : {
+"title" : "– Moses is 120 Years Old, Joshua is"
+"datetime" : 2016-10-07 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_238 | <class 'dict'> : {
+"title" : "-  Haazinu, the Last Shabbat Parsha"
+"datetime" : 2016-10-14 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_237 | <class 'dict'> : {
+"title" : "– Prior to Simchat Torah, Read of"
+"datetime" : 2016-10-21 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_236 | <class 'dict'> : {
+"title" : "–Extra for Simchat Torah, End of the"
+"datetime" : 2016-10-23 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_235 | <class 'dict'> : {
+"title" : "-  Beginning Again, the Existence of"
+"datetime" : 2016-10-28 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_234 | <class 'dict'> : {
+"title" : "– The Covenant and Rainbows"
+"datetime" : 2016-11-04 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_233 | <class 'dict'> : {
+"title" : "– The Covenant With Abraham"
+"datetime" : 2016-11-13 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_232 | <class 'dict'> : {
+"title" : "– Hospitality, Little White Lies and"
+"datetime" : 2016-11-18 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_231 | <class 'dict'> : {
+"title" : "– Esau and Jacob"
+"datetime" : 2016-12-02 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_230 | <class 'dict'> : {
+"title" : "– Jacob Learns Why He Should"
+"datetime" : 2016-12-11 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_229 | <class 'dict'> : {
+"title" : "– We Can Overcome Struggle"
+"datetime" : 2016-12-16 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_228 | <class 'dict'> : {
+"title" : "- Joseph Overcomes Travail and"
+"datetime" : 2016-12-24 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_227 | <class 'dict'> : {
+"title" : "– Joseph’s Brothers and Their"
+"datetime" : 2016-12-30 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_226 | <class 'dict'> : {
+"title" : "– Strong Family Ties"
+"datetime" : 2017-01-06 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_225 | <class 'dict'> : {
+"title" : "– The Story of the Patriarchs Ends"
+"datetime" : 2017-01-13 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_224 | <class 'dict'> : {
+"title" : "– Moses, a New Pharoah, Bricks"
+"datetime" : 2017-01-20 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_223 | <class 'dict'> : {
+"title" : "– Divine Affirmation and First Seven"
+"datetime" : 2017-01-27 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_222 | <class 'dict'> : {
+"title" : "– Pharoah’s Intolerance, Last Three"
+"datetime" : 2017-02-04 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_221 | <class 'dict'> : {
+"title" : "– Splitting of the Sea; The Jouney"
+"datetime" : 2017-02-09 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_220 | <class 'dict'> : {
+"title" : "- Revelation"
+"datetime" : 2017-02-17 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_219 | <class 'dict'> : {
+"title" : "– Book of the Covenant, Moses on"
+"datetime" : 2017-02-24 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_218 | <class 'dict'> : {
+"title" : "– How To Keep That Mt. Sinai Feeling"
+"datetime" : 2017-03-03 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_217 | <class 'dict'> : {
+"title" : "– Creation of Priesthood"
+"datetime" : 2017-03-11 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_216 | <class 'dict'> : {
+"title" : "– Golden Calf, Belief in G-d"
+"datetime" : 2017-03-17 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_215 | <class 'dict'> : {
+"title" : "– Tabernacle of Tent of Meeting"
+"datetime" : 2017-03-24 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_214 | <class 'dict'> : {
+"title" : "– Sacrifices, Learning About Faith"
+"datetime" : 2017-03-31 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_213 | <class 'dict'> : {
+"title" : "- Gratitude"
+"datetime" : 2017-04-07 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_212 | <class 'dict'> : {
+"title" : "- Passover"
+"datetime" : 2017-04-14 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_211 | <class 'dict'> : {
+"title" : "– Ritual Impurity"
+"datetime" : 2017-04-28 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_210 | <class 'dict'> : {
+"title" : "– We All Make Mistakes"
+"datetime" : 2017-06-02 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_209 | <class 'dict'> : {
+"title" : "- The Journey To Israel Begins"
+"datetime" : 2017-06-09 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_208 | <class 'dict'> : {
+"title" : "– Have Perspective in Life"
+"datetime" : 2017-06-16 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_207 | <class 'dict'> : {
+"title" : "– Conflict Resolution, Holiness,"
+"datetime" : 2017-06-23 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_206 | <class 'dict'> : {
+"title" : "– Red Heifer, Jewish Law: Rational or"
+"datetime" : 2017-06-30 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_205 | <class 'dict'> : {
+"title" : "– The Talking Mule; If You Ask, Heed the"
+"datetime" : 2017-07-06 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_204 | <class 'dict'> : {
+"title" : "– Moses to Joshua: Power v. Influence"
+"datetime" : 2017-07-14 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_203 | <class 'dict'> : {
+"title" : "– Zelophehad’s Daughters Again!"
+"datetime" : 2017-07-21 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_202 | <class 'dict'> : {
+"title" : "– The Covenant of Deuteronomy"
+"datetime" : 2017-07-28 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_201 | <class 'dict'> : {
+"title" : "– Jewish Identity and the Sh’ma"
+"datetime" : 2017-08-04 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_200 | <class 'dict'> : {
+"title" : "– The Mutual Love Relationship"
+"datetime" : 2017-08-11 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_199 | <class 'dict'> : {
+"title" : "– Charlottesville: The Need for Faith,"
+"datetime" : 2017-08-18 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_198 | <class 'dict'> : {
+"title" : "– Justice, Justice Thou Shalt Pursue"
+"datetime" : 2017-08-25 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_196 | <class 'dict'> : {
+"title" : "– Those Who Give, Receive"
+"datetime" : 2017-09-08 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_195 | <class 'dict'> : {
+"title" : "– Why Be Jewish?"
+"datetime" : 2017-09-15 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_194 | <class 'dict'> : {
+"title" : "– Yom Kippur and Prayer"
+"datetime" : 2017-09-29 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_193 | <class 'dict'> : {
+"title" : "– Sukkot: Insecurity and Joy"
+"datetime" : 2017-10-06 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_192 | <class 'dict'> : {
+"title" : "– Extra For Simchat Torah"
+"datetime" : 2017-10-09 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_191 | <class 'dict'> : {
+"title" : "– B’reishit: The Basis for Religious"
+"datetime" : 2017-10-10 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_190 | <class 'dict'> : {
+"title" : "– Noah the Righteous and the Flood"
+"datetime" : 2017-10-20 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_189 | <class 'dict'> : {
+"title" : "-"
+"datetime" : 2017-10-27 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_188 | <class 'dict'> : {
+"title" : "– Kristallnacht and Fraenze’s Letter"
+"datetime" : 2017-11-03 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_187 | <class 'dict'> : {
+"title" : "– Rebecca Is Chosen To Be"
+"datetime" : 2017-11-10 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_186 | <class 'dict'> : {
+"title" : "– Deceit By Whom: Rebecca,"
+"datetime" : 2017-11-17 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_185 | <class 'dict'> : {
+"title" : "– Isaac’s Deception and the"
+"datetime" : 2017-11-24 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_184 | <class 'dict'> : {
+"title" : "– Jacob’s Struggle with Identity"
+"datetime" : 2017-11-30 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_183 | <class 'dict'> : {
+"title" : "– Joseph: Narcissism, Slavery, Jail"
+"datetime" : 2017-12-08 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_182 | <class 'dict'> : {
+"title" : "- Miracles"
+"datetime" : 2017-12-15 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_181 | <class 'dict'> : {
+"title" : "– Lying Only Causes Trouble"
+"datetime" : 2017-12-22 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_180 | <class 'dict'> : {
+"title" : "– Shemot, Moses the Exemplar"
+"datetime" : 2018-01-05 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_179 | <class 'dict'> : {
+"title" : "– Freedom, Choice, Responsibility"
+"datetime" : 2018-01-12 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_178 | <class 'dict'> : {
+"title" : "– Bo, and Identity"
+"datetime" : 2018-01-19 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_177 | <class 'dict'> : {
+"title" : "– THE Exodus, Tell G-d To Have a"
+"datetime" : 2018-01-26 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_176 | <class 'dict'> : {
+"title" : "– Revelation, Taking G-d’s Name in"
+"datetime" : 2018-02-02 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_175 | <class 'dict'> : {
+"title" : "– We Are All Strangers in America;"
+"datetime" : 2018-02-09 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_174 | <class 'dict'> : {
+"title" : "– G-d Appoints the Isrealites"
+"datetime" : 2018-02-16 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_173 | <class 'dict'> : {
+"title" : "– The Jewels of the “Decision"
+"datetime" : 2018-02-23 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_119 | <class 'dict'> : {
+"title" : "– Mishkan Buildout: Supreme Artist"
+"datetime" : 2018-03-01 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_172 | <class 'dict'> : {
+"title" : "– All of Us Have Broken Pieces of"
+"datetime" : 2018-03-02 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_171 | <class 'dict'> : {
+"title" : "– End of Exodus, Completion of the"
+"datetime" : 2018-03-09 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_170 | <class 'dict'> : {
+"title" : "– Leviticus and Ritual For All"
+"datetime" : 2018-03-16 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_169 | <class 'dict'> : {
+"title" : "– Thankfulness and the Nun Study"
+"datetime" : 2018-03-23 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_168 | <class 'dict'> : {
+"title" : "- Pesach"
+"datetime" : 2018-03-30 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_167 | <class 'dict'> : {
+"title" : "– Remission of Debts Every 7th Year,"
+"datetime" : 2018-04-06 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_166 | <class 'dict'> : {
+"title" : "– Priesthood Requires Discipline;"
+"datetime" : 2018-04-13 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_165 | <class 'dict'> : {
+"title" : "– Indulge in Praise, Not Lashon Hara"
+"datetime" : 2018-04-20 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_164 | <class 'dict'> : {
+"title" : "– Holiness Code: You Shall Love"
+"datetime" : 2018-04-27 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_163 | <class 'dict'> : {
+"title" : "– List of What and When: The Jewish"
+"datetime" : 2018-05-04 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_162 | <class 'dict'> : {
+"title" : "– G-d Owns the Earth and Its Inhabitants"
+"datetime" : 2018-05-11 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_161 | <class 'dict'> : {
+"title" : "– You Are Important In the Eyes of G-d"
+"datetime" : 2018-05-18 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_160 | <class 'dict'> : {
+"title" : "– Nazirites, Priestly Blessings"
+"datetime" : 2018-05-25 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_159 | <class 'dict'> : {
+"title" : "– The Journey From Sinai Begins"
+"datetime" : 2018-06-01 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_158 | <class 'dict'> : {
+"title" : "– G-d’s Commitment to Us"
+"datetime" : 2018-06-08 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_157 | <class 'dict'> : {
+"title" : "– Korah the Demagogue"
+"datetime" : 2018-06-15 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_156 | <class 'dict'> : {
+"title" : "– Moses, a Stone and Humility"
+"datetime" : 2018-06-22 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_155 | <class 'dict'> : {
+"title" : "– Making Good Choices"
+"datetime" : 2018-06-29 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_154 | <class 'dict'> : {
+"title" : "– Judaism: You Inherit What You Love"
+"datetime" : 2018-07-07 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_153 | <class 'dict'> : {
+"title" : "– The Truth of Your Words"
+"datetime" : 2018-07-13 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_152 | <class 'dict'> : {
+"title" : "-"
+"datetime" : 2018-07-20 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_151 | <class 'dict'> : {
+"title" : "– The Shema"
+"datetime" : 2018-07-27 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_150 | <class 'dict'> : {
+"title" : "- Gratitude"
+"datetime" : 2018-08-03 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_149 | <class 'dict'> : {
+"title" : "– Rules for Daily Living: Ways to"
+"datetime" : 2018-08-10 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_148 | <class 'dict'> : {
+"title" : "– Humility and Justice"
+"datetime" : 2018-08-17 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_147 | <class 'dict'> : {
+"title" : "– Honesty and Human Dignity"
+"datetime" : 2018-08-24 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_146 | <class 'dict'> : {
+"title" : "– The Covenant (Torah) Written in"
+"datetime" : 2018-08-31 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_197 | <class 'dict'> : {
+"title" : "– Human Beings and Animals Must"
+"datetime" : 2018-09-01 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_145 | <class 'dict'> : {
+"title" : "– The Renewed Covenant"
+"datetime" : 2018-09-07 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_144 | <class 'dict'> : {
+"title" : "– Truly Meaningful Prayer"
+"datetime" : 2018-09-14 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_143 | <class 'dict'> : {
+"title" : "– Why Do Bad Things Happen To"
+"datetime" : 2018-09-21 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_142 | <class 'dict'> : {
+"title" : "– Choose the Right Path"
+"datetime" : 2018-09-28 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_141 | <class 'dict'> : {
+"title" : "– Creation Is Around Us"
+"datetime" : 2018-10-05 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_140 | <class 'dict'> : {
+"title" : "– Goodness: Adam and Eve, Cain"
+"datetime" : 2018-10-12 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_139 | <class 'dict'> : {
+"title" : "– Abram to Abraham, Sarai to Sarah:"
+"datetime" : 2018-10-19 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_138 | <class 'dict'> : {
+"title" : "– Angels, Commitment: Abraham"
+"datetime" : 2018-10-25 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_137 | <class 'dict'> : {
+"title" : "-  Isaac and Ishmael Together: Yes"
+"datetime" : 2018-11-02 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_136 | <class 'dict'> : {
+"title" : "– In Recognition of the 80th"
+"datetime" : 2018-11-08 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_135 | <class 'dict'> : {
+"title" : "- Deceit"
+"datetime" : 2018-11-09 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_134 | <class 'dict'> : {
+"title" : "– Jacob’s Ladder and Prayer"
+"datetime" : 2018-11-16 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_133 | <class 'dict'> : {
+"title" : "– Fear Versus Anxiety"
+"datetime" : 2018-11-23 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_132 | <class 'dict'> : {
+"title" : "– Challenges"
+"datetime" : 2018-11-30 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_131 | <class 'dict'> : {
+"title" : "– Joseph, Second in Command of"
+"datetime" : 2018-12-07 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_130 | <class 'dict'> : {
+"title" : "– Joseph the Leader, Revealed"
+"datetime" : 2018-12-14 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_129 | <class 'dict'> : {
+"title" : "– Was Jacob a Prophet?"
+"datetime" : 2018-12-21 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_128 | <class 'dict'> : {
+"title" : "– Pharaoh’s Daughter, Heroine"
+"datetime" : 2018-12-28 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_76 | <class 'dict'> : {
+"title" : "– Forgiveness and Family"
+"datetime" : 2019-01-03 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_127 | <class 'dict'> : {
+"title" : "– THE Name of G-d"
+"datetime" : 2019-01-04 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_126 | <class 'dict'> : {
+"title" : "– Passover: Foundation of Jewish"
+"datetime" : 2019-01-11 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_125 | <class 'dict'> : {
+"title" : "– Splitting the Sea: Supernatural or"
+"datetime" : 2019-01-18 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_124 | <class 'dict'> : {
+"title" : "– Revelation and Decalogue"
+"datetime" : 2019-01-25 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_123 | <class 'dict'> : {
+"title" : "– Torah and Immigration"
+"datetime" : 2019-02-01 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_122 | <class 'dict'> : {
+"title" : "-  Today’s Synagogue and Home"
+"datetime" : 2019-02-08 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_121 | <class 'dict'> : {
+"title" : "– The High Priest’s “Uniform,”"
+"datetime" : 2019-02-15 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_120 | <class 'dict'> : {
+"title" : "– Ten Commandments: What We"
+"datetime" : 2019-02-20 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_118 | <class 'dict'> : {
+"title" : "– Israelite Giving and Tzedakah"
+"datetime" : 2019-03-08 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_117 | <class 'dict'> : {
+"title" : "– Sacrifices and Connecting with G-d"
+"datetime" : 2019-03-22 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_116 | <class 'dict'> : {
+"title" : "– Moses and Aaron: Do Not Give Up,"
+"datetime" : 2019-03-29 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_115 | <class 'dict'> : {
+"title" : "– Ritual Cleanliness and Childbirth"
+"datetime" : 2019-04-05 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_114 | <class 'dict'> : {
+"title" : "– Lashon Hara: The Worst Sin"
+"datetime" : 2019-04-12 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_113 | <class 'dict'> : {
+"title" : "– Chag Pesach Sameach"
+"datetime" : 2019-04-19 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_112 | <class 'dict'> : {
+"title" : "– The Parsha Gap, Generational"
+"datetime" : 2019-04-26 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_111 | <class 'dict'> : {
+"title" : "– Humility, Assimilation"
+"datetime" : 2019-05-03 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_110 | <class 'dict'> : {
+"title" : "– Dignity and Democratization"
+"datetime" : 2019-05-10 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_109 | <class 'dict'> : {
+"title" : "– Festivals Stand to Shabbat as the"
+"datetime" : 2019-05-17 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_108 | <class 'dict'> : {
+"title" : "– Shmita, Yovel, and Slavery"
+"datetime" : 2019-05-24 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_107 | <class 'dict'> : {
+"title" : "– Choices: Faith"
+"datetime" : 2019-05-31 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_106 | <class 'dict'> : {
+"title" : "– Individuality vs. Individualism"
+"datetime" : 2019-06-07 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_105 | <class 'dict'> : {
+"title" : "– Priestly Blessings"
+"datetime" : 2019-06-14 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_104 | <class 'dict'> : {
+"title" : "– No Meat, ThenToo Much Quail"
+"datetime" : 2019-06-21 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_103 | <class 'dict'> : {
+"title" : "– Fearful, Faithless Spies"
+"datetime" : 2019-06-28 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_102 | <class 'dict'> : {
+"title" : "– Korach and Rebellion"
+"datetime" : 2019-07-05 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_101 | <class 'dict'> : {
+"title" : "– Even Prophets Grieve"
+"datetime" : 2019-07-12 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_100 | <class 'dict'> : {
+"title" : "– Judaism: The Faith of a People Bound"
+"datetime" : 2019-07-19 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_99 | <class 'dict'> : {
+"title" : "– Leadership Succession"
+"datetime" : 2019-07-25 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_98 | <class 'dict'> : {
+"title" : "– Leadership and Truth"
+"datetime" : 2019-08-02 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_97 | <class 'dict'> : {
+"title" : "-  Moshe Rabbeinu is Teaching YOU"
+"datetime" : 2019-08-09 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_96 | <class 'dict'> : {
+"title" : "– Identity Then and Now"
+"datetime" : 2019-08-16 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_95 | <class 'dict'> : {
+"title" : "– Carry on Values by Passing on"
+"datetime" : 2019-08-23 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_94 | <class 'dict'> : {
+"title" : "– Compassion: Remission of Debts,"
+"datetime" : 2019-08-30 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_93 | <class 'dict'> : {
+"title" : "– Refugee Injustice"
+"datetime" : 2019-09-06 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_92 | <class 'dict'> : {
+"title" : "– (74) Mitzvot and Long Life"
+"datetime" : 2019-09-13 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_91 | <class 'dict'> : {
+"title" : "– Blessings, Curses, Identity"
+"datetime" : 2019-09-20 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_90 | <class 'dict'> : {
+"title" : "– Torah Is Close To You"
+"datetime" : 2019-09-27 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_89 | <class 'dict'> : {
+"title" : "– Handoff of Leadership"
+"datetime" : 2019-10-04 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_88 | <class 'dict'> : {
+"title" : "– Moses Nears the End"
+"datetime" : 2019-10-11 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_87 | <class 'dict'> : {
+"title" : "– Sukkot Derives From Mt. Sinai"
+"datetime" : 2019-10-18 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_86 | <class 'dict'> : {
+"title" : "– Two Creations"
+"datetime" : 2019-10-25 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_85 | <class 'dict'> : {
+"title" : "– Bows of Confirmation"
+"datetime" : 2019-11-01 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_84 | <class 'dict'> : {
+"title" : "– G-d Needed Abraham’s Help"
+"datetime" : 2019-11-08 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_83 | <class 'dict'> : {
+"title" : "– Abraham’s Spiritual Insensitivity"
+"datetime" : 2019-11-15 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_82 | <class 'dict'> : {
+"title" : "– Complementary Life and Death"
+"datetime" : 2019-11-22 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_81 | <class 'dict'> : {
+"title" : "– Rebekah and Jacob’s"
+"datetime" : 2019-11-29 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_80 | <class 'dict'> : {
+"title" : "– The Trickster Gets Tricked"
+"datetime" : 2019-12-06 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_79 | <class 'dict'> : {
+"title" : "– Are You Jacob or Israel?"
+"datetime" : 2019-12-13 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_78 | <class 'dict'> : {
+"title" : "– Joseph’s Coat of Many Colors"
+"datetime" : 2019-12-20 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_77 | <class 'dict'> : {
+"title" : "– Acting As Brothers?"
+"datetime" : 2019-12-27 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_75 | <class 'dict'> : {
+"title" : "– Forgiveness, Freedom, Covenantal"
+"datetime" : 2020-01-10 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_74 | <class 'dict'> : {
+"title" : "– Moses Rises Amid Slavery"
+"datetime" : 2020-01-17 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_73 | <class 'dict'> : {
+"title" : "– The Essence of Being and"
+"datetime" : 2020-01-24 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_72 | <class 'dict'> : {
+"title" : "– Exodus: The Greatest Identity"
+"datetime" : 2020-01-31 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_71 | <class 'dict'> : {
+"title" : "– Covenant, Revelation, Humanity"
+"datetime" : 2020-02-14 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_70 | <class 'dict'> : {
+"title" : "– Book of the Covenant"
+"datetime" : 2020-02-21 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_69 | <class 'dict'> : {
+"title" : "– When You Give You Get So Much"
+"datetime" : 2020-02-28 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_68 | <class 'dict'> : {
+"title" : "– Listening v. Seeing: Aestheticism"
+"datetime" : 2020-03-06 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_67 | <class 'dict'> : {
+"title" : "– Patience and Coronavirus"
+"datetime" : 2020-03-13 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_66 | <class 'dict'> : {
+"title" : "– Moses and Leadership"
+"datetime" : 2020-03-20 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_65 | <class 'dict'> : {
+"title" : "– Caronavirus and Love Your"
+"datetime" : 2020-03-27 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_64 | <class 'dict'> : {
+"title" : "– Passover and Caronavirus"
+"datetime" : 2020-04-03 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_63 | <class 'dict'> : {
+"title" : "– Identity Reaffirmation: Passover"
+"datetime" : 2020-04-10 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_62 | <class 'dict'> : {
+"title" : "– Nadab and Abihu: Limitations and the"
+"datetime" : 2020-04-17 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_61 | <class 'dict'> : {
+"title" : "– Illness and Recuperation"
+"datetime" : 2020-04-24 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_60 | <class 'dict'> : {
+"title" : "– Israelite Sinai Isolation v. Social"
+"datetime" : 2020-05-01 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_59 | <class 'dict'> : {
+"title" : "– Jewish Calendar, Sukkot and Virus"
+"datetime" : 2020-05-08 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_58 | <class 'dict'> : {
+"title" : "– Reward and Punishment, Face Masks"
+"datetime" : 2020-05-15 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_57 | <class 'dict'> : {
+"title" : "– The Covide-19 Crucible"
+"datetime" : 2020-05-22 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_56 | <class 'dict'> : {
+"title" : "– Torah Written Law and Oral Law"
+"datetime" : 2020-05-29 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_55 | <class 'dict'> : {
+"title" : "– Needed: Good Police/Citizen"
+"datetime" : 2020-06-04 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_54 | <class 'dict'> : {
+"title" : "– Beware: You Might Get What You"
+"datetime" : 2020-06-11 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_53 | <class 'dict'> : {
+"title" : "– Good Decisions Are Based Upon"
+"datetime" : 2020-06-19 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_52 | <class 'dict'> : {
+"title" : "– Argument for the Sake of Heaven"
+"datetime" : 2020-06-26 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_51 | <class 'dict'> : {
+"title" : "– Miriam Dies, Waters of Meribah, Aaron"
+"datetime" : 2020-07-03 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_50 | <class 'dict'> : {
+"title" : "– The Jewish Calendar"
+"datetime" : 2020-07-10 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_49 | <class 'dict'> : {
+"title" : "– Leaders: Your Word Is Important!"
+"datetime" : 2020-07-17 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_48 | <class 'dict'> : {
+"title" : "– Elements of Deuteronomy"
+"datetime" : 2020-07-24 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_47 | <class 'dict'> : {
+"title" : "– The Foundation: Shema"
+"datetime" : 2020-07-31 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_46 | <class 'dict'> : {
+"title" : "– Falling in Love Again"
+"datetime" : 2020-08-06 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_45 | <class 'dict'> : {
+"title" : "- Donations"
+"datetime" : 2020-08-14 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_44 | <class 'dict'> : {
+"title" : "– Vote for A Nation of Laws"
+"datetime" : 2020-08-21 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_43 | <class 'dict'> : {
+"title" : "– Birthright and Family Dignity"
+"datetime" : 2020-08-27 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_42 | <class 'dict'> : {
+"title" : "– Blessings v. Curses"
+"datetime" : 2020-09-04 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_41 | <class 'dict'> : {
+"title" : "– Why Be Jewish?"
+"datetime" : 2020-09-10 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_40 | <class 'dict'> : {
+"title" : "– Children Are Not the Property of"
+"datetime" : 2020-09-18 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_39 | <class 'dict'> : {
+"title" : "– Good v. Evil (G-d v. Humanity)"
+"datetime" : 2020-09-25 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_38 | <class 'dict'> : {
+"title" : "– Faith: Living with Uncertainty"
+"datetime" : 2020-10-02 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_37 | <class 'dict'> : {
+"title" : "– The Jewish People Live!"
+"datetime" : 2020-10-08 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_36 | <class 'dict'> : {
+"title" : "– Faith Helps One to Understand"
+"datetime" : 2020-10-16 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_35 | <class 'dict'> : {
+"title" : "– Medical Workers: Part of Patient’s"
+"datetime" : 2020-10-23 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_34 | <class 'dict'> : {
+"title" : "– Abraham -Most Influential Person"
+"datetime" : 2020-10-30 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_33 | <class 'dict'> : {
+"title" : "– Vayera and Kristallnacht 82nd"
+"datetime" : 2020-11-06 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_32 | <class 'dict'> : {
+"title" : "– Parental Leadership At Home"
+"datetime" : 2020-11-13 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_31 | <class 'dict'> : {
+"title" : "– Communication and"
+"datetime" : 2020-11-20 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_30 | <class 'dict'> : {
+"title" : "– Stay the Course"
+"datetime" : 2020-11-27 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_29 | <class 'dict'> : {
+"title" : "– Know Who and What You Are"
+"datetime" : 2020-12-04 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_28 | <class 'dict'> : {
+"title" : "– Today We Look Forward"
+"datetime" : 2020-12-11 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_27 | <class 'dict'> : {
+"title" : "– Dreams and Individual Control"
+"datetime" : 2020-12-18 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_26 | <class 'dict'> : {
+"title" : "– Joseph and His Brothers"
+"datetime" : 2020-12-25 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_25 | <class 'dict'> : {
+"title" : "– The Birth of Forgiveness"
+"datetime" : 2021-01-01 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_24 | <class 'dict'> : {
+"title" : "– Moses is Born and then “adopted”"
+"datetime" : 2021-01-08 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_23 | <class 'dict'> : {
+"title" : "– Responsibility and Leadership"
+"datetime" : 2021-01-15 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_22 | <class 'dict'> : {
+"title" : "– The Birth of the Israelites"
+"datetime" : 2021-01-22 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_21 | <class 'dict'> : {
+"title" : "– Evolution From Slave to Freedom"
+"datetime" : 2021-01-29 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_20 | <class 'dict'> : {
+"title" : "– Revelation"
+"datetime" : 2021-02-05 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_19 | <class 'dict'> : {
+"title" : "– People’s Affirmation of the"
+"datetime" : 2021-02-12 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_18 | <class 'dict'> : {
+"title" : "– “Judaism: G-d’s Call To"
+"datetime" : 2021-02-19 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_17 | <class 'dict'> : {
+"title" : "– Clothing and Transformation"
+"datetime" : 2021-02-25 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_16 | <class 'dict'> : {
+"title" : "– Be Proud of Your Humanity!"
+"datetime" : 2021-03-05 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_15 | <class 'dict'> : {
+"title" : "– Tabernacle Building (#3, 4)"
+"datetime" : 2021-03-12 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_14 | <class 'dict'> : {
+"title" : "– Ritual: Yesterday and Today"
+"datetime" : 2021-03-19 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_13 | <class 'dict'> : {
+"title" : "– Israelites (and We) Gather Together"
+"datetime" : 2021-03-26 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_12 | <class 'dict'> : {
+"title" : "– Miracle at the Sea of Reeds and"
+"datetime" : 2021-04-02 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_11 | <class 'dict'> : {
+"title" : "– Nadav and Abihu"
+"datetime" : 2021-04-09 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_10 | <class 'dict'> : {
+"title" : "– Praise Your Family Members!"
+"datetime" : 2021-04-16 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_9 | <class 'dict'> : {
+"title" : "– Holiness and Refugees"
+"datetime" : 2021-04-23 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_8 | <class 'dict'> : {
+"title" : "– Kiddush Hashem"
+"datetime" : 2021-04-30 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_7 | <class 'dict'> : {
+"title" : "– Sabbath and Jubilee Years"
+"datetime" : 2021-05-07 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_6 | <class 'dict'> : {
+"title" : "– Preparations for the March"
+"datetime" : 2021-05-14 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_5 | <class 'dict'> : {
+"title" : "– Nazirites (Don’t Overdo), Priestly"
+"datetime" : 2021-05-20 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_4 | <class 'dict'> : {
+"title" : "– Missed Challenges and Opportunities"
+"datetime" : 2021-05-28 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_3 | <class 'dict'> : {
+"title" : "– Fear of Success and Faith"
+"datetime" : 2021-06-04 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_2 | <class 'dict'> : {
+"title" : "- The Arch Demagogue of Jewish Lore"
+"datetime" : 2021-06-11 00:00:00
+}
+2025-12-25 16:32:36 | DEBUG    | <module>                                 | chunk_1 | <class 'dict'> : {
+"title" : "– The Power of Mourning"
+"datetime" : 2021-06-18 00:00:00
+}
+2025-12-25 16:32:36 | CRITICAL | <module>                                 | Script completed, total run time : 4.53412 seconds.
